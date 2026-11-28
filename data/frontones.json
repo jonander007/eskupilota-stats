@@ -133,7 +133,7 @@
 {"id":"FRO160","nombre":"OROZKO","ciudad_id":"CIU114","lat":43.1247,"lon":-2.8819,"partidos_count":6,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20OROZKO"},
 {"id":"FRO161","nombre":"OTEIZA","ciudad_id":"CIU115","lat":42.6191,"lon":-1.9539,"partidos_count":1,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20OTEIZA"},
 {"id":"FRO164","nombre":"PINILLA DE LOS BARRUECOS","ciudad_id":"CIU119","lat":41.9179,"lon":-3.3037,"partidos_count":1,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20PINILLA%20DE%20LOS%20BARRUECOS"},
-{"id":"FRO165","nombre":"REMONTIVAL","ciudad_id":"CIU094","lat":42.6718,"lon":-2.0323,"partidos_count":23,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20REMONTIVAL"},
+{"id":"FRO165","nombre":"REMONTIVAL","ciudad_id":"CIU094","lat":42.6718,"lon":-2.0323,"partidos_count":24,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20REMONTIVAL"},
 {"id":"FRO166","nombre":"RETEGUI","ciudad_id":"CIU023","lat":42.8028,"lon":-1.6795,"partidos_count":14,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20RETEGUI"},
 {"id":"FRO167","nombre":"SAHATSAGA","ciudad_id":"CIU070","lat":43.299,"lon":-2.202,"partidos_count":6,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SAHATSAGA"},
 {"id":"FRO235","nombre":"SALVATIERRA","ciudad_id":"CIU162","partidos_count":2},

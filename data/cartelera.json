@@ -1,65 +1,10 @@
 {
-  "actualizado": "28/11/2026 06:42",
+  "actualizado": "28/11/2026 18:47",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "28/11/2026",
-      "hora": "17:15",
-      "fronton": "Remontival",
-      "ciudad": "Estella/Lizarra",
-      "fase": "1ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – GASKUE // APEZETXEA II – ESKUZA (Serie B)",
-        "ARTOLA – ALBISU // PEÑA II – IZTUETA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073951/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "GASKUE"
-          ],
-          "eq2": [
-            "APEZETXEA II",
-            "ESKUZA"
-          ],
-          "raw": "SALABERRIA – GASKUE // APEZETXEA II – ESKUZA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 1
-        },
-        {
-          "eq1": [
-            "ARTOLA",
-            "ALBISU"
-          ],
-          "eq2": [
-            "PEÑA II",
-            "IZTUETA"
-          ],
-          "raw": "ARTOLA – ALBISU // PEÑA II – IZTUETA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "29/11/2026",
       "hora": "17:15",
@@ -236,7 +181,7 @@
         "PEÑA II – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
         "LASO – LANDA // LARRAZABAL – IZTUETA (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "30.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077915/select?viewCode=",
       "tv": false,
@@ -1436,6 +1381,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "28/11/2026",
+      "hora": "17:15",
+      "fronton": "Remontival",
+      "ciudad": "Estella/Lizarra",
+      "fase": "1ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – GASKUE // APEZETXEA II – ESKUZA (Serie B)",
+        "ARTOLA – ALBISU // PEÑA II – IZTUETA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073951/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "GASKUE"
+          ],
+          "eq2": [
+            "APEZETXEA II",
+            "ESKUZA"
+          ],
+          "raw": "SALABERRIA – GASKUE // APEZETXEA II – ESKUZA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 1
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "PEÑA II",
+            "IZTUETA"
+          ],
+          "raw": "ARTOLA – ALBISU // PEÑA II – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 1
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "27/11/2026",
       "hora": "19:30",
