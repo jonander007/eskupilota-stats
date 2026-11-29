@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 19:06",
+  "actualizado": "29/11/2026 22:21",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -1234,6 +1234,61 @@
       "fuente": "baiko"
     },
     {
+      "fecha": "27/12/2026",
+      "hora": "17:15",
+      "fronton": "Bizkaia Frontoia",
+      "ciudad": "Bilbao",
+      "fase": "6ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – BIKUÑA // AMIANO – ARANGUREN (Serie B)",
+        "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092593/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // AMIANO – ARANGUREN (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 6
+        },
+        {
+          "eq1": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "eq2": [
+            "LARRAZABAL",
+            "IZTUETA"
+          ],
+          "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 6
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
       "fecha": "29/12/2026",
       "hora": "19:30",
       "fronton": "Barberito I",
@@ -1368,6 +1423,61 @@
             "MARTIJA"
           ],
           "raw": "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 8
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "02/01/2027",
+      "hora": "17:15",
+      "fronton": "Bizkaia Frontoia",
+      "ciudad": "Bilbao",
+      "fase": "8ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "DARÍO – LOZA // REKALDE – GABIRONDO (Serie B)",
+        "ALTUNA III – EZKURDIA // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "23.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092594/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "DARÍO – LOZA // REKALDE – GABIRONDO (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 8
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // ZABALA – REZUSTA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
