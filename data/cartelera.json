@@ -1,65 +1,10 @@
 {
-  "actualizado": "29/11/2026 06:02",
+  "actualizado": "29/11/2026 19:06",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "29/11/2026",
-      "hora": "17:15",
-      "fronton": "Beotibar",
-      "ciudad": "Tolosa",
-      "fase": "1ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "JAKA – MARIEZKURRENA II // LASO – LANDA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073912/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "eq2": [
-            "ZUBIZARRETA IV",
-            "IMAZ"
-          ],
-          "raw": "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 1
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "LASO",
-            "LANDA"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // LASO – LANDA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "30/11/2026",
       "hora": "17:15",
@@ -1089,6 +1034,61 @@
     },
     {
       "fecha": "26/12/2026",
+      "hora": "17:15",
+      "fronton": "Ogueta",
+      "ciudad": "Vitoria-Gasteiz",
+      "fase": "6ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+        "ALTUNA III – EZKURDIA // LASO – LANDA (Serie A)"
+      ],
+      "precio": "30.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3084953/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "eq2": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "raw": "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 6
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // LASO – LANDA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 6
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "26/12/2026",
       "hora": "17:30",
       "fronton": "Covaleda",
       "ciudad": "Covaleda",
@@ -1167,6 +1167,61 @@
             "MARTIJA"
           ],
           "raw": "JAKA – MARIEZKURRENA II // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 6
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "27/12/2026",
+      "hora": "17:15",
+      "fronton": "Adarraga",
+      "ciudad": "Logroño",
+      "fase": "6ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "DARÍO – LOZA // PEÑA II – LIZEAGA (Serie B)",
+        "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "23.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092592/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "raw": "DARÍO – LOZA // PEÑA II – LIZEAGA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 6
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -1381,6 +1436,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "29/11/2026",
+      "hora": "17:15",
+      "fronton": "Beotibar",
+      "ciudad": "Tolosa",
+      "fase": "1ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "JAKA – MARIEZKURRENA II // LASO – LANDA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073912/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 1
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // LASO – LANDA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 1
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "28/11/2026",
       "hora": "17:15",
