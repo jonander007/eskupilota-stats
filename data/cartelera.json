@@ -1,65 +1,10 @@
 {
-  "actualizado": "30/11/2026 06:42",
+  "actualizado": "30/11/2026 23:59",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "30/11/2026",
-      "hora": "17:15",
-      "fronton": "Astelena",
-      "ciudad": "Eibar",
-      "fase": "1ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "BAKAIKOA – UGARTEMENDIA // EGIGUREN V – ALDABE",
-        "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073921/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "BAKAIKOA",
-            "UGARTEMENDIA"
-          ],
-          "eq2": [
-            "EGIGUREN V",
-            "ALDABE"
-          ],
-          "raw": "BAKAIKOA – UGARTEMENDIA // EGIGUREN V – ALDABE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        },
-        {
-          "eq1": [
-            "DARÍO",
-            "EZKURDIA"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "04/12/2026",
       "hora": "20:45",
@@ -74,7 +19,7 @@
       "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073923/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
@@ -123,24 +68,24 @@
       "fase": "2ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "PEÑA II – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "LASO – LANDA // LARRAZABAL – IZTUETA (Serie A)"
+        "AGIRRE – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "LASO – LANDA // PEÑA II – IZTUETA (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "30.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077915/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
-            "PEÑA II",
+            "AGIRRE",
             "LIZEAGA"
           ],
           "eq2": [
             "ZUBIZARRETA IV",
             "IMAZ"
           ],
-          "raw": "PEÑA II – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "raw": "AGIRRE – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -155,10 +100,10 @@
             "LANDA"
           ],
           "eq2": [
-            "LARRAZABAL",
+            "PEÑA II",
             "IZTUETA"
           ],
-          "raw": "LASO – LANDA // LARRAZABAL – IZTUETA (Serie A)",
+          "raw": "LASO – LANDA // PEÑA II – IZTUETA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -308,7 +253,7 @@
       "fase": "3ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "ZUBIZARRETA III – MORGAETXEBARRIA // APEZETXEA II – GASKUE",
+        "BAKAIKOA – MORGAETXEBARRIA // APEZETXEA II – GASKUE",
         "ALTUNA III – EZKURDIA // ELORDI – ZABALETA (Serie A)"
       ],
       "precio": "20.00",
@@ -318,14 +263,14 @@
       "partidos": [
         {
           "eq1": [
-            "ZUBIZARRETA III",
+            "BAKAIKOA",
             "MORGAETXEBARRIA"
           ],
           "eq2": [
             "APEZETXEA II",
             "GASKUE"
           ],
-          "raw": "ZUBIZARRETA III – MORGAETXEBARRIA // APEZETXEA II – GASKUE",
+          "raw": "BAKAIKOA – MORGAETXEBARRIA // APEZETXEA II – GASKUE",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -1387,7 +1332,7 @@
       "fase": "7ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "BAKAIKOA – SALAVERRI II // ALBERDI II – ALDABE",
         "LASO – LANDA // ZABALA – REZUSTA (Serie A)"
       ],
       "precio": "30.00",
@@ -1397,22 +1342,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "BAKAIKOA",
+            "SALAVERRI II"
           ],
           "eq2": [
-            "?",
-            "?"
+            "ALBERDI II",
+            "ALDABE"
           ],
-          "raw": "XX – XX // XX – XX",
+          "raw": "BAKAIKOA – SALAVERRI II // ALBERDI II – ALDABE",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
           "fase": "liga",
-          "jornada": 7,
-          "pendiente": true
+          "jornada": 7
         },
         {
           "eq1": [
@@ -1498,7 +1442,7 @@
       "fase": "7ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "XX – UGARTEMENDIA // APEZETXEA – EROSTARBE",
         "ALTUNA III – EZKURDIA // ARTOLA – ALBISU (Serie A)"
       ],
       "precio": "30.00",
@@ -1509,13 +1453,13 @@
         {
           "eq1": [
             "?",
-            "?"
+            "UGARTEMENDIA"
           ],
           "eq2": [
-            "?",
-            "?"
+            "APEZETXEA",
+            "EROSTARBE"
           ],
-          "raw": "XX – XX // XX – XX",
+          "raw": "XX – UGARTEMENDIA // APEZETXEA – EROSTARBE",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -1554,7 +1498,7 @@
       "fase": "7ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – GASKUE",
         "JAKA – MARIEZKURRENA II // ELORDI – ZABALETA (Serie A)"
       ],
       "precio": "25.00",
@@ -1564,22 +1508,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "AGIRRE",
+            "MORGAETXEBARRIA"
           ],
           "eq2": [
-            "?",
-            "?"
+            "EGIGUREN V",
+            "GASKUE"
           ],
-          "raw": "XX – XX // XX – XX",
+          "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – GASKUE",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
           "fase": "liga",
-          "jornada": 7,
-          "pendiente": true
+          "jornada": 7
         },
         {
           "eq1": [
@@ -1989,6 +1932,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "30/11/2026",
+      "hora": "17:15",
+      "fronton": "Astelena",
+      "ciudad": "Eibar",
+      "fase": "1ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "BAKAIKOA – UGARTEMENDIA // EGIGUREN V – ALDABE",
+        "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073921/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "BAKAIKOA",
+            "UGARTEMENDIA"
+          ],
+          "eq2": [
+            "EGIGUREN V",
+            "ALDABE"
+          ],
+          "raw": "BAKAIKOA – UGARTEMENDIA // EGIGUREN V – ALDABE",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 1
+        },
+        {
+          "eq1": [
+            "DARÍO",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 1
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "29/11/2026",
       "hora": "17:15",
