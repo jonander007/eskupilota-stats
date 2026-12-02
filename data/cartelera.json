@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 08:42",
+  "actualizado": "02/12/2026 13:22",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -497,6 +497,40 @@
           "serie": "a",
           "fase": "liga",
           "jornada": 3
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "16/12/2026",
+      "hora": "17:30",
+      "fronton": "Auzoeta",
+      "ciudad": "Ataun",
+      "fase": "Despedida de Zubizarreta III",
+      "competicion": null,
+      "cartel": [
+        "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)"
+      ],
+      "precio": "0",
+      "agotado": false,
+      "url": null,
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "ZUBIZARRETA III",
+            "ZUBIZARRETA IV"
+          ],
+          "eq2": [
+            "SENAR",
+            "ALBISU"
+          ],
+          "raw": "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a"
         }
       ],
       "fuente": "baiko"
