@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 17:17",
+  "actualizado": "02/12/2026 17:59",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -123,7 +123,9 @@
       "fase": "2ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "DARÍO – LOZA // SALABERRIA – BIKUÑA (Serie B)",
+        "SALABERRIA – BIKUÑA //",
+        "APEZETXEA II – LOZA",
+        "(Serie B)",
         "ELORDI – ZABALETA // ZABALA – REZUSTA (Serie A)"
       ],
       "precio": "25.00",
@@ -133,14 +135,14 @@
       "partidos": [
         {
           "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
             "SALABERRIA",
             "BIKUÑA"
           ],
-          "raw": "DARÍO – LOZA // SALABERRIA – BIKUÑA (Serie B)",
+          "eq2": [
+            "APEZETXEA II",
+            "LOZA"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // APEZETXEA II – LOZA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
