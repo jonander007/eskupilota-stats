@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 20:30",
+  "actualizado": "03/12/2026 13:13",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -2012,61 +2012,6 @@
             "REZUSTA"
           ],
           "raw": "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "29/11/2026",
-      "hora": "17:15",
-      "fronton": "Beotibar",
-      "ciudad": "Tolosa",
-      "fase": "1ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "JAKA – MARIEZKURRENA II // LASO – LANDA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073912/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "eq2": [
-            "ZUBIZARRETA IV",
-            "IMAZ"
-          ],
-          "raw": "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 1
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "LASO",
-            "LANDA"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // LASO – LANDA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
