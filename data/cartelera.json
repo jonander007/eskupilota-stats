@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 13:13",
+  "actualizado": "03/12/2026 17:37",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -859,9 +859,9 @@
         "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
         "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
+      "precio": "35.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3078592/select?viewCode=",
       "tv": false,
       "partidos": [
         {
@@ -1735,6 +1735,61 @@
             "IZTUETA"
           ],
           "raw": "ARTOLA – ALBISU // LARRAZABAL – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 8
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "03/01/2027",
+      "hora": "17:15",
+      "fronton": "Navarra Arena",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "8ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "PEÑA II – LIZEAGA // AMIANO – ARANGUREN ( Serie B)",
+        "JAKA – MARIEZKURRENA II // LASO – LANDA ( Serie A)"
+      ],
+      "precio": "30.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3094709/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "eq2": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "raw": "PEÑA II – LIZEAGA // AMIANO – ARANGUREN ( Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 8
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // LASO – LANDA ( Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
