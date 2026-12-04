@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 10:36",
+  "actualizado": "04/12/2026 10:57",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -859,9 +859,9 @@
         "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
         "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
+      "precio": "35.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3078592/select?viewCode=",
       "tv": false,
       "partidos": [
         {
