@@ -1,5 +1,5 @@
 {
-  "actualizado": "04/12/2026 00:05",
+  "actualizado": "04/12/2026 10:36",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -123,10 +123,10 @@
       "fase": "2ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "SALABERRIA – BIKUÑA //",
+        "SALABERRIA – ALDABE //",
         "APEZETXEA II – LOZA",
         "(Serie B)",
-        "ELORDI – ZABALETA // ZABALA – REZUSTA (Serie A)"
+        "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)"
       ],
       "precio": "25.00",
       "agotado": false,
@@ -136,13 +136,13 @@
         {
           "eq1": [
             "SALABERRIA",
-            "BIKUÑA"
+            "ALDABE"
           ],
           "eq2": [
             "APEZETXEA II",
             "LOZA"
           ],
-          "raw": "SALABERRIA – BIKUÑA // APEZETXEA II – LOZA (Serie B)",
+          "raw": "SALABERRIA – ALDABE // APEZETXEA II – LOZA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -154,13 +154,13 @@
         {
           "eq1": [
             "ELORDI",
-            "ZABALETA"
+            "BIKUÑA"
           ],
           "eq2": [
             "ZABALA",
             "REZUSTA"
           ],
-          "raw": "ELORDI – ZABALETA // ZABALA – REZUSTA (Serie A)",
+          "raw": "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
