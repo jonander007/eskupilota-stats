@@ -1,5 +1,5 @@
 {
-  "actualizado": "03/12/2026 21:58",
+  "actualizado": "04/12/2026 00:05",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -2022,61 +2022,5 @@
       "fuente": "baiko"
     }
   ],
-  "recientes": [
-    {
-      "fecha": "30/11/2026",
-      "hora": "17:15",
-      "fronton": "Astelena",
-      "ciudad": "Eibar",
-      "fase": "1ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "BAKAIKOA – UGARTEMENDIA // EGIGUREN V – ALDABE",
-        "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073921/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "BAKAIKOA",
-            "UGARTEMENDIA"
-          ],
-          "eq2": [
-            "EGIGUREN V",
-            "ALDABE"
-          ],
-          "raw": "BAKAIKOA – UGARTEMENDIA // EGIGUREN V – ALDABE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        },
-        {
-          "eq1": [
-            "DARÍO",
-            "EZKURDIA"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "DARÍO – EZKURDIA // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 1
-        }
-      ],
-      "fuente": "baiko"
-    }
-  ]
+  "recientes": []
 }
