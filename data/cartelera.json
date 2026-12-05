@@ -1,65 +1,10 @@
 {
-  "actualizado": "04/12/2026 23:38",
+  "actualizado": "05/12/2026 00:46",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "04/12/2026",
-      "hora": "20:45",
-      "fronton": "Atano III",
-      "ciudad": "Donostia/San Sebastián",
-      "fase": "2ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "MURUA – ESKUZA // REKALDE – GABIRONDO (Serie B)",
-        "ALTUNA III – EZKURDIA // P.ETXEBERRIA – MARTIJA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073923/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "MURUA",
-            "ESKUZA"
-          ],
-          "eq2": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "raw": "MURUA – ESKUZA // REKALDE – GABIRONDO (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 2
-        },
-        {
-          "eq1": [
-            "ALTUNA III",
-            "EZKURDIA"
-          ],
-          "eq2": [
-            "P.ETXEBERRIA",
-            "MARTIJA"
-          ],
-          "raw": "ALTUNA III – EZKURDIA // P.ETXEBERRIA – MARTIJA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 2
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "05/12/2026",
       "hora": "17:15",
@@ -2022,5 +1967,61 @@
       "fuente": "baiko"
     }
   ],
-  "recientes": []
+  "recientes": [
+    {
+      "fecha": "04/12/2026",
+      "hora": "20:45",
+      "fronton": "Atano III",
+      "ciudad": "Donostia/San Sebastián",
+      "fase": "2ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "MURUA – ESKUZA // REKALDE – GABIRONDO (Serie B)",
+        "ALTUNA III – EZKURDIA // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073923/select?viewCode=",
+      "tv": true,
+      "partidos": [
+        {
+          "eq1": [
+            "MURUA",
+            "ESKUZA"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "MURUA – ESKUZA // REKALDE – GABIRONDO (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 2
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 2
+        }
+      ],
+      "fuente": "baiko"
+    }
+  ]
 }
