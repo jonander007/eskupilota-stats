@@ -1,67 +1,10 @@
 {
-  "actualizado": "06/12/2026 06:14",
+  "actualizado": "06/12/2026 19:12",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "06/12/2026",
-      "hora": "17:15",
-      "fronton": "Bastida/Labastida",
-      "ciudad": "Bastida/Labastida",
-      "fase": "2ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – ALDABE //",
-        "APEZETXEA II – LOZA",
-        "(Serie B)",
-        "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073924/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "ALDABE"
-          ],
-          "eq2": [
-            "APEZETXEA II",
-            "LOZA"
-          ],
-          "raw": "SALABERRIA – ALDABE // APEZETXEA II – LOZA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 2
-        },
-        {
-          "eq1": [
-            "ELORDI",
-            "BIKUÑA"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 2
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "08/12/2026",
       "hora": "17:15",
@@ -1970,6 +1913,63 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "06/12/2026",
+      "hora": "17:15",
+      "fronton": "Bastida/Labastida",
+      "ciudad": "Bastida/Labastida",
+      "fase": "2ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – ALDABE //",
+        "APEZETXEA II – LOZA",
+        "(Serie B)",
+        "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073924/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "ALDABE"
+          ],
+          "eq2": [
+            "APEZETXEA II",
+            "LOZA"
+          ],
+          "raw": "SALABERRIA – ALDABE // APEZETXEA II – LOZA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 2
+        },
+        {
+          "eq1": [
+            "ELORDI",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 2
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "05/12/2026",
       "hora": "17:15",
