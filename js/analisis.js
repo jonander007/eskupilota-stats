@@ -1237,16 +1237,59 @@ function cpCabecera(comp, parts){
   </div>`;
 }
 
-// Tabla de clasificación (por parejas o por pelotari)
-function cpTabla(parts, modo){
+// Parejas oficiales de una competición de parejas. Si la competición las
+// trae en los datos (competiciones.json → "parejas": [[del_id, zag_id], ...])
+// se usan esas; si no, se deducen: las combinaciones que más han jugado
+// juntas (a igualdad, la más reciente), sin repetir pelotari.
+function parejasOficiales(comp, parts){
+  const nom = id => (CAT_PELOTARIS[id]||{}).nombre;
+  if(Array.isArray(comp.parejas) && comp.parejas.length)
+    return comp.parejas.map(pr=>pr.map(nom)).filter(pr=>pr.every(Boolean));
+  const combos = {};
+  parts.forEach(p=>['equipo1','equipo2'].forEach(eq=>{
+    const e = p[eq]; if(!e.zaguero) return;
+    const k = e.delantero+'|'+e.zaguero;
+    const c = combos[k] = combos[k] || {pr:[e.delantero, e.zaguero], n:0, ult:0};
+    c.n++; c.ult = Math.max(c.ult, parseDate(p.fecha).getTime());
+  }));
+  // Las que jugaron muy poco juntas (menos del 30% de la que más) son sustituciones
+  const lista = Object.values(combos).sort((a,b)=>b.n-a.n || b.ult-a.ult);
+  const umbral = Math.max(1, Math.round((lista[0]?.n||0)*0.3));
+  const usados = new Set(), oficiales = [];
+  lista.forEach(c=>{
+    if(c.n < umbral || c.pr.some(n=>usados.has(n))) return;
+    c.pr.forEach(n=>usados.add(n)); oficiales.push(c.pr);
+  });
+  return oficiales;
+}
+
+// A qué pareja oficial cuenta un equipo: la exacta; si no, la que comparte
+// pelotari en el mismo puesto (delantero o zaguero) o, si no, la única que
+// comparte alguno. Si no hay una clara, el equipo cuenta aparte.
+function parejaOficialDe(eq, oficiales){
+  const [d, z] = [eq.delantero, eq.zaguero];
+  const exacta = oficiales.find(o=>o[0]===d && o[1]===z);
+  if(exacta) return exacta;
+  const mismoPuesto = oficiales.filter(o=>o[0]===d || o[1]===z);
+  if(mismoPuesto.length===1) return mismoPuesto[0];
+  const alguno = oficiales.filter(o=>o.includes(d) || o.includes(z));
+  return alguno.length===1 ? alguno[0] : null;
+}
+
+// Tabla de clasificación (por parejas o por pelotari). Por parejas, cada
+// partido suma a la pareja oficial aunque jugara un sustituto.
+function cpTabla(parts, modo, comp){
   const tabla = {};
+  const oficiales = modo==='equipos' && comp && parts.some(p=>p.equipo1.zaguero) ? parejasOficiales(comp, parts) : null;
   parts.forEach(p=>{
     [['equipo1','puntos1','puntos2'],['equipo2','puntos2','puntos1']].forEach(([eq,a,b])=>{
       const inte = pels(p[eq]), gana = p.ganador===eq;
-      const claves = modo==='equipos' ? [[inte.join(' / '), inte]] : inte.map(n=>[n,[n]]);
+      const ofi = oficiales && parejaOficialDe(p[eq], oficiales);
+      const claves = modo==='equipos' ? [[(ofi||inte).join(' / '), ofi||inte]] : inte.map(n=>[n,[n]]);
       claves.forEach(([k, integrantes])=>{
-        const f = tabla[k] = tabla[k] || {integrantes, pj:0, g:0, p:0, tf:0, tc:0};
+        const f = tabla[k] = tabla[k] || {integrantes, pj:0, g:0, p:0, tf:0, tc:0, sust:{}};
         f.pj++; f.tf+=p[a]; f.tc+=p[b]; gana?f.g++:f.p++;
+        if(ofi) inte.filter(n=>!ofi.includes(n)).forEach(n=>{ f.sust[n] = (f.sust[n]||0)+1; });
       });
     });
   });
@@ -1275,7 +1318,7 @@ function cpResumen(comp, parts){
   const paliza = [...parts].sort((a,b)=>dif(b)-dif(a) || parseDate(b.fecha)-parseDate(a.fecha))[0];
   const igualado = [...parts].sort((a,b)=>dif(a)-dif(b) || Math.min(b.puntos1,b.puntos2)-Math.min(a.puntos1,a.puntos2))[0];
   const parejas = parts.some(p=>p.equipo1.zaguero);
-  const tabla = cpTabla(parts, parejas ? 'equipos' : 'pelotaris');
+  const tabla = cpTabla(parts, parejas ? 'equipos' : 'pelotaris', comp);
   const lider = tabla[0];
   const ataque = tabla.filter(([,f])=>f.pj>=3).sort((a,b)=>b[1].tf/b[1].pj-a[1].tf/a[1].pj)[0];
   const ultimos = parts.slice(0, final ? 0 : 3);
@@ -1304,12 +1347,13 @@ function cpResumen(comp, parts){
 function cpClasificacion(comp, parts){
   const parejas = parts.some(p=>p.equipo1.zaguero);
   const modo = parejas ? _campModo : 'pelotaris';
-  const filas = cpTabla(parts, modo);
+  const filas = cpTabla(parts, modo, comp);
   const maxPj = Math.max(...filas.map(([,f])=>f.pj));
   const fila = ([,f],i)=>{ const pc = Math.round(f.g/f.pj*100);
     return `<tr class="${i<3?'cp-top':''}">
     <td class="an-num"><span class="cp-pos p${i+1}">${i+1}</span></td>
     <td>${f.integrantes.map(n=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span>`).join(' / ')}
+      ${Object.keys(f.sust).length ? `<div class="cp-sust">${tx('Sustituto','Ordezkoa')}: ${Object.entries(f.sust).map(([n,k])=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span> (${nPartidos(k)})`).join(', ')}</div>` : ''}
       <div class="vd-bar cp-bar" role="img" aria-label="${f.g} ${tx('victorias','garaipen')}, ${f.p} ${tx('derrotas','porrot')}"><span class="vd-v" style="width:${f.g/maxPj*100}%"></span><span class="vd-d" style="width:${f.p/maxPj*100}%"></span></div></td>
     <td class="an-num">${f.pj}</td><td class="an-num an-up">${f.g}</td><td class="an-num an-down">${f.p}</td>
     <td class="an-num cp-col-pc">${pc}%</td>
@@ -1324,8 +1368,8 @@ function cpClasificacion(comp, parts){
     <div class="an-table-wrap"><table class="comp-table cp-clasif">
       <thead><tr><th>#</th><th>${modo==='equipos'?tx('Pareja','Bikotea'):tx('Pelotari','Pilotaria')}</th><th class="an-num" title="${tx('Partidos jugados','Jokatutako partidak')}">${t('abbr_pj')}</th><th class="an-num" title="${tx('Victorias','Garaipenak')}">${t('abbr_v')}</th><th class="an-num" title="${tx('Derrotas','Porrotak')}">${t('abbr_d')}</th><th class="an-num cp-col-pc">%</th><th class="an-num cp-col-t" title="${tx('Tantos a favor','Aldeko tantoak')}">${tx('TF','AT')}</th><th class="an-num cp-col-t" title="${tx('Tantos en contra','Kontrako tantoak')}">${tx('TC','KT')}</th><th class="an-num" title="${tx('Diferencia','Aldea')}">${tx('Dif','Alde')}</th></tr></thead>
       <tbody>${filas.map(fila).join('')}</tbody></table></div>
-    <p class="an-nota">${tx('Ordenada por victorias y, a igualdad, por diferencia de tantos. Incluye todas las fases; las parejas que jugaron con un sustituto aparecen aparte.',
-      'Garaipenen arabera ordenatua eta, berdinketan, tanto diferentziaren arabera. Fase guztiak barne; ordezko batekin jokatu zuten bikoteak bereizita agertzen dira.')}</p>
+    <p class="an-nota">${tx('Ordenada por victorias y, a igualdad, por diferencia de tantos. Incluye todas las fases. Por parejas, los partidos con un sustituto cuentan para la pareja oficial.',
+      'Garaipenen arabera ordenatua eta, berdinketan, tanto diferentziaren arabera. Fase guztiak barne. Bikoteka, ordezko batekin jokatutako partidak bikote ofizialarentzat dira.')}</p>
   </div>`;
 }
 
