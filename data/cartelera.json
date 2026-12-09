@@ -1,5 +1,5 @@
 {
-  "actualizado": "08/12/2026 22:17",
+  "actualizado": "09/12/2026 01:30",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -1959,61 +1959,6 @@
             "REZUSTA"
           ],
           "raw": "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 2
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "05/12/2026",
-      "hora": "17:15",
-      "fronton": "Labrit",
-      "ciudad": "Iruñea/Pamplona",
-      "fase": "2ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "AGIRRE – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "LASO – LANDA // PEÑA II – IZTUETA (Serie A)"
-      ],
-      "precio": "38.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077915/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "AGIRRE",
-            "LIZEAGA"
-          ],
-          "eq2": [
-            "ZUBIZARRETA IV",
-            "IMAZ"
-          ],
-          "raw": "AGIRRE – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 2
-        },
-        {
-          "eq1": [
-            "LASO",
-            "LANDA"
-          ],
-          "eq2": [
-            "PEÑA II",
-            "IZTUETA"
-          ],
-          "raw": "LASO – LANDA // PEÑA II – IZTUETA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
