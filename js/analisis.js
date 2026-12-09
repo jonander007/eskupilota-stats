@@ -1353,7 +1353,7 @@ function cpClasificacion(comp, parts){
     return `<tr class="${i<3?'cp-top':''}">
     <td class="an-num"><span class="cp-pos p${i+1}">${i+1}</span></td>
     <td>${f.integrantes.map(n=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span>`).join(' / ')}
-      ${Object.keys(f.sust).length ? `<div class="cp-sust">${tx('Sustituto','Ordezkoa')}: ${Object.entries(f.sust).map(([n,k])=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span> (${nPartidos(k)})`).join(', ')}</div>` : ''}
+      ${Object.keys(f.sust).length ? `<div class="cp-sust">${Object.keys(f.sust).length>1 ? tx('Sustitutos','Ordezkoak') : tx('Sustituto','Ordezkoa')}: ${Object.entries(f.sust).map(([n,k])=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span> (${nPartidos(k)})`).join(', ')}</div>` : ''}
       <div class="vd-bar cp-bar" role="img" aria-label="${f.g} ${tx('victorias','garaipen')}, ${f.p} ${tx('derrotas','porrot')}"><span class="vd-v" style="width:${f.g/maxPj*100}%"></span><span class="vd-d" style="width:${f.p/maxPj*100}%"></span></div></td>
     <td class="an-num">${f.pj}</td><td class="an-num an-up">${f.g}</td><td class="an-num an-down">${f.p}</td>
     <td class="an-num cp-col-pc">${pc}%</td>
