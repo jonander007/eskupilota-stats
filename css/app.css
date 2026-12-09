@@ -1652,3 +1652,4 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 .cp-hist-svg{max-width:760px;}
 .cp-fron .vd-row[hidden]{display:none;}
 .cp-mas[hidden]{display:none;}
+.cp-sust{font-size:.66rem;color:var(--muted);margin-top:.1rem;}
