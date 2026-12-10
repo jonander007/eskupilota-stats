@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 10:05",
+  "actualizado": "10/12/2026 01:24",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
@@ -33,13 +33,13 @@
       "fase": "3ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "BAKAIKOA – MORGAETXEBARRIA // APEZETXEA II – GASKUE",
+        "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
         "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)"
       ],
       "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075643/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
@@ -47,10 +47,10 @@
             "MORGAETXEBARRIA"
           ],
           "eq2": [
-            "APEZETXEA II",
-            "GASKUE"
+            "EGIGUREN V",
+            "EROSTARBE"
           ],
-          "raw": "BAKAIKOA – MORGAETXEBARRIA // APEZETXEA II – GASKUE",
+          "raw": "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -94,7 +94,7 @@
       "precio": "38.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077916/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
@@ -143,8 +143,10 @@
       "fase": "3ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "AGIRRE – SALAVERRI II // ALBERDI II – ALDABE",
-        "DARÍO – LOZA // MURUA – ESKUZA (Serie B)"
+        "AGIRRE – SALAVERRI II // ALBERDI II – GASKUE",
+        "MURUA – ESKUZA // APEZETXEA II",
+        "– LOZA",
+        "(Serie B)"
       ],
       "precio": "10.00",
       "agotado": false,
@@ -158,9 +160,9 @@
           ],
           "eq2": [
             "ALBERDI II",
-            "ALDABE"
+            "GASKUE"
           ],
-          "raw": "AGIRRE – SALAVERRI II // ALBERDI II – ALDABE",
+          "raw": "AGIRRE – SALAVERRI II // ALBERDI II – GASKUE",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -171,14 +173,14 @@
         },
         {
           "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
             "MURUA",
             "ESKUZA"
           ],
-          "raw": "DARÍO – LOZA // MURUA – ESKUZA (Serie B)",
+          "eq2": [
+            "APEZETXEA II",
+            "LOZA"
+          ],
+          "raw": "MURUA – ESKUZA // APEZETXEA II – LOZA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -1855,6 +1857,22 @@
         }
       ],
       "fuente": "baiko"
+    },
+    {
+      "fecha": "09/01/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "10ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077918/select?viewCode=",
+      "tv": false,
+      "partidos": [],
+      "pendiente": true,
+      "fuente": "baiko"
     }
   ],
   "recientes": [
@@ -1902,63 +1920,6 @@
             "ALBISU"
           ],
           "raw": "JAKA – MARIEZKURRENA II // ARTOLA – ALBISU (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 2
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "06/12/2026",
-      "hora": "17:15",
-      "fronton": "Bastida/Labastida",
-      "ciudad": "Bastida/Labastida",
-      "fase": "2ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – ALDABE //",
-        "APEZETXEA II – LOZA",
-        "(Serie B)",
-        "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073924/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "ALDABE"
-          ],
-          "eq2": [
-            "APEZETXEA II",
-            "LOZA"
-          ],
-          "raw": "SALABERRIA – ALDABE // APEZETXEA II – LOZA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 2
-        },
-        {
-          "eq1": [
-            "ELORDI",
-            "BIKUÑA"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "ELORDI – BIKUÑA // ZABALA – REZUSTA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
