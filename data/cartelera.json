@@ -1,30 +1,10 @@
 {
-  "actualizado": "11/12/2026 13:58",
+  "actualizado": "12/12/2026 04:03",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "11/12/2026",
-      "hora": "20:45",
-      "fronton": "Amorebieta IV",
-      "ciudad": "Amorebieta IV",
-      "fase": "Abono Pilota Pro Fest (Amorebieta)",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "11/12 3ª Jornada 20:45h — 04/01 9ª Jornada 19:30h",
-        "22/01 12ª Jornada 20:45h — 12/02 Play in (Serie A) 20:45h",
-        "Se recibirá una entrada válida para los 4 festivales"
-      ],
-      "precio": "100.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075664/select?viewCode=",
-      "tv": false,
-      "partidos": [],
-      "pendiente": true,
-      "fuente": "baiko"
-    },
     {
       "fecha": "11/12/2026",
       "hora": "20:45",
@@ -36,7 +16,7 @@
         "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
         "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "30.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075643/select?viewCode=",
       "tv": true,
@@ -787,9 +767,9 @@
         "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": "45.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079534/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
@@ -1875,61 +1855,5 @@
       "fuente": "baiko"
     }
   ],
-  "recientes": [
-    {
-      "fecha": "08/12/2026",
-      "hora": "17:15",
-      "fronton": "Beotibar",
-      "ciudad": "Tolosa",
-      "fase": "2ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SENAR – ESKIROZ // AMIANO – ARANGUREN (Serie B)",
-        "JAKA – MARIEZKURRENA II // ARTOLA – ALBISU (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3073925/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "eq2": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "raw": "SENAR – ESKIROZ // AMIANO – ARANGUREN (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 2
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "ARTOLA",
-            "ALBISU"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // ARTOLA – ALBISU (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 2
-        }
-      ],
-      "fuente": "baiko"
-    }
-  ]
+  "recientes": []
 }
