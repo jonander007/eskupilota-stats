@@ -1,65 +1,10 @@
 {
-  "actualizado": "12/12/2026 04:03",
+  "actualizado": "12/12/2026 07:56",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "11/12/2026",
-      "hora": "20:45",
-      "fronton": "Amorebieta IV",
-      "ciudad": "Amorebieta IV",
-      "fase": "3ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
-        "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)"
-      ],
-      "precio": "30.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075643/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "BAKAIKOA",
-            "MORGAETXEBARRIA"
-          ],
-          "eq2": [
-            "EGIGUREN V",
-            "EROSTARBE"
-          ],
-          "raw": "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        },
-        {
-          "eq1": [
-            "ALTUNA III",
-            "EZKURDIA"
-          ],
-          "eq2": [
-            "ELORDI",
-            "BIKUÑA"
-          ],
-          "raw": "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "12/12/2026",
       "hora": "17:15",
@@ -1855,5 +1800,61 @@
       "fuente": "baiko"
     }
   ],
-  "recientes": []
+  "recientes": [
+    {
+      "fecha": "11/12/2026",
+      "hora": "20:45",
+      "fronton": "Amorebieta IV",
+      "ciudad": "Amorebieta IV",
+      "fase": "3ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
+        "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)"
+      ],
+      "precio": "30.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075643/select?viewCode=",
+      "tv": true,
+      "partidos": [
+        {
+          "eq1": [
+            "BAKAIKOA",
+            "MORGAETXEBARRIA"
+          ],
+          "eq2": [
+            "EGIGUREN V",
+            "EROSTARBE"
+          ],
+          "raw": "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 3
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "ELORDI",
+            "BIKUÑA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 3
+        }
+      ],
+      "fuente": "baiko"
+    }
+  ]
 }
