@@ -1070,6 +1070,9 @@ function tarjetaEnJuego(c){
     <div class="cpv-meta">${etapa?`<span>${h(etapa)}</span> · `:''}${nPartidos(parts.length)}</div>
     ${lider ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Líder','Liderra')}</span>
       <span class="cpv-val"><b>${h(lider[0])}</b> <i>${lider[1].g}–${lider[1].p}</i></span></div>` : ''}
+    ${(()=>{ const sim = parts.length && cpEsLiguilla(comp, parts) ? cpSimular(comp, parts) : null, f = sim && sim.quedan && sim.filas[0];
+      return f ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Favorito','Faborito')}</span>
+      <span class="cpv-val"><b>${h(f.pr.join(' / '))}</b> <i>${Math.round(f.pasa*100)}% ${tx('semis','finalerdiak')}</i></span></div>` : ''; })()}
     ${ult ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Último','Azkena')}</span><span class="cpv-val cpv-res">${res(ult)}</span></div>` : ''}
     ${prox ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Próximo','Hurrengoa')}</span>
       <span class="cpv-val">${prox.ev.fecha.slice(0,5)}${prox.ev.hora?' · '+h(prox.ev.hora):''} · ${h(prox.ev.fronton||'')}
@@ -1473,6 +1476,75 @@ function cpClasificacion(comp, parts){
       <tbody>${filas.map(fila).join('')}</tbody></table></div>
     <p class="an-nota">${tx('Ordenada por victorias y, a igualdad, por diferencia de tantos. Incluye todas las fases. Por parejas, los partidos con un sustituto cuentan para la pareja oficial.',
       'Garaipenen arabera ordenatua eta, berdinketan, tanto diferentziaren arabera. Fase guztiak barne. Bikoteka, ordezko batekin jokatutako partidak bikote ofizialarentzat dira.')}</p>
+  </div>
+  ${modo==='equipos' ? htmlSimulacion(comp, parts) : ''}`;
+}
+
+// ── Simulador de la liguilla ──
+// Campeonatos de parejas en la primera fase (todos contra todos a doble
+// vuelta: 8 parejas, 14 jornadas; pasan 4 a semifinales). Simula muchas
+// veces los partidos que faltan con la probabilidad del Elo y cuenta en
+// cuántas simulaciones acaba cada pareja entre las 4 primeras.
+const CP_SIMS = 4000, CP_PASAN = 4;
+function cpEsLiguilla(comp, parts){
+  return /^Campeonato Parejas/.test(comp.nombre) && parts.some(p=>p.equipo1.zaguero)
+    && !parts.some(p=>['semifinal','final'].includes(p.fase));
+}
+function cpSimular(comp, parts){
+  const ofi = parejasOficiales(comp, parts);
+  if(ofi.length < CP_PASAN+1) return null;
+  const k = pr => pr.join(' / ');
+  const est = Object.fromEntries(ofi.map(pr=>[k(pr), {pr, g:0, dif:0}]));
+  const jugados = {};
+  parts.forEach(p=>{
+    const a = parejaOficialDe(p.equipo1, ofi), b = parejaOficialDe(p.equipo2, ofi);
+    if(!a || !b || a===b) return;
+    const ga = p.ganador==='equipo1';
+    est[k(a)].g += ga?1:0; est[k(b)].g += ga?0:1;
+    est[k(a)].dif += p.puntos1-p.puntos2; est[k(b)].dif += p.puntos2-p.puntos1;
+    const c = [k(a),k(b)].sort().join('|'); jugados[c] = (jugados[c]||0)+1;
+  });
+  const quedan = [];
+  for(let i=0;i<ofi.length;i++) for(let j=i+1;j<ofi.length;j++){
+    const c = [k(ofi[i]),k(ofi[j])].sort().join('|');
+    for(let n=(jugados[c]||0); n<2; n++){
+      const pr = probVictoria(ofi[i], ofi[j]);
+      quedan.push([k(ofi[i]), k(ofi[j]), pr==null ? 0.5 : pr]);
+    }
+  }
+  // Generador con semilla: el mismo resultado cada vez que se abre
+  let sem = 20261214 + parts.length;
+  const azar = () => { sem |= 0; sem = sem + 0x6D2B79F5 | 0; let t = Math.imul(sem ^ sem>>>15, 1|sem);
+    t = t + Math.imul(t ^ t>>>7, 61|t) ^ t; return ((t ^ t>>>14)>>>0)/4294967296; };
+  const claves = Object.keys(est), res = Object.fromEntries(claves.map(c=>[c,{pasa:0, primero:0, g:0}]));
+  for(let s=0;s<CP_SIMS;s++){
+    const g = Object.fromEntries(claves.map(c=>[c, est[c].g]));
+    quedan.forEach(([a,b,pa])=>{ azar() < pa ? g[a]++ : g[b]++; });
+    // A igualdad de victorias, la diferencia de tantos actual y luego al azar
+    const orden = claves.map(c=>[c, g[c], est[c].dif, azar()]).sort((x,y)=>y[1]-x[1] || y[2]-x[2] || y[3]-x[3]);
+    orden.forEach(([c],i)=>{ if(i<CP_PASAN) res[c].pasa++; if(i===0) res[c].primero++; res[c].g += g[c]; });
+  }
+  return {quedan: quedan.length, filas: claves.map(c=>({c, pr:est[c].pr, g:est[c].g,
+    pasa:res[c].pasa/CP_SIMS, primero:res[c].primero/CP_SIMS, gm:res[c].g/CP_SIMS}))
+    .sort((a,b)=>b.pasa-a.pasa || b.gm-a.gm)};
+}
+function htmlSimulacion(comp, parts){
+  if(!cpEsLiguilla(comp, parts)) return '';
+  const sim = cpSimular(comp, parts);
+  if(!sim || !sim.quedan) return '';
+  const pc = x => x>=0.995 ? '>99%' : x<=0.005 && x>0 ? '<1%' : Math.round(x*100)+'%';
+  return `<div class="ch-card cp-sim">
+    <div class="an-head"><h3>${tx('¿Quién pasa a semifinales?','Nor sailkatzen da finalerdietarako?')}</h3></div>
+    <p class="cp-sim-sub">${tx(`Probabilidad de acabar entre las ${CP_PASAN} primeras, simulando ${CP_SIMS.toLocaleString('es')} veces los ${sim.quedan} partidos que faltan.`,
+      `Lehen ${CP_PASAN}en artean amaitzeko probabilitatea, falta diren ${sim.quedan} partidak ${CP_SIMS} aldiz simulatuta.`)}</p>
+    <div class="cp-sim-lista">${sim.filas.map(f=>`<div class="cp-sim-f">
+      <div class="cp-sim-n">${f.pr.map(n=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span>`).join(' / ')}
+        <small>${f.g} ${f.g===1 ? tx('victoria ahora','garaipen orain') : tx('victorias ahora','garaipen orain')} · ${tx('previsión','aurreikuspena')} ≈ ${f.gm.toFixed(1)}</small></div>
+      <div class="cp-sim-bar" role="img" aria-label="${pc(f.pasa)}"><span style="width:${(f.pasa*100).toFixed(1)}%"></span></div>
+      <div class="cp-sim-pc">${pc(f.pasa)}</div>
+    </div>`).join('')}</div>
+    <p class="an-nota">${tx('Estimación orientativa: cada partido que falta se decide con la probabilidad del Elo de las dos parejas oficiales (doble vuelta, todos contra todos). A igualdad de victorias cuenta la diferencia de tantos actual. No tiene en cuenta lesiones ni sustituciones.',
+      'Estimazio orientagarria: falta den partida bakoitza bi bikote ofizialen Elo probabilitatearekin erabakitzen da (bi itzuli, denak denen aurka). Garaipenetan berdinduz gero, egungo tanto aldea kontatzen da. Ez ditu lesioak ez ordezkapenak kontuan hartzen.')}</p>
   </div>`;
 }
 

@@ -1700,3 +1700,14 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 .cpc-fin{font-size:.7rem;color:var(--muted);}
 @media (max-width:560px){ .cpv-grid{grid-template-columns:1fr;} .cpv-nombre{font-size:1.15rem;} }
 @media (prefers-reduced-motion: reduce){ .cpv-punto{animation:none;} .cpv-card,.cpc-card{transition:none;} }
+
+/* ── Simulador de la liguilla ── */
+.cp-sim-sub{font-size:.8rem;color:var(--muted);margin:.1rem 0 .8rem;}
+.cp-sim-lista{display:flex;flex-direction:column;gap:.55rem;}
+.cp-sim-f{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(80px,1fr) 3.2rem;gap:.7rem;align-items:center;}
+.cp-sim-n{font-weight:700;font-size:.86rem;min-width:0;}
+.cp-sim-n small{display:block;font-weight:400;font-size:.7rem;color:var(--muted);}
+.cp-sim-bar{height:10px;border-radius:999px;background:var(--border);overflow:hidden;}
+.cp-sim-bar span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--green),var(--green-dark));}
+.cp-sim-pc{font-family:var(--mono);font-weight:700;font-size:.85rem;text-align:right;}
+@media (max-width:560px){ .cp-sim-f{grid-template-columns:1fr 3rem;} .cp-sim-bar{grid-column:1/-1;grid-row:2;} }

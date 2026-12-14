@@ -212,6 +212,19 @@ class Web(unittest.TestCase):
             self.assertIn('vivo', pg.get_attribute('.cp-hero .cp-estado', 'class'))
             self.assertEqual(pg.locator('.cpv-card.on').count(), 1)
 
+    def test_simulador_de_la_liguilla(self):
+        # Parejas Serie B 2026 a mitad de liguilla: se recorta a los primeros
+        # partidos para que haya partidos por jugar sea cual sea la fecha
+        pg = self.pagina('#/campeonatos')
+        n = pg.evaluate("""() => {
+          const comp = Object.values(CAT_COMPETICIONES).find(c => c.nombre==='Campeonato Parejas Serie A 2026');
+          const parts = PARTIDOS.filter(p => p.competicion===comp.nombre && p.fase==='eliminatoria')
+            .sort((a,b)=>parseDate(a.fecha)-parseDate(b.fecha)).slice(0, 20);
+          const sim = cpSimular(comp, parts);
+          return [sim.quedan, sim.filas.length, Math.round(sim.filas.reduce((s,f)=>s+f.pasa,0))];
+        }""")
+        self.assertEqual(n, [36, 8, 4])   # 56 - 20 por jugar; 8 parejas; pasan 4
+
     def test_pestanas_del_campeonato(self):
         # Parejas Serie A 2026: campeones LASO / ALBISU
         pg = self.pagina('#/campeonato/COMP026')
