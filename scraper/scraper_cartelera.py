@@ -417,6 +417,57 @@ FUENTES = [
 ]
 
 
+def _clave(nombre):
+    import unicodedata
+    t = unicodedata.normalize("NFD", nombre.upper())
+    return "".join(c for c in t if c.isalnum())
+
+
+def _casi_igual(a, b):
+    """Una letra cambiada o dos letras seguidas intercambiadas (IZUTETA ~ IZTUETA)."""
+    if len(a) != len(b) or len(a) < 6:
+        return False
+    dif = [i for i in range(len(a)) if a[i] != b[i]]
+    if len(dif) == 1:
+        return True
+    return len(dif) == 2 and dif[1] == dif[0] + 1 and a[dif[0]] == b[dif[1]] and a[dif[1]] == b[dif[0]]
+
+
+def corregir_nombres(eventos, conocidos):
+    """Corrige erratas de la cartelera con los nombres de data/pelotaris.json:
+    una errata de una letra o un ordinal que falta (APEZETXEA -> APEZETXEA II),
+    solo cuando hay un único candidato. Devuelve las correcciones hechas."""
+    por_clave = {_clave(n): n for n in conocidos}
+    hechas = {}
+
+    def corregir(n):
+        if not n or n == "?" or _clave(n) in por_clave:
+            return n
+        k = _clave(n)
+        cand = [v for c, v in por_clave.items() if _casi_igual(k, c)]
+        if not cand:
+            cand = [v for v in conocidos if re.fullmatch(re.escape(n.strip().upper()) + r" (I{1,3}|IV|V|VI{0,3})", v.upper())]
+        if len(cand) == 1:
+            hechas[n] = cand[0]
+            return cand[0]
+        return n
+
+    for ev in eventos:
+        for m in ev.get("partidos", []):
+            for lado in ("eq1", "eq2"):
+                if m.get(lado):
+                    m[lado] = [corregir(n) for n in m[lado]]
+    return hechas
+
+
+def _pelotaris_conocidos():
+    try:
+        with open(os.path.join(DATA_DIR, "pelotaris.json"), encoding="utf-8") as fh:
+            return [p["nombre"] for p in json.load(fh)]
+    except (OSError, ValueError):
+        return []
+
+
 def main():
     por_fuente, fallos = [], []
     for nombre, url, parser in FUENTES:
@@ -433,6 +484,8 @@ def main():
         sys.exit(1)
 
     eventos = fusionar_eventos(por_fuente)
+    for mal, bien in corregir_nombres(eventos, _pelotaris_conocidos()).items():
+        print(f"  nombre corregido: {mal} -> {bien}")
     output = {
         "actualizado": datetime.now().strftime("%d/%m/%Y %H:%M"),
         "fuente": URL_BAIKO,
@@ -450,8 +503,10 @@ def main():
     for e in eventos:
         tag = " [PENDIENTE]" if e.get("pendiente") else ""
         print(f"  {e['fecha']} {e['hora']} | {e['fronton']} | {e.get('fuente')} | {len(e['partidos'])} partidos{tag}")
-    if fallos:
-        sys.exit(1)
+    # Si alguna fuente falla pero otra funciona, se avisa sin marcar la
+    # ejecución como fallida (así no llega un correo cada hora).
+    for nombre in fallos:
+        print(f"::warning title=Cartelera {nombre}::No se pudo leer la cartelera de {nombre}; se usa el resto de fuentes")
 
 
 if __name__ == "__main__":
