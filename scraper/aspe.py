@@ -115,9 +115,9 @@ def cartelera_aspe(html):
     import scraper_cartelera as SC   # aquí para evitar la importación circular
 
     soup = BeautifulSoup(html, "html.parser")
-    divs = soup.select("div.veventGrande")
+    divs = soup.select("div.veventGrande, div.vevent")
     if not divs:
-        raise RuntimeError("Aspe cartelera: no encontré ningún div.veventGrande (¿ha cambiado la web?)")
+        raise RuntimeError("Aspe cartelera: no encontré ningún div.vevent (¿ha cambiado la web?)")
     eventos = []
     for div in divs:
         fronton, ciudad = partir_lugar(_texto(div.select_one(".location")))
@@ -161,7 +161,9 @@ def cartelera_aspe(html):
             ev["cartel"].extend(t["titulos"] + ([" // ".join(t["jok"])] if t["jok"] else []))
             sin_pelotaris = t["jok"] and all(es_texto_competicion(j) or SIN_PELOTARIS_RE.match(j) for j in t["jok"])
             titulos = t["titulos"] + (t["jok"] if sin_pelotaris else [])
-            texto = " · ".join(titulos) or None
+            # Aspe pone el título (Serie A, Serie B, Final…) encima de cada
+            # partido de competición: uno sin título es de festival
+            texto = " · ".join(titulos) or "Festival"
             if texto and not ev["competicion"]:
                 comp = next((x for x in titulos if es_texto_competicion(x)), None)
                 ev["competicion"] = comp
