@@ -279,6 +279,9 @@ def parse_partidos(cartel_lines, fecha, fase, competicion):
     return partidos
 
 
+DESPEDIDA_RE = re.compile(r"despedida|homenaje|agurra|omenaldi", re.I)
+
+
 def _partido(eq1, eq2, raw, texto_evento, fecha, es_pareja, serie, anot, pendiente=False, etiqueta=None,
              textos_fase=()):
     texto = texto_evento or ""
@@ -287,6 +290,8 @@ def _partido(eq1, eq2, raw, texto_evento, fecha, es_pareja, serie, anot, pendien
     elif "mano a mano" in anot or "manomanista" in anot:
         texto = (texto + " manomanista").strip()
     try:
+        if DESPEDIDA_RE.search(" ".join([texto] + [t for t in textos_fase if t])):
+            raise ValueError("despedida u homenaje: festival")
         c = clasificar_partido(texto or None, fecha, es_pareja, serie, textos_fase=tuple(textos_fase) + (raw,))
     except ValueError:
         c = {"tipo": "festival" if es_pareja else "festival-mano", "competicion": "Festival",
@@ -361,6 +366,25 @@ def mismo_evento(a, b):
     return bool(ca) and ca == cb and (a.get("hora") or "") == (b.get("hora") or "")
 
 
+CAMPOS_CLASIF = ("tipo", "competicion", "modalidad", "categoria", "serie", "fase", "grupo", "jornada")
+
+
+def _copiar_clasificacion(origen, destino):
+    """Aspe pone el título (Serie A, Serie B…) encima de cada partido y deja
+    sin título los de festival; Baiko pone la jornada al evento entero y la
+    aplica también al partido de festival. Para los mismos cuatro pelotaris
+    se usa la clasificación de Aspe."""
+    jug = lambda p: frozenset(_clave(n) for n in p["eq1"] + p["eq2"] if n != "?")
+    por_jug = {jug(p): p for p in origen.get("partidos", []) if "?" not in p["eq1"] + p["eq2"]}
+    for p in destino.get("partidos", []):
+        q = por_jug.get(jug(p))
+        if q and q.get("tipo") != p.get("tipo"):
+            for k in CAMPOS_CLASIF:
+                p.pop(k, None)
+                if q.get(k) is not None:
+                    p[k] = q[k]
+
+
 def fusionar_eventos(por_fuente):
     """por_fuente: [(nombre, eventos)]. Todos los de la primera fuente y, de
     las demás, solo los eventos que no estén ya."""
@@ -370,7 +394,11 @@ def fusionar_eventos(por_fuente):
         # anunciar dos eventos distintos a la misma hora en el mismo frontón
         previos = list(todos)
         for ev in eventos:
-            if any(mismo_evento(ev, e) for e in previos):
+            iguales = [e for e in previos if mismo_evento(ev, e)]
+            if iguales:
+                if nombre == "aspe":
+                    for e in iguales:
+                        _copiar_clasificacion(ev, e)
                 continue
             ev["fuente"] = nombre
             todos.append(ev)
@@ -417,7 +445,7 @@ FUENTES = [
 ]
 
 
-def _clave(nombre):
+def _clave_nombre(nombre):
     import unicodedata
     t = unicodedata.normalize("NFD", nombre.upper())
     return "".join(c for c in t if c.isalnum())
@@ -437,13 +465,13 @@ def corregir_nombres(eventos, conocidos):
     """Corrige erratas de la cartelera con los nombres de data/pelotaris.json:
     una errata de una letra o un ordinal que falta (APEZETXEA -> APEZETXEA II),
     solo cuando hay un único candidato. Devuelve las correcciones hechas."""
-    por_clave = {_clave(n): n for n in conocidos}
+    por_clave = {_clave_nombre(n): n for n in conocidos}
     hechas = {}
 
     def corregir(n):
-        if not n or n == "?" or _clave(n) in por_clave:
+        if not n or n == "?" or _clave_nombre(n) in por_clave:
             return n
-        k = _clave(n)
+        k = _clave_nombre(n)
         cand = [v for c, v in por_clave.items() if _casi_igual(k, c)]
         if not cand:
             cand = [v for v in conocidos if re.fullmatch(re.escape(n.strip().upper()) + r" (I{1,3}|IV|V|VI{0,3})", v.upper())]

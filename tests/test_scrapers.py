@@ -611,3 +611,42 @@ class CorregirNombresCartelera(unittest.TestCase):
 
     def test_nombres_correctos_no_cambian(self):
         self.assertEqual(self.corregir('ALTUNA III', 'LASO'), (['ALTUNA III', 'LASO'], {}))
+
+
+class CarteleraAspeNueva(unittest.TestCase):
+    """Web de Aspe desde noviembre de 2026: div.vevent, lugar = ciudad y un
+    título corto (Serie A / Serie B) encima de cada partido de campeonato."""
+
+    @classmethod
+    def setUpClass(cls):
+        import aspe
+        cls.ev = aspe.cartelera_aspe(fixture('aspe_cartelera_2026.html'))
+
+    def test_lee_los_eventos(self):
+        self.assertEqual(len(self.ev), 29)
+        najera = self.ev[0]
+        self.assertEqual((najera['fecha'], najera['hora'], najera['fronton']), ('18/12/2026', '19:00', 'Nájera'))
+        self.assertIn('proticketing', najera['url'])
+
+    def test_sin_titulo_es_festival_y_con_serie_es_campeonato(self):
+        tipos = [(p['eq1'][0], p['tipo'], p['competicion']) for p in self.ev[0]['partidos']]
+        self.assertEqual(tipos, [('BAKAIKOA', 'festival', 'Festival'),
+                                 ('DARIO', 'campeonato-b', 'Campeonato Parejas Serie B 2027')])
+        self.assertEqual(self.ev[1]['partidos'][1]['tipo'], 'campeonato-a')
+
+    def test_aspe_corrige_la_clasificacion_de_baiko(self):
+        baiko = {'fecha': '18/12/2026', 'hora': '19:00', 'fronton': 'Nájera', 'partidos': [
+            SC._partido(['BAKAIKOA', 'SALAVERRI II'], ['EGIGUREN V', 'ALDABE'], 'x', '4ª Jornada', '18/12/2026', True, 'b', ''),
+            SC._partido(['DARÍO', 'LOZA'], ['SENAR', 'ESKIROZ'], 'x', '4ª Jornada', '18/12/2026', True, 'b', '')]}
+        # Como lo deja Baiko: la jornada del evento aplicada también al festival
+        baiko['partidos'][0].update({k: baiko['partidos'][1][k] for k in ('tipo', 'competicion', 'categoria', 'serie')})
+        ev = SC.fusionar_eventos([('baiko', [baiko]), ('aspe', [self.ev[0]])])
+        self.assertEqual(len(ev), 1)
+        self.assertEqual([p['tipo'] for p in ev[0]['partidos']], ['festival', 'campeonato-b'])
+
+
+class DespedidasSonFestival(unittest.TestCase):
+    def test_despedida(self):
+        p = SC._partido(['ZUBIZARRETA III', 'ZUBIZARRETA IV'], ['SENAR', 'ALBISU'], 'x', None, '16/12/2026', True, None, '',
+                        textos_fase=('Despedida de Zubizarreta III', None))
+        self.assertEqual(p['categoria'], 'festival')
