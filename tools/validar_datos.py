@@ -36,7 +36,7 @@ import os
 import re
 import sys
 import unicodedata
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scraper'))
@@ -135,6 +135,7 @@ def main():
 
     manana = date.today() + timedelta(days=1)
     vistos = {}
+    dia_pel = defaultdict(list)
     c_pel, c_fro, c_cmp = Counter(), Counter(), Counter()
 
     for n, p in enumerate(partidos):
@@ -226,6 +227,28 @@ def main():
         if firma in vistos:
             error(f"{ref}: duplicado de #{vistos[firma]} (misma fecha y pelotaris)")
         vistos[firma] = n
+        for pid in jugadores:
+            dia_pel[(p['fecha'], pid)].append(n)
+
+    # Un pelotari no juega dos partidos el mismo día (casi siempre es un duplicado
+    # con los pelotaris mal emparejados o una fecha equivocada)
+    for (fecha, pid), ns in dia_pel.items():
+        if len(ns) > 1:
+            aviso(f"{(pelotaris.get(pid) or {}).get('nombre', pid)} juega {len(ns)} partidos el {fecha} (#{', #'.join(map(str, ns))})")
+
+    # Parejas oficiales fijadas a mano en competiciones.json
+    for c in comps.values():
+        if 'parejas' not in c:
+            continue
+        ids = [i for pr in c['parejas'] for i in pr]
+        if any(len(pr) != 2 for pr in c['parejas']):
+            error(f"competición {c['id']} {c['nombre']}: cada pareja oficial debe tener 2 pelotaris")
+        for i in ids:
+            if i not in pelotaris:
+                error(f"competición {c['id']} {c['nombre']}: pareja oficial con pelotari {i} que no existe")
+        for i, k in Counter(ids).items():
+            if k > 1:
+                error(f"competición {c['id']} {c['nombre']}: {i} está en {k} parejas oficiales")
 
     for items, cuenta, etiqueta in ((pelotaris, c_pel, 'pelotari'), (frontones, c_fro, 'frontón'),
                                      (comps, c_cmp, 'competición')):
