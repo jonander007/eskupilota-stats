@@ -589,3 +589,25 @@ class Empresas(unittest.TestCase):
                     'ZUBIZARRETA IV', 'ALBERDI', 'ALBERDI II', 'LASO']
         self.assertEqual(encontrados(catalogo, html),
                          {'P.ETXEBERRIA', 'PEÑA II', 'ALTUNA III', 'DARÍO', 'ZUBIZARRETA IV', 'ALBERDI II'})
+
+
+class CorregirNombresCartelera(unittest.TestCase):
+    CONOCIDOS = ['IZTUETA', 'APEZETXEA II', 'LASO', 'ALTUNA III', 'ZUBIZARRETA III', 'ZUBIZARRETA IV']
+
+    def corregir(self, *nombres):
+        ev = [{'partidos': [{'eq1': list(nombres), 'eq2': ['?']}]}]
+        hechas = SC.corregir_nombres(ev, self.CONOCIDOS)
+        return ev[0]['partidos'][0]['eq1'], hechas
+
+    def test_letras_intercambiadas(self):
+        self.assertEqual(self.corregir('LASO', 'IZUTETA'), (['LASO', 'IZTUETA'], {'IZUTETA': 'IZTUETA'}))
+
+    def test_ordinal_que_falta(self):
+        self.assertEqual(self.corregir('APEZETXEA')[0], ['APEZETXEA II'])
+
+    def test_no_adivina_si_hay_varios(self):
+        # ZUBIZARRETA podría ser III o IV: se deja como está
+        self.assertEqual(self.corregir('ZUBIZARRETA', '?')[0], ['ZUBIZARRETA', '?'])
+
+    def test_nombres_correctos_no_cambian(self):
+        self.assertEqual(self.corregir('ALTUNA III', 'LASO'), (['ALTUNA III', 'LASO'], {}))
