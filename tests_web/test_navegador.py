@@ -199,10 +199,23 @@ class Web(unittest.TestCase):
         self.assertTrue(pg.evaluate('location.hash').endswith('/clasificacion'))
         self.assertGreater(pg.locator('#campContent table tbody tr').count(), 3)
 
+    def test_portada_de_campeonatos(self):
+        pg = self.pagina('#/campeonatos')
+        # Últimos campeones: tarjetas que abren su competición
+        self.assertGreater(pg.locator('.cpc-card').count(), 2)
+        pg.click('.cpc-card >> nth=1')
+        self.assertIn('fin', pg.get_attribute('.cp-hero .cp-estado', 'class'))
+        self.assertEqual(pg.locator('.cpc-card.on').count(), 1)
+        # Los que se juegan ahora (si los hay) salen destacados y abren su ficha en juego
+        if pg.locator('.cpv-card').count():
+            pg.click('.cpv-card >> nth=0')
+            self.assertIn('vivo', pg.get_attribute('.cp-hero .cp-estado', 'class'))
+            self.assertEqual(pg.locator('.cpv-card.on').count(), 1)
+
     def test_pestanas_del_campeonato(self):
         # Parejas Serie A 2026: campeones LASO / ALBISU
         pg = self.pagina('#/campeonato/COMP026')
-        self.assertIn('fin', pg.get_attribute('.cp-estado', 'class'))
+        self.assertIn('fin', pg.get_attribute('.cp-hero .cp-estado', 'class'))
         self.assertIn('LASO', pg.inner_text('.an-campeon-nombre'))
         # Partidos: 12 por fase, «Ver todos» y buscador
         pg.click('#cpTab-partidos')

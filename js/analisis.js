@@ -991,22 +991,124 @@ function buildCampeonatos(){
   const bases = {};
   comps.forEach(c => (bases[baseComp(c.nombre)] = bases[baseComp(c.nombre)] || []).push(c));
   const cat = b => (CAT_COMPETICIONES[bases[b][0].id]||{}).categoria || 'campeonato';
+  const vivas = new Set(campeonatosEnJuego().map(c=>baseComp(c.nombre)));
   const GRUPOS = [['campeonato', tx('Campeonatos','Txapelketak')], ['torneo', tx('Torneos','Torneoak')], ['desafio', tx('Desafíos','Desafioak')]];
   sel.innerHTML = GRUPOS.map(([k, titulo]) => {
     const nombre = b => tComp(bases[b][0].nombre);
     const suyas = Object.keys(bases).filter(b => cat(b)===k).sort((x,y) => nombre(x).localeCompare(nombre(y)));
     return suyas.length ? `<optgroup label="${h(titulo)}">${suyas.map(b =>
-      `<option value="${h(b)}">${h(nombre(b))}</option>`).join('')}</optgroup>` : '';
+      `<option value="${h(b)}">${vivas.has(b)?'● ':''}${h(nombre(b))}${vivas.has(b)?' · '+tx('en juego','jokoan'):''}</option>`).join('')}</optgroup>` : '';
   }).join('');
   _campBases = bases;
   if(!_campActual && comps.length){
     // Por defecto, el campeonato (no torneo) que se jugó más recientemente
-    _campActual = (comps.find(c=>c.nombre.startsWith('Campeonato'))||comps[0]).id;
+    const vivo = campeonatosEnJuego()[0];
+    _campActual = (vivo || comps.find(c=>c.nombre.startsWith('Campeonato'))||comps[0]).id;
   }
   if(_campActual) sincronizarFiltrosCamp(_campActual);
 }
 
 let _campBases = {};
+
+// ── Portada de la sección: lo que se juega ahora y los últimos campeones ──
+// Una competición está "en juego" si no tiene final y se ha jugado en el
+// último mes o tiene partidos próximos en la cartelera.
+let _cartCampPromesa = null;
+function cartelaCamp(){
+  if(typeof _carteleraData!=='undefined' && _carteleraData) return _carteleraData;
+  if(!_cartCampPromesa) _cartCampPromesa = fetch(datosUrl('cartelera.json?_='+Date.now()))
+    .then(r=>r.ok?r.json():null).then(d=>{ if(d){ _cartCampData = d; pintarPortadaCamp(); } }).catch(()=>{});
+  return _cartCampData;
+}
+let _cartCampData = null;
+
+// Próximos partidos de la cartelera de cada competición (sin despedidas ni festivales)
+function proximosCamp(){
+  const data = cartelaCamp(), hoy = new Date(); hoy.setHours(0,0,0,0);
+  const por = {};
+  ((data && data.partidos) || []).forEach(ev=>{
+    if(/despedida|homenaje|festival|exhibici|agurra|omenaldi/i.test(ev.fase||'')) return;
+    const d = parseDate(ev.fecha||''); if(!(d>=hoy)) return;
+    (ev.partidos||[]).forEach(m=>{ if(m.competicion) (por[m.competicion] = por[m.competicion] || []).push({ev, m, d}); });
+  });
+  Object.values(por).forEach(l=>l.sort((a,b)=>a.d-b.d));
+  return por;
+}
+
+function campeonatosEnJuego(){
+  const prox = proximosCamp(), limite = Date.now() - 30*864e5;
+  return competicionesOficiales().filter(c=>{
+    const final = PARTIDOS.some(p=>p.competicion===c.nombre && p.fase==='final');
+    return !final && (c.ultima.getTime() >= limite || prox[c.nombre]);
+  }).map(c=>({...c, prox: prox[c.nombre] || []}))
+    .sort((a,b)=>a.nombre.localeCompare(b.nombre));   // Serie A antes que Serie B
+}
+const campEstaEnJuego = nombre => campeonatosEnJuego().some(c=>c.nombre===nombre);
+
+const CP_CAT = {campeonato:['Campeonato','Txapelketa'], torneo:['Torneo','Torneoa'], desafio:['Desafío','Desafioa']};
+const cpKicker = comp => {
+  const cat = comp.categoria || 'campeonato', serie = (comp.nombre.match(/\bSerie ([AB])\b/)||[])[1];
+  return tx(...(CP_CAT[cat]||[cat,cat])) + (serie ? ` · ${tx('Serie','Seriea')} ${serie}` : '');
+};
+
+function tarjetaEnJuego(c){
+  const comp = CAT_COMPETICIONES[c.id];
+  const parts = PARTIDOS.filter(p=>p.competicion===c.nombre).sort((a,b)=>parseDate(b.fecha)-parseDate(a.fecha));
+  const ult = parts[0];
+  const parejas = parts.some(p=>p.equipo1.zaguero);
+  const tabla = parts.length ? cpTabla(parts, parejas?'equipos':'pelotaris', comp) : [];
+  const lider = tabla[0];
+  const jornada = Math.max(0, ...parts.filter(p=>p.fase==='liga').map(p=>+p.jornada||0));
+  const etapa = ult ? (ult.fase==='liga' && jornada ? t('lbl_jornada').replace('{n}', jornada) : ult.fase ? t('fase_'+ult.fase) : '') : '';
+  const prox = c.prox[0];
+  const res = p => { const g = p.ganador==='equipo1';
+    return `<span class="${g?'gana':''}">${h(neq(p.equipo1))}</span> <b>${p.puntos1}–${p.puntos2}</b> <span class="${g?'':'gana'}">${h(neq(p.equipo2))}</span>`; };
+  return `<button type="button" class="cpv-card cat-${h(comp.categoria||'campeonato')} ${c.id===_campActual?'on':''}" onclick="renderCampeonato('${c.id}','resumen')"
+      aria-label="${h(tComp(c.nombre))}">
+    <div class="cpv-top"><span class="cpv-kicker">${h(cpKicker(comp))}</span><span class="cp-estado vivo">${tx('En juego','Jokoan')}</span></div>
+    <div class="cpv-nombre">${h(tComp(c.nombre))} <span>${anioComp(c.nombre)}</span></div>
+    <div class="cpv-meta">${etapa?`<span>${h(etapa)}</span> · `:''}${nPartidos(parts.length)}</div>
+    ${lider ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Líder','Liderra')}</span>
+      <span class="cpv-val"><b>${h(lider[0])}</b> <i>${lider[1].g}–${lider[1].p}</i></span></div>` : ''}
+    ${ult ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Último','Azkena')}</span><span class="cpv-val cpv-res">${res(ult)}</span></div>` : ''}
+    ${prox ? `<div class="cpv-fila"><span class="cpv-lbl">${tx('Próximo','Hurrengoa')}</span>
+      <span class="cpv-val">${prox.ev.fecha.slice(0,5)}${prox.ev.hora?' · '+h(prox.ev.hora):''} · ${h(prox.ev.fronton||'')}
+      ${prox.m.eq1&&prox.m.eq1.length?`<small>${h(prox.m.eq1.join(' – '))} vs ${h((prox.m.eq2||[]).join(' – '))}</small>`:''}</span></div>` : ''}
+    <div class="cpv-cta">${tx('Ver campeonato','Txapelketa ikusi')} →</div>
+  </button>`;
+}
+
+function tarjetaCampeon(c){
+  const comp = CAT_COMPETICIONES[c.id];
+  const final = PARTIDOS.find(p=>p.competicion===c.nombre && p.fase==='final');
+  const g = final.ganador, per = g==='equipo1'?'equipo2':'equipo1';
+  const pt = eq => eq==='equipo1'?final.puntos1:final.puntos2;
+  return `<button type="button" class="cpc-card cat-${h(comp.categoria||'campeonato')} ${c.id===_campActual?'on':''}" onclick="renderCampeonato('${c.id}','resumen')">
+    <span class="cpc-ic" aria-hidden="true">🏆</span>
+    <span class="cpc-txt">
+      <span class="cpc-kicker">${h(tComp(c.nombre))} ${anioComp(c.nombre)}</span>
+      <span class="cpc-camp">${h(neq(final[g]))}</span>
+      <span class="cpc-fin">${pt(g)}–${pt(per)} · ${h(neq(final[per]))} · ${final.fecha}</span>
+    </span>
+  </button>`;
+}
+
+function pintarPortadaCamp(){
+  const el = document.getElementById('campPortada');
+  if(!el || typeof PARTIDOS==='undefined' || !PARTIDOS.length) return;
+  const vivos = campeonatosEnJuego();
+  const terminados = competicionesOficiales()
+    .filter(c=>PARTIDOS.some(p=>p.competicion===c.nombre && p.fase==='final')).slice(0, 6);
+  el.innerHTML = `
+    ${vivos.length ? `<div class="cpv-bloque">
+      <div class="cpv-tit"><span class="cpv-punto" aria-hidden="true"></span>${tx('Se juegan ahora','Orain jokatzen')} <span class="cpv-n">${vivos.length}</span></div>
+      <div class="cpv-grid">${vivos.map(tarjetaEnJuego).join('')}</div>
+    </div>` : ''}
+    ${terminados.length ? `<div class="cpc-bloque">
+      <div class="cpv-tit">${tx('Últimos campeones','Azken txapeldunak')}</div>
+      <div class="cpc-fila">${terminados.map(tarjetaCampeon).join('')}</div>
+    </div>` : ''}`;
+}
 
 // Pone los dos filtros (competición y año) en la competición id
 function sincronizarFiltrosCamp(id){
@@ -1191,6 +1293,7 @@ function renderCampeonato(id, tab){
   if(CP_TABS.includes(tab)) _campTab = tab;
   _campActual = comp.id;
   sincronizarFiltrosCamp(comp.id);
+  pintarPortadaCamp();
   // Sustituye la entrada del historial: así "atrás" vuelve a la sección anterior
   setHash('#/campeonato/'+comp.id+(_campTab!=='resumen'?'/'+_campTab:''), true);
 
@@ -1225,7 +1328,7 @@ function cpCabecera(comp, parts){
     <div class="cp-hero-top">
       <div>
         <div class="cp-kicker">${h({campeonato:tx('Campeonato','Txapelketa'), torneo:tx('Torneo','Torneoa'), desafio:tx('Desafío','Desafioa')}[cat]||cat)}${serie?` · ${tx('Serie','Seriea')} ${serie}`:''}
-          <span class="cp-estado ${final?'fin':'vivo'}">${final ? tx('Finalizado','Amaituta') : tx('En juego','Jokoan')}</span></div>
+          ${(v=>`<span class="cp-estado ${v?'vivo':'fin'}">${v ? tx('En juego','Jokoan') : tx('Finalizado','Amaituta')}</span>`)(!final && campEstaEnJuego(comp.nombre))}</div>
         <div class="an-camp-nombre">${h(tComp(comp.nombre))} ${anioComp(comp.nombre)}</div>
         <div class="cp-meta">${nPartidos(parts.length)} · ${parts[parts.length-1].fecha} → ${parts[0].fecha} · ${frontones} ${frontones===1?tx('frontón','frontoi'):tx('frontones','frontoi')}</div>
       </div>

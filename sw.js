@@ -1,4 +1,4 @@
-const CACHE = 'eskupilota-v72';
+const CACHE = 'eskupilota-v73';
 const PREFS = 'eskupilota-prefs';   // pelotaris seguidos y avisos ya dados (los escribe la web)
 
 // Todo lo necesario para que la web arranque sin conexión
