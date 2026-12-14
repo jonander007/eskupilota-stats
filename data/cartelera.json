@@ -1,120 +1,10 @@
 {
-  "actualizado": "13/12/2026 12:02",
+  "actualizado": "14/12/2026 02:24",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "13/12/2026",
-      "hora": "17:15",
-      "fronton": "Bizkaia Frontoia",
-      "ciudad": "Bilbao",
-      "fase": "3ª Jornada - Pilota Jaia",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "ARTOLA – ALBISU // LASO – LANDA (Serie A)"
-      ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077933/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "eq2": [
-            "ZUBIZARRETA IV",
-            "IMAZ"
-          ],
-          "raw": "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 3
-        },
-        {
-          "eq1": [
-            "ARTOLA",
-            "ALBISU"
-          ],
-          "eq2": [
-            "LASO",
-            "LANDA"
-          ],
-          "raw": "ARTOLA – ALBISU // LASO – LANDA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "13/12/2026",
-      "hora": "18:00",
-      "fronton": "Ederrena",
-      "ciudad": "Urretxu",
-      "fase": "3ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – EROSTARBE // REKALDE – GABIRONDO (Serie B)",
-        "P.ETXEBERRIA – MARTIJA // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "EROSTARBE"
-          ],
-          "eq2": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "raw": "SALABERRIA – EROSTARBE // REKALDE – GABIRONDO (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 3
-        },
-        {
-          "eq1": [
-            "P.ETXEBERRIA",
-            "MARTIJA"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "P.ETXEBERRIA – MARTIJA // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "16/12/2026",
       "hora": "17:30",
@@ -1673,6 +1563,116 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "13/12/2026",
+      "hora": "17:15",
+      "fronton": "Bizkaia Frontoia",
+      "ciudad": "Bilbao",
+      "fase": "3ª Jornada - Pilota Jaia",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "ARTOLA – ALBISU // LASO – LANDA (Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077933/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 3
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "ARTOLA – ALBISU // LASO – LANDA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 3
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "13/12/2026",
+      "hora": "18:00",
+      "fronton": "Ederrena",
+      "ciudad": "Urretxu",
+      "fase": "3ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – EROSTARBE // REKALDE – GABIRONDO (Serie B)",
+        "P.ETXEBERRIA – MARTIJA // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": null,
+      "agotado": true,
+      "url": null,
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "EROSTARBE"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "SALABERRIA – EROSTARBE // REKALDE – GABIRONDO (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 3
+        },
+        {
+          "eq1": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "P.ETXEBERRIA – MARTIJA // ZABALA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 3
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "12/12/2026",
       "hora": "17:15",
