@@ -95,3 +95,11 @@ class Publicar(unittest.TestCase):
         self.assertEqual(posts[2][1]['media_type'], 'CAROUSEL')
         self.assertEqual(posts[3][0], '123/media_publish')
         self.assertTrue(mid)
+
+
+class Cuenta(unittest.TestCase):
+    def test_dice_la_cuenta_sin_publicar(self):
+        with mock.patch.dict(os.environ, {'IG_ACCESS_TOKEN': 't', 'IG_USER_ID': '1784'}), \
+                mock.patch.object(IG, 'api', return_value={'username': 'eskupilotastats', 'name': 'E'}) as api:
+            self.assertEqual(IG.cuenta(), 0)
+        self.assertEqual(api.call_args[0][:2], ('GET', '1784'))
