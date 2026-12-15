@@ -1,5 +1,5 @@
 {
-  "actualizado": "15/12/2026 14:57",
+  "actualizado": "15/12/2026 15:21",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -2216,7 +2216,7 @@
       "competicion": "Campeonato Parejas",
       "cartel": [
         "XX – XX // XX – XX",
-        "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)"
+        "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)"
       ],
       "precio": "0",
       "agotado": false,
@@ -2248,10 +2248,10 @@
             "LIZEAGA"
           ],
           "eq2": [
-            "MURUA",
-            "ESKUZA"
+            "SALABERRIA",
+            "BIKUÑA"
           ],
-          "raw": "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
+          "raw": "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
