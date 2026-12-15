@@ -302,62 +302,38 @@ def html_clasificacion(c):
     return paginas
 
 
-PRESENTACION_ES = """👋 ¡Hola! Eskupilota Stats llega a Instagram.
+# Presentación de la cuenta: solo el logo (ig/logo.jpg) y qué hace la app
+LOGO = 'ig/logo.jpg'
 
-Desde hoy, aquí vas a encontrar cada día y de forma automática:
-🏆 Los resultados de la pelota a mano profesional
-📅 La cartelera de la semana, con el pronóstico de cada partido
-📈 La clasificación de los campeonatos y quién tiene más opciones de llegar a semifinales
+PRESENTACION_ES = """👋 ¡Hola! Esto es Eskupilota Stats, la app y web de estadísticas de la pelota a mano profesional.
 
-Y todas las estadísticas, el Elo de cada pelotari y la porra en eskupilotastats.com"""
+¿Qué puedes hacer en eskupilotastats.com?
+🏆 Resultados de todos los partidos de Baiko y Aspe desde 2022
+👤 La ficha de cada pelotari: victorias, mejores parejas, rivales, frontones y evolución
+📊 Ranking Elo y comparador entre pelotaris
+🏟️ Estadísticas de cada frontón
+🏅 Campeonatos con clasificación, cuadro y quién tiene más opciones de pasar
+📅 Cartelera con el pronóstico de cada partido
+🎯 Porra para jugar con tus amigos
 
-PRESENTACION_EU = """👋 Kaixo! Eskupilota Stats Instagramera iritsi da.
+En esta cuenta publicaremos cada día los resultados, la cartelera de la semana y la clasificación de los campeonatos."""
 
-Gaurtik aurrera, egunero eta automatikoki, hemen aurkituko dituzu:
-🏆 Esku pilota profesionaleko emaitzak
-📅 Asteko kartelera, partida bakoitzaren pronostikoarekin
-📈 Txapelketen sailkapena eta finalerdietara iristeko aukera gehien dituztenak
+PRESENTACION_EU = """👋 Kaixo! Hau Eskupilota Stats da, esku pilota profesionalaren estatistiken aplikazioa eta webgunea.
 
-Eta estatistika guztiak, pilotari bakoitzaren Elo-a eta porra, eskupilotastats.com webgunean"""
+Zer egin dezakezu eskupilotastats.com-en?
+🏆 Baiko eta Aspeko partida guztien emaitzak, 2022tik aurrera
+👤 Pilotari bakoitzaren fitxa: garaipenak, bikote onenak, aurkariak, frontoiak eta bilakaera
+📊 Elo sailkapena eta pilotarien arteko konparatzailea
+🏟️ Frontoi bakoitzaren estatistikak
+🏅 Txapelketak: sailkapena, koadroa eta aurrera egiteko aukera gehien nork duen
+📅 Kartelera, partida bakoitzaren pronostikoarekin
+🎯 Porra, lagunekin jokatzeko
+
+Kontu honetan egunero argitaratuko ditugu emaitzak, asteko kartelera eta txapelketen sailkapena."""
 
 
 def texto_presentacion():
     return '\n\n'.join([PRESENTACION_ES, '— — —', PRESENTACION_EU, HASHTAGS])
-
-
-def html_presentacion():
-    puntos = [('🏆', 'Resultados', 'Emaitzak', 'cada día · egunero'),
-              ('🎯', 'Cartelera y pronóstico', 'Kartelera eta pronostikoa', 'cada lunes · astelehenero'),
-              ('📈', 'Clasificación y simulación', 'Sailkapena eta simulazioa', 'cada jornada · jardunaldi bakoitzean')]
-    filas = ''.join(f"""<div class="pr-f"><span class="pr-ic">{ic}</span><span class="pr-t"><b>{E(es)}</b><i>{E(eu)}</i><small>{E(cu)}</small></span>
-</div>""" for ic, es, eu, cu in puntos)
-    return f"""<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@600&display=block" rel="stylesheet">
-<style>{CSS}
-body{{background:radial-gradient(circle at 30% 20%,#00a04c 0%,#007A3D 35%,#004d26 100%);color:#fff;align-items:center;text-align:center}}
-body::after{{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:#C8102E}}
-.pr-logo{{width:300px;height:300px;margin-top:92px;border-radius:66px;box-shadow:0 24px 60px rgba(0,0,0,.35)}}
-.pr-hola{{margin-top:46px;font:800 128px/.9 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em}}
-.pr-hola span{{color:#ffd6dc}}
-.pr-sub{{margin-top:18px;font:600 34px/1.3 Inter,sans-serif;opacity:.95}}
-.pr-sub i{{display:block;font-style:normal;opacity:.75;font-size:30px}}
-.pr-lista{{margin:52px 70px 0;display:flex;flex-direction:column;gap:18px;width:940px}}
-.pr-f{{display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.18);
-  border-radius:24px;padding:20px 28px;text-align:left}}
-.pr-ic{{font-size:50px}}
-.pr-t{{flex:1;display:flex;flex-direction:column}}
-.pr-t b{{font:700 40px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase}}
-.pr-t i{{font:500 26px Inter,sans-serif;font-style:normal;opacity:.8}}
-.pr-t small{{margin-top:6px;font:600 19px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#ffd6dc}}
-.pr-web{{margin-top:auto;margin-bottom:58px;font:700 34px 'JetBrains Mono',monospace;letter-spacing:.04em}}
-.pr-web b{{color:#ffd6dc}}
-</style></head><body>
-<img class="pr-logo" src="icon-512.png" alt="">
-<div class="pr-hola">Kaixo! <span>·</span> ¡Hola!</div>
-<div class="pr-sub">Eskupilota Stats llega a Instagram<i>Eskupilota Stats Instagramera iritsi da</i></div>
-<div class="pr-lista">{filas}</div>
-<div class="pr-web">eskupilota<b>stats</b>.com</div>
-</body></html>"""
 
 
 def pc(x):
@@ -493,8 +469,7 @@ def generar(tipo='auto', fecha=None, forzar=False, ahora=None):
 
         # Presentación de la cuenta (solo a mano)
         if tipo == 'presentacion' and not hecho('presentacion'):
-            imgs = renderizar(ctx, url, [html_presentacion()], f'{sello}-presentacion')
-            posts.append({'clave': 'presentacion', 'imagenes': imgs, 'texto': texto_presentacion()})
+            posts.append({'clave': 'presentacion', 'imagenes': [LOGO], 'texto': texto_presentacion()})
 
         # Clasificación de los campeonatos en juego (lunes por la noche)
         if tipo == 'clasificacion' or (tipo == 'auto' and hoy.weekday() == 0 and ahora.hour >= 20):
