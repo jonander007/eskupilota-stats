@@ -1,5 +1,5 @@
 {
-  "actualizado": "15/12/2026 08:28",
+  "actualizado": "15/12/2026 12:18",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -155,8 +155,8 @@
       "fase": "4ª Jornada Campionat Má Parelles",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "ELORDI – ZABALETA // LASO – LANDA (Serie A)"
+        "SALABERRIA – GASKUE // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "ELORDI – BIKUÑA // LASO – LANDA (Serie A)"
       ],
       "precio": "25.00",
       "agotado": false,
@@ -166,13 +166,13 @@
         {
           "eq1": [
             "SALABERRIA",
-            "BIKUÑA"
+            "GASKUE"
           ],
           "eq2": [
             "ZUBIZARRETA IV",
             "IMAZ"
           ],
-          "raw": "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "raw": "SALABERRIA – GASKUE // ZUBIZARRETA IV – IMAZ (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -184,13 +184,13 @@
         {
           "eq1": [
             "ELORDI",
-            "ZABALETA"
+            "BIKUÑA"
           ],
           "eq2": [
             "LASO",
             "LANDA"
           ],
-          "raw": "ELORDI – ZABALETA // LASO – LANDA (Serie A)",
+          "raw": "ELORDI – BIKUÑA // LASO – LANDA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -1974,13 +1974,67 @@
             "IZTUETA ("
           ],
           "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a"
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "22/01/2027",
+      "hora": "19:00",
+      "fronton": "Arroyo I",
+      "ciudad": "Oion",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "SENAR – ESKIROZ // MURUA – ESKUZA (Serie B)"
+      ],
+      "precio": "0",
+      "agotado": false,
+      "url": null,
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "b",
           "fase": "liga",
-          "jornada": 11
+          "jornada": 12,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "eq2": [
+            "MURUA",
+            "ESKUZA"
+          ],
+          "raw": "SENAR – ESKIROZ // MURUA – ESKUZA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 12
         }
       ],
       "fuente": "baiko"
@@ -2383,7 +2437,7 @@
       "competicion": "Campeonato Parejas",
       "cartel": [
         "XX – XX // XX – XX",
-        "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)"
+        "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)"
       ],
       "precio": "20.00",
       "agotado": false,
@@ -2415,17 +2469,15 @@
             "LIZEAGA"
           ],
           "eq2": [
-            "SALABERRIA",
-            "BIKUÑA"
+            "MURUA",
+            "ESKUZA"
           ],
-          "raw": "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "raw": "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 13
+          "serie": "a"
         }
       ],
       "fuente": "baiko"
@@ -2547,7 +2599,7 @@
       "hora": "17:15",
       "fronton": "Adarraga",
       "ciudad": "Logroño",
-      "fase": "12ª Jornada",
+      "fase": "14ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
         "XX – XX // XX – XX",
@@ -2574,7 +2626,7 @@
           "categoria": "campeonato",
           "serie": "a",
           "fase": "liga",
-          "jornada": 12,
+          "jornada": 14,
           "pendiente": true
         },
         {
@@ -2593,44 +2645,28 @@
           "categoria": "campeonato",
           "serie": "a",
           "fase": "liga",
-          "jornada": 12,
+          "jornada": 14,
           "pendiente": true
         }
       ],
       "fuente": "baiko"
     },
     {
-      "fecha": "12/02/2027",
-      "hora": "20:45",
-      "fronton": "Amorebieta IV",
-      "ciudad": "Amorebieta IV",
-      "fase": null,
-      "competicion": null,
+      "fecha": "07/02/2027",
+      "hora": "17:15",
+      "fronton": "Beotibar",
+      "ciudad": "Tolosa",
+      "fase": "14ª Jornada",
+      "competicion": "Campeonato Parejas",
       "cartel": [
-        "Playin (5ª // 6ª)",
-        "Campeonato Parejas",
         "XX – XX // XX – XX",
-        "Playin (5ª // 6ª – Serie A)"
+        "XX – XX // XX – XX (Serie A)"
       ],
-      "precio": "20.00",
+      "precio": "25.00",
       "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075646/select?viewCode=",
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103664/select?viewCode=",
       "tv": false,
       "partidos": [
-        {
-          "eq1": [
-            "Playin (5ª"
-          ],
-          "eq2": [
-            "6ª)"
-          ],
-          "raw": "Playin (5ª // 6ª)",
-          "tipo": "festival-mano",
-          "competicion": "Festival",
-          "modalidad": "mano",
-          "categoria": "festival",
-          "serie": null
-        },
         {
           "eq1": [
             "?",
@@ -2646,111 +2682,281 @@
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
           "pendiente": true
         },
         {
           "eq1": [
-            "Playin (5ª",
+            "?",
             "?"
           ],
           "eq2": [
-            "6ª",
-            "Serie A)"
+            "?",
+            "?"
           ],
-          "raw": "Playin (5ª // 6ª – Serie A)",
+          "raw": "XX – XX // XX – XX (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
           "pendiente": true
         }
       ],
       "fuente": "baiko"
     },
     {
+      "fecha": "08/02/2027",
+      "hora": "17:15",
+      "fronton": "Beotibar",
+      "ciudad": "Tolosa",
+      "fase": "14ª Jornada + Play in serie B",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "3º // 4º (Play in – Serie B)",
+        "XX – XX // XX – XX (Serie A)",
+        "5º // 6º (Play in – Serie B)"
+      ],
+      "precio": "28.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103666/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "3º",
+            "?"
+          ],
+          "eq2": [
+            "4º (Play in",
+            "Serie B)"
+          ],
+          "raw": "3º // 4º (Play in – Serie B)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "5º",
+            "?"
+          ],
+          "eq2": [
+            "6º (Play in",
+            "Serie B)"
+          ],
+          "raw": "5º // 6º (Play in – Serie B)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "12/02/2027",
+      "hora": "20:45",
+      "fronton": "Amorebieta-Zornotza",
+      "ciudad": "Amorebieta-Zornotza",
+      "fase": null,
+      "competicion": "Serie A",
+      "cartel": [
+        "XXX - XXX // XXX - XXX",
+        "Serie A",
+        "Playin - 5.a vs 6.a // Playin - 5º vs 6º"
+      ],
+      "precio": null,
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075646/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XXX - XXX // XXX - XXX",
+          "tipo": "festival",
+          "competicion": "Festival",
+          "modalidad": "parejas",
+          "categoria": "festival",
+          "serie": null,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "PLAYIN",
+            "5.A VS 6.A"
+          ],
+          "eq2": [
+            "PLAYIN",
+            "5º VS 6º"
+          ],
+          "raw": "Playin - 5.a vs 6.a // Playin - 5º vs 6º",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a"
+        }
+      ],
+      "fuente": "aspe"
+    },
+    {
       "fecha": "13/02/2027",
       "hora": "17:15",
       "fronton": "Labrit",
-      "ciudad": "Iruñea/Pamplona",
-      "fase": "Playin",
-      "competicion": "Campeonato Parejas",
+      "ciudad": "Iruñea-Pamplona",
+      "fase": null,
+      "competicion": "Serie B",
       "cartel": [
-        "3ª // 6ª (Serie B)",
-        "4ª // 5ª",
-        "(Serie B)"
+        "Serie B",
+        "3.a vs 6.a // 3º vs 6º",
+        "Serie B",
+        "4.a vs 5.a // 4º vs 5º"
       ],
-      "precio": "25.00",
+      "precio": null,
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077922/select?viewCode=",
       "tv": false,
       "partidos": [
         {
           "eq1": [
-            "3ª"
+            "3.A VS 6.A"
           ],
           "eq2": [
-            "6ª"
+            "3º VS 6º"
           ],
-          "raw": "3ª // 6ª (Serie B)",
-          "tipo": "festival-mano",
-          "competicion": "Festival",
+          "raw": "3.a vs 6.a // 3º vs 6º",
+          "tipo": "manomanista-b",
+          "competicion": "Campeonato Manomanista Serie B 2027",
           "modalidad": "mano",
-          "categoria": "festival",
-          "serie": null
+          "categoria": "campeonato",
+          "serie": "b"
         },
         {
           "eq1": [
-            "4ª"
+            "4.A VS 5.A"
           ],
           "eq2": [
-            "5ª"
+            "4º VS 5º"
           ],
-          "raw": "4ª // 5ª (Serie B)",
-          "tipo": "festival-mano",
-          "competicion": "Festival",
+          "raw": "4.a vs 5.a // 4º vs 5º",
+          "tipo": "manomanista-b",
+          "competicion": "Campeonato Manomanista Serie B 2027",
           "modalidad": "mano",
-          "categoria": "festival",
-          "serie": null
+          "categoria": "campeonato",
+          "serie": "b"
         }
       ],
-      "fuente": "baiko"
+      "fuente": "aspe"
     },
     {
       "fecha": "06/03/2027",
       "hora": "17:15",
       "fronton": "Labrit",
-      "ciudad": "Iruñea/Pamplona",
-      "fase": "Semifinal",
-      "competicion": "Campeonato Parejas",
+      "ciudad": "Iruñea-Pamplona",
+      "fase": null,
+      "competicion": "Serie A",
       "cartel": [
-        "Semifinal (Serie A)"
+        "Serie A",
+        "Finalerdiak // Semifinales"
       ],
-      "precio": "32.00",
+      "precio": null,
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077923/select?viewCode=",
       "tv": false,
-      "partidos": [],
-      "pendiente": true,
-      "fuente": "baiko"
+      "partidos": [
+        {
+          "eq1": [
+            "FINALERDIAK"
+          ],
+          "eq2": [
+            "SEMIFINALES"
+          ],
+          "raw": "Finalerdiak // Semifinales",
+          "tipo": "manomanista-a",
+          "competicion": "Campeonato Manomanista Serie A 2027",
+          "modalidad": "mano",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "semifinal"
+        }
+      ],
+      "fuente": "aspe"
     },
     {
       "fecha": "13/03/2027",
       "hora": "17:15",
       "fronton": "Labrit",
-      "ciudad": "Iruñea/Pamplona",
-      "fase": "Final",
-      "competicion": "Campeonato Parejas",
+      "ciudad": "Iruñea-Pamplona",
+      "fase": null,
+      "competicion": "Serie B",
       "cartel": [
-        "Final (Serie B)"
+        "Serie B",
+        "Finala // Final"
       ],
-      "precio": "25.00",
+      "precio": null,
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077924/select?viewCode=",
       "tv": false,
-      "partidos": [],
-      "pendiente": true,
-      "fuente": "baiko"
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "Finala // Final",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "final",
+          "pendiente": true
+        }
+      ],
+      "fuente": "aspe"
     }
   ],
   "recientes": [
