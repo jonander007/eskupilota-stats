@@ -557,6 +557,22 @@ def publicar():
     return 1 if fallos else 0
 
 
+def cuenta():
+    """Dice en qué cuenta se publicaría (sin publicar nada)."""
+    token, uid = os.environ.get('IG_ACCESS_TOKEN'), os.environ.get('IG_USER_ID')
+    if not token or not uid:
+        print('Faltan los secretos IG_ACCESS_TOKEN / IG_USER_ID')
+        return 1
+    try:
+        c = api('GET', uid, token, fields='username,name,followers_count,media_count')
+    except ErrorInstagram as e:
+        print(f'✗ La llave y el número no funcionan juntos: {e}')
+        return 1
+    print(f"✓ Se publicaría en @{c.get('username')} ({c.get('name', '')}) · "
+          f"{c.get('followers_count', '?')} seguidores · {c.get('media_count', '?')} publicaciones")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest='orden', required=True)
@@ -565,10 +581,13 @@ def main():
     g.add_argument('--fecha', help='DD/MM/AAAA (solo resultados)')
     g.add_argument('--forzar', action='store_true', help='aunque ya se haya publicado')
     sub.add_parser('publicar')
+    sub.add_parser('cuenta', help='en qué cuenta se publicaría, sin publicar')
     a = ap.parse_args()
     if a.orden == 'generar':
         generar(a.tipo, a.fecha, a.forzar)
         return 0
+    if a.orden == 'cuenta':
+        return cuenta()
     return publicar()
 
 

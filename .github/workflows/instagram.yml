@@ -9,16 +9,18 @@ name: 📸 Instagram
 # Sin los secretos IG_ACCESS_TOKEN e IG_USER_ID funciona en modo prueba: genera
 # las imágenes y las deja para descargar en la ejecución, sin publicar nada.
 on:
-  schedule:
-    - cron: '37 8 * * *'     # 09:37 (10:37 en verano)
-    - cron: '43 21 * * *'    # 22:43 (23:43 en verano)
-    - cron: '47 22 * * *'    # 23:47 (00:47 en verano): segunda oportunidad
+  # Publicación automática EN PAUSA hasta revisar la primera publicación.
+  # Para activarla, quitar los # de estas cuatro líneas:
+  # schedule:
+  #   - cron: '37 8 * * *'     # 09:37 (10:37 en verano)
+  #   - cron: '43 21 * * *'    # 22:43 (23:43 en verano)
+  #   - cron: '47 22 * * *'    # 23:47 (00:47 en verano): segunda oportunidad
   workflow_dispatch:
     inputs:
       tipo:
         description: Qué publicar
         type: choice
-        options: [auto, resultados, cartelera, clasificacion]
+        options: [comprobar, auto, resultados, cartelera, clasificacion]
         default: auto
       fecha:
         description: Fecha de los resultados (DD/MM/AAAA), opcional
@@ -53,7 +55,16 @@ jobs:
           pip install -r requirements.txt -r requirements-web.txt
           python -m playwright install --with-deps chromium
 
+      # Solo dice en qué cuenta de Instagram se publicaría
+      - name: Comprobar la cuenta de Instagram
+        if: env.HAY_TOKEN == 'true'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python tools/instagram.py cuenta
+
       - name: Generar imágenes
+        if: inputs.tipo != 'comprobar'
         env:
           TIPO: ${{ inputs.tipo || 'auto' }}
           FECHA: ${{ inputs.fecha }}
@@ -65,6 +76,7 @@ jobs:
           python tools/instagram.py "${args[@]}"
 
       - name: Imágenes para revisar
+        if: inputs.tipo != 'comprobar'
         uses: actions/upload-artifact@v4
         with:
           name: instagram
@@ -74,7 +86,7 @@ jobs:
 
       # Instagram descarga las imágenes de la web: primero se suben
       - name: Subir imágenes a la web
-        if: env.HAY_TOKEN == 'true'
+        if: env.HAY_TOKEN == 'true' && inputs.tipo != 'comprobar'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -85,13 +97,14 @@ jobs:
           for i in 1 2 3 4; do git pull -q --rebase && git push && break; sleep $((i*10)); done
 
       - name: Publicar en Instagram
+        if: inputs.tipo != 'comprobar'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python tools/instagram.py publicar
 
       - name: Guardar lo publicado
-        if: always() && env.HAY_TOKEN == 'true'
+        if: always() && env.HAY_TOKEN == 'true' && inputs.tipo != 'comprobar'
         run: |
           git add data/instagram.json 2>/dev/null || true
           if git diff --cached --quiet; then exit 0; fi
