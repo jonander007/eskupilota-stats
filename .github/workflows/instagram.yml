@@ -20,7 +20,7 @@ on:
       tipo:
         description: Qué publicar
         type: choice
-        options: [comprobar, auto, resultados, cartelera, clasificacion]
+        options: [comprobar, auto, resultados, cartelera, clasificacion, presentacion]
         default: auto
       fecha:
         description: Fecha de los resultados (DD/MM/AAAA), opcional
