@@ -1,5 +1,5 @@
 {
-  "actualizado": "15/12/2026 16:24",
+  "actualizado": "15/12/2026 18:43",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -2098,6 +2098,62 @@
       "fuente": "baiko"
     },
     {
+      "fecha": "22/01/2027",
+      "hora": "20:45",
+      "fronton": "Fronton Daniel Ugarte Hendaia/Hendaye",
+      "ciudad": "Fronton Daniel Ugarte Hendaia/Hendaye",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3106206/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
       "fecha": "23/01/2027",
       "hora": "17:15",
       "fronton": "Labrit",
@@ -2534,6 +2590,63 @@
           "serie": "a",
           "fase": "liga",
           "jornada": 13
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "05/02/2027",
+      "hora": "19:00",
+      "fronton": "Dima",
+      "ciudad": "Dima",
+      "fase": "14ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX (Serie B)",
+        "XX – XX // XX – XX (Serie B)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103662/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
         }
       ],
       "fuente": "baiko"
