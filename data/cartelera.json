@@ -1,5 +1,5 @@
 {
-  "actualizado": "14/12/2026 12:52",
+  "actualizado": "15/12/2026 08:28",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -101,12 +101,12 @@
       "competicion": "Campeonato Parejas",
       "cartel": [
         "PEÑA II – LIZEAGA // REKALDE – GABIRONDO (Serie B)",
-        "ALTUNA III – EZKURDIA // LARRAZABAL – IZUTETA (Serie A)"
+        "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)"
       ],
       "precio": "20.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079527/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
@@ -135,7 +135,7 @@
             "LARRAZABAL",
             "IZTUETA"
           ],
-          "raw": "ALTUNA III – EZKURDIA // LARRAZABAL – IZUTETA (Serie A)",
+          "raw": "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -213,7 +213,7 @@
         "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
         "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": "30.00",
+      "precio": "38.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
       "tv": false,
@@ -1543,20 +1543,184 @@
       "fuente": "baiko"
     },
     {
-      "fecha": "18/01/2027",
-      "hora": "17:00",
-      "fronton": "Trobika",
-      "ciudad": "Mungia",
+      "fecha": "08/01/2027",
+      "hora": "20:45",
+      "fronton": "Arretxe de Valcarlos",
+      "ciudad": "Arretxe de Valcarlos",
+      "fase": "10ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "ARTOLA – ALBISU // LASO – LANDA (Serie A)"
+      ],
+      "precio": "30.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092511/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 10
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "ARTOLA – ALBISU // LASO – LANDA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 10
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "09/01/2027",
+      "hora": "18:00",
+      "fronton": "Etxebarri",
+      "ciudad": "Etxebarri",
+      "fase": "10ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – BIKUÑA // REKALDE – GABIRONDO (Serie B)",
+        "JAKA – MARIEZKURRENA II // LARRAZABAL – IZTUETA (Serie A)"
+      ],
+      "precio": "15.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3102361/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // REKALDE – GABIRONDO (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 10
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "LARRAZABAL",
+            "IZTUETA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // LARRAZABAL – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 10
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "10/01/2027",
+      "hora": "17:15",
+      "fronton": "Atano III",
+      "ciudad": "Donostia/San Sebastián",
+      "fase": "10ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "PEÑA – LIZEAGA // SENAR – ESKIROZ (Serie B)",
+        "ALTUNA III – EZKURDIA // ELORDI – ZABALETA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099573/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "eq2": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "raw": "PEÑA – LIZEAGA // SENAR – ESKIROZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 10
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // ELORDI – ZABALETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 10
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "15/01/2027",
+      "hora": "20:45",
+      "fronton": "Izarraitz",
+      "ciudad": "Azpeitia",
       "fase": "11ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
         "XX – XX // XX – XX",
-        "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
-        "Serie A)"
+        "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)"
       ],
-      "precio": "20.00",
+      "precio": "25.00",
       "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099985/select?viewCode=",
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099574/select?viewCode=",
       "tv": false,
       "partidos": [
         {
@@ -1580,14 +1744,14 @@
         },
         {
           "eq1": [
-            "ELORDI",
-            "ZABALETA"
+            "ARTOLA",
+            "ALBISU"
           ],
           "eq2": [
-            "LARRAZABAL",
-            "IZTUETA ("
+            "ZABALA",
+            "REZUSTA"
           ],
-          "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
+          "raw": "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -1597,6 +1761,995 @@
           "jornada": 11
         }
       ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "16/01/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "11ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "MURUA – ESKUZA // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "JAKA – MARIEZKURRENA II // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077919/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "MURUA",
+            "ESKUZA"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "MURUA – ESKUZA // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 11
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "16/01/2027",
+      "hora": "18:00",
+      "fronton": "Manolo Malo",
+      "ciudad": "Buñuel",
+      "fase": "11ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "DARÍO – LOZA // PEÑA II – LIZEAGA (Serie B)"
+      ],
+      "precio": "10.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103493/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "raw": "DARÍO – LOZA // PEÑA II – LIZEAGA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "17/01/2027",
+      "hora": "17:15",
+      "fronton": "Bizkaia Frontoia",
+      "ciudad": "Bilbao",
+      "fase": "11ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+        "ALTUNA III – EZKURDIA // LASO – LANDA (Serie A)"
+      ],
+      "precio": "28.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3102344/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "eq2": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "raw": "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // LASO – LANDA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 11
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "18/01/2027",
+      "hora": "17:00",
+      "fronton": "Trobika",
+      "ciudad": "Mungia",
+      "fase": "11ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – BIKUÑA // AMIANO – ARANGUREN (Serie B)",
+        "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
+        "Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099985/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // AMIANO – ARANGUREN (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
+        },
+        {
+          "eq1": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "eq2": [
+            "LARRAZABAL",
+            "IZTUETA ("
+          ],
+          "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "22/01/2027",
+      "hora": "20:45",
+      "fronton": "Amorebieta IV",
+      "ciudad": "Amorebieta IV",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075645/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "LASO",
+            "LANDA"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "23/01/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077920/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 12
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "raw": "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "24/01/2027",
+      "hora": "17:15",
+      "fronton": "Adarraga",
+      "ciudad": "Logroño",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "ZABALA – REZUSTA // LARRAZABAL – IZTUETA (Serie A)"
+      ],
+      "precio": "23.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099576/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "eq2": [
+            "LARRAZABAL",
+            "IZTUETA"
+          ],
+          "raw": "ZABALA – REZUSTA // LARRAZABAL – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "26/01/2027",
+      "hora": "17:30",
+      "fronton": "Gautegiz-Arteaga",
+      "ciudad": "Gautegiz-Arteaga",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)"
+      ],
+      "precio": "0",
+      "agotado": false,
+      "url": null,
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 12,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "eq2": [
+            "MURUA",
+            "ESKUZA"
+          ],
+          "raw": "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 12
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "29/01/2027",
+      "hora": "20:45",
+      "fronton": "Igarondo",
+      "ciudad": "Idiazabal",
+      "fase": "13ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "DARÍO – LOZA // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": "35.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099577/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "DARÍO – LOZA // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 13
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 13
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "30/01/2027",
+      "hora": "17:15",
+      "fronton": "Bizkaia Frontoia",
+      "ciudad": "Bilbao",
+      "fase": "13. Jardunaldia",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
+        "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099578/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 13
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "LARRAZABAL",
+            "IZTUETA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 13
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "30/01/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "13ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077921/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 13,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 13
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "30/01/2027",
+      "hora": "18:00",
+      "fronton": "Txomiñenea",
+      "ciudad": "Astigarraga",
+      "fase": "13ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3102345/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 13,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "eq2": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "raw": "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 13
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "31/01/2027",
+      "hora": "17:15",
+      "fronton": "Atano III",
+      "ciudad": "Donostia/San Sebastián",
+      "fase": "13ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "AMIANO – ARANGUREN // REKALDE – GABIRONDO (Serie B)",
+        "ELORDI – ZABALETA // LASO – LANDA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3099579/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "AMIANO – ARANGUREN // REKALDE – GABIRONDO (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 13
+        },
+        {
+          "eq1": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "eq2": [
+            "LASO",
+            "LANDA"
+          ],
+          "raw": "ELORDI – ZABALETA // LASO – LANDA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 13
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "05/02/2027",
+      "hora": "20:45",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "14ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "XX – XX // XX – XX (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077928/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 14,
+          "pendiente": true
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "06/02/2027",
+      "hora": "17:15",
+      "fronton": "Adarraga",
+      "ciudad": "Logroño",
+      "fase": "12ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "XX – XX // XX – XX",
+        "XX – XX // XX – XX (Serie A)"
+      ],
+      "precio": "23.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103497/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12,
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12,
+          "pendiente": true
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "12/02/2027",
+      "hora": "20:45",
+      "fronton": "Amorebieta IV",
+      "ciudad": "Amorebieta IV",
+      "fase": null,
+      "competicion": null,
+      "cartel": [
+        "Playin (5ª // 6ª)",
+        "Campeonato Parejas",
+        "XX – XX // XX – XX",
+        "Playin (5ª // 6ª – Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075646/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "Playin (5ª"
+          ],
+          "eq2": [
+            "6ª)"
+          ],
+          "raw": "Playin (5ª // 6ª)",
+          "tipo": "festival-mano",
+          "competicion": "Festival",
+          "modalidad": "mano",
+          "categoria": "festival",
+          "serie": null
+        },
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XX – XX // XX – XX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "Playin (5ª",
+            "?"
+          ],
+          "eq2": [
+            "6ª",
+            "Serie A)"
+          ],
+          "raw": "Playin (5ª // 6ª – Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "pendiente": true
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "13/02/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "Playin",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "3ª // 6ª (Serie B)",
+        "4ª // 5ª",
+        "(Serie B)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077922/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "3ª"
+          ],
+          "eq2": [
+            "6ª"
+          ],
+          "raw": "3ª // 6ª (Serie B)",
+          "tipo": "festival-mano",
+          "competicion": "Festival",
+          "modalidad": "mano",
+          "categoria": "festival",
+          "serie": null
+        },
+        {
+          "eq1": [
+            "4ª"
+          ],
+          "eq2": [
+            "5ª"
+          ],
+          "raw": "4ª // 5ª (Serie B)",
+          "tipo": "festival-mano",
+          "competicion": "Festival",
+          "modalidad": "mano",
+          "categoria": "festival",
+          "serie": null
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "06/03/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "Semifinal",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "Semifinal (Serie A)"
+      ],
+      "precio": "32.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077923/select?viewCode=",
+      "tv": false,
+      "partidos": [],
+      "pendiente": true,
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "13/03/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "Final",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "Final (Serie B)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077924/select?viewCode=",
+      "tv": false,
+      "partidos": [],
+      "pendiente": true,
       "fuente": "baiko"
     }
   ],
@@ -1817,61 +2970,6 @@
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "b",
-          "fase": "liga",
-          "jornada": 3
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "11/12/2026",
-      "hora": "20:45",
-      "fronton": "Amorebieta IV",
-      "ciudad": "Amorebieta IV",
-      "fase": "3ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
-        "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)"
-      ],
-      "precio": "30.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075643/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "BAKAIKOA",
-            "MORGAETXEBARRIA"
-          ],
-          "eq2": [
-            "EGIGUREN V",
-            "EROSTARBE"
-          ],
-          "raw": "BAKAIKOA – MORGAETXEBARRIA // EGIGUREN V – EROSTARBE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        },
-        {
-          "eq1": [
-            "ALTUNA III",
-            "EZKURDIA"
-          ],
-          "eq2": [
-            "ELORDI",
-            "BIKUÑA"
-          ],
-          "raw": "ALTUNA III – EZKURDIA // ELORDI – BIKUÑA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
           "fase": "liga",
           "jornada": 3
         }
