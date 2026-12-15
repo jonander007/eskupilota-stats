@@ -103,3 +103,12 @@ class Cuenta(unittest.TestCase):
                 mock.patch.object(IG, 'api', return_value={'username': 'eskupilotastats', 'name': 'E'}) as api:
             self.assertEqual(IG.cuenta(), 0)
         self.assertEqual(api.call_args[0][:2], ('GET', '1784'))
+
+
+class Presentacion(unittest.TestCase):
+    def test_logo_y_texto_en_los_dos_idiomas(self):
+        t = IG.texto_presentacion()
+        self.assertIn('¡Hola!', t)
+        self.assertIn('Kaixo!', t)
+        self.assertLessEqual(len(t), IG.LIMITE_TEXTO)
+        self.assertTrue(os.path.exists(os.path.join(IG.RAIZ, IG.LOGO)))
