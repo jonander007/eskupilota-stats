@@ -1,5 +1,5 @@
 {
-  "actualizado": "15/12/2026 12:18",
+  "actualizado": "15/12/2026 13:08",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -1882,7 +1882,9 @@
       "fase": "11ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+        "SENAR – ESKIROZ //",
+        "REKALDE – GABIRONDO",
+        "(Serie B)",
         "ALTUNA III – EZKURDIA // LASO – LANDA (Serie A)"
       ],
       "precio": "28.00",
@@ -1892,14 +1894,14 @@
       "partidos": [
         {
           "eq1": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "eq2": [
             "SENAR",
             "ESKIROZ"
           ],
-          "raw": "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "SENAR – ESKIROZ // REKALDE – GABIRONDO (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -2158,7 +2160,7 @@
       "fase": "12ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
         "ZABALA – REZUSTA // LARRAZABAL – IZTUETA (Serie A)"
       ],
       "precio": "23.00",
@@ -2168,22 +2170,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "DARÍO",
+            "LOZA"
           ],
           "eq2": [
-            "?",
-            "?"
+            "AMIANO",
+            "ARANGUREN"
           ],
-          "raw": "XX – XX // XX – XX",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "raw": "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a",
+          "serie": "b",
           "fase": "liga",
-          "jornada": 12,
-          "pendiente": true
+          "jornada": 12
         },
         {
           "eq1": [
@@ -2322,7 +2323,7 @@
       "hora": "17:15",
       "fronton": "Bizkaia Frontoia",
       "ciudad": "Bilbao",
-      "fase": "13. Jardunaldia",
+      "fase": "13ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
         "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
@@ -2713,7 +2714,7 @@
       "hora": "17:15",
       "fronton": "Beotibar",
       "ciudad": "Tolosa",
-      "fase": "14ª Jornada + Play in serie B",
+      "fase": "14ª Jornada + Play in Serie B",
       "competicion": "Campeonato Parejas",
       "cartel": [
         "3º // 4º (Play in – Serie B)",
