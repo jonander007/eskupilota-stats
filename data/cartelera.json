@@ -1,5 +1,5 @@
 {
-  "actualizado": "15/12/2026 13:47",
+  "actualizado": "15/12/2026 14:31",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -155,8 +155,8 @@
       "fase": "4ª Jornada Campionat Má Parelles",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "SALABERRIA – GASKUE // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "ELORDI – BIKUÑA // LASO – LANDA (Serie A)"
+        "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "ELORDI – ZABALETA // LASO – LANDA (Serie A)"
       ],
       "precio": "25.00",
       "agotado": false,
@@ -166,13 +166,13 @@
         {
           "eq1": [
             "SALABERRIA",
-            "GASKUE"
+            "BIKUÑA"
           ],
           "eq2": [
             "ZUBIZARRETA IV",
             "IMAZ"
           ],
-          "raw": "SALABERRIA – GASKUE // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "raw": "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -184,13 +184,13 @@
         {
           "eq1": [
             "ELORDI",
-            "BIKUÑA"
+            "ZABALETA"
           ],
           "eq2": [
             "LASO",
             "LANDA"
           ],
-          "raw": "ELORDI – BIKUÑA // LASO – LANDA (Serie A)",
+          "raw": "ELORDI – ZABALETA // LASO – LANDA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
