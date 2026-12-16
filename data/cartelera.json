@@ -1,5 +1,5 @@
 {
-  "actualizado": "15/12/2026 18:43",
+  "actualizado": "16/12/2026 04:59",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -3178,118 +3178,6 @@
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "12/12/2026",
-      "hora": "17:15",
-      "fronton": "Labrit",
-      "ciudad": "Iruñea/Pamplona",
-      "fase": "3ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "PEÑA II – LIZEAGA // SENAR – ESKIROZ (Serie B)",
-        "JAKA – MARIEZKURRENA II // LARRAZABAL – IZTUETA (Serie A)"
-      ],
-      "precio": "38.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077916/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "PEÑA II",
-            "LIZEAGA"
-          ],
-          "eq2": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "raw": "PEÑA II – LIZEAGA // SENAR – ESKIROZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 3
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "LARRAZABAL",
-            "IZTUETA"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // LARRAZABAL – IZTUETA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 3
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "12/12/2026",
-      "hora": "18:30",
-      "fronton": "Munitibar",
-      "ciudad": "Munitibar",
-      "fase": "3ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "AGIRRE – SALAVERRI II // ALBERDI II – GASKUE",
-        "MURUA – ESKUZA // APEZETXEA II",
-        "– LOZA",
-        "(Serie B)"
-      ],
-      "precio": "10.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3074693/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "AGIRRE",
-            "SALAVERRI II"
-          ],
-          "eq2": [
-            "ALBERDI II",
-            "GASKUE"
-          ],
-          "raw": "AGIRRE – SALAVERRI II // ALBERDI II – GASKUE",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 3
-        },
-        {
-          "eq1": [
-            "MURUA",
-            "ESKUZA"
-          ],
-          "eq2": [
-            "APEZETXEA II",
-            "LOZA"
-          ],
-          "raw": "MURUA – ESKUZA // APEZETXEA II – LOZA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
           "fase": "liga",
           "jornada": 3
         }
