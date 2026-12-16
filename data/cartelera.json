@@ -1,45 +1,11 @@
 {
-  "actualizado": "16/12/2026 11:14",
+  "actualizado": "16/12/2026 20:13",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "16/12/2026",
-      "hora": "17:30",
-      "fronton": "Auzoeta",
-      "ciudad": "Ataun",
-      "fase": "Despedida de Zubizarreta III",
-      "competicion": null,
-      "cartel": [
-        "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)"
-      ],
-      "precio": "0",
-      "agotado": false,
-      "url": null,
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "ZUBIZARRETA III",
-            "ZUBIZARRETA IV"
-          ],
-          "eq2": [
-            "SENAR",
-            "ALBISU"
-          ],
-          "raw": "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)",
-          "tipo": "festival",
-          "competicion": "Festival",
-          "modalidad": "parejas",
-          "categoria": "festival",
-          "serie": null
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "18/12/2026",
       "hora": "19:00",
@@ -213,7 +179,7 @@
         "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
         "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": "38.00",
+      "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
       "tv": false,
@@ -485,9 +451,9 @@
         "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
+      "precio": "45.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079534/select?viewCode=",
       "tv": false,
       "partidos": [
         {
@@ -1001,10 +967,10 @@
       "hora": "19:30",
       "fronton": "Atano III",
       "ciudad": "Donostia/San Sebastián",
-      "fase": "7ª Jornada",
+      "fase": "7ª Jornada - Debut Lizeaga II",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – UGARTEMENDIA // APEZETXEA II – EROSTARBE",
+        "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
         "ALTUNA III – EZKURDIA // ARTOLA – ALBISU (Serie A)"
       ],
       "precio": "30.00",
@@ -1014,22 +980,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "UGARTEMENDIA"
-          ],
-          "eq2": [
             "APEZETXEA II",
             "EROSTARBE"
           ],
-          "raw": "XX – UGARTEMENDIA // APEZETXEA II – EROSTARBE",
+          "eq2": [
+            "LIZEAGA II",
+            "UGARTEMENDIA"
+          ],
+          "raw": "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
           "fase": "liga",
-          "jornada": 7,
-          "pendiente": true
+          "jornada": 7
         },
         {
           "eq1": [
@@ -1715,7 +1680,7 @@
       "fase": "11ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "EGIGUREN V – ALDABE // ALBERDI II – EROSTARBE",
         "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)"
       ],
       "precio": "25.00",
@@ -1725,22 +1690,18 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "EGIGUREN V",
+            "ALDABE"
           ],
           "eq2": [
-            "?",
-            "?"
+            "ALBERDI II",
+            "EROSTARBE"
           ],
-          "raw": "XX – XX // XX – XX",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "raw": "EGIGUREN V – ALDABE // ALBERDI II – EROSTARBE",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 11,
-          "pendiente": true
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -2271,7 +2232,6 @@
       "fase": "12ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
         "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)"
       ],
       "precio": "0",
@@ -2279,25 +2239,6 @@
       "url": null,
       "tv": false,
       "partidos": [
-        {
-          "eq1": [
-            "?",
-            "?"
-          ],
-          "eq2": [
-            "?",
-            "?"
-          ],
-          "raw": "XX – XX // XX – XX",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 12,
-          "pendiente": true
-        },
         {
           "eq1": [
             "PEÑA II",
@@ -2900,22 +2841,39 @@
       "fuente": "baiko"
     },
     {
-      "fecha": "12/02/2027",
-      "hora": "20:45",
-      "fronton": "Amorebieta-Zornotza",
-      "ciudad": "Amorebieta-Zornotza",
+      "fecha": "08/02/2027",
+      "hora": "17:45",
+      "fronton": "Tolosa",
+      "ciudad": "Tolosa",
       "fase": null,
-      "competicion": "Serie A",
+      "competicion": "Serie B",
       "cartel": [
-        "XXX - XXX // XXX - XXX",
+        "Serie B",
+        "3.a vs 4.a // 3º vs 4º",
         "Serie A",
-        "Playin - 5.a vs 6.a // Playin - 5º vs 6º"
+        "XXX - XXX // XXX - XXX",
+        "Serie B",
+        "5. vs 6.a // 5º vs 6º"
       ],
       "precio": null,
       "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3075646/select?viewCode=",
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103666/select?viewCode=",
       "tv": false,
       "partidos": [
+        {
+          "eq1": [
+            "3.A VS 4.A"
+          ],
+          "eq2": [
+            "3º VS 4º"
+          ],
+          "raw": "3.a vs 4.a // 3º vs 4º",
+          "tipo": "manomanista-b",
+          "competicion": "Campeonato Manomanista Serie B 2027",
+          "modalidad": "mano",
+          "categoria": "campeonato",
+          "serie": "b"
+        },
         {
           "eq1": [
             "?",
@@ -2926,154 +2884,66 @@
             "?"
           ],
           "raw": "XXX - XXX // XXX - XXX",
-          "tipo": "festival",
-          "competicion": "Festival",
-          "modalidad": "parejas",
-          "categoria": "festival",
-          "serie": null,
-          "pendiente": true
-        },
-        {
-          "eq1": [
-            "PLAYIN",
-            "5.A VS 6.A"
-          ],
-          "eq2": [
-            "PLAYIN",
-            "5º VS 6º"
-          ],
-          "raw": "Playin - 5.a vs 6.a // Playin - 5º vs 6º",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a"
-        }
-      ],
-      "fuente": "aspe"
-    },
-    {
-      "fecha": "13/02/2027",
-      "hora": "17:15",
-      "fronton": "Labrit",
-      "ciudad": "Iruñea-Pamplona",
-      "fase": null,
-      "competicion": "Serie B",
-      "cartel": [
-        "Serie B",
-        "3.a vs 6.a // 3º vs 6º",
-        "Serie B",
-        "4.a vs 5.a // 4º vs 5º"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077922/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "3.A VS 6.A"
-          ],
-          "eq2": [
-            "3º VS 6º"
-          ],
-          "raw": "3.a vs 6.a // 3º vs 6º",
-          "tipo": "manomanista-b",
-          "competicion": "Campeonato Manomanista Serie B 2027",
-          "modalidad": "mano",
-          "categoria": "campeonato",
-          "serie": "b"
+          "serie": "a",
+          "pendiente": true
         },
         {
           "eq1": [
-            "4.A VS 5.A"
+            "5. VS 6.A"
           ],
           "eq2": [
-            "4º VS 5º"
+            "5º VS 6º"
           ],
-          "raw": "4.a vs 5.a // 4º vs 5º",
+          "raw": "5. vs 6.a // 5º vs 6º",
           "tipo": "manomanista-b",
           "competicion": "Campeonato Manomanista Serie B 2027",
           "modalidad": "mano",
           "categoria": "campeonato",
           "serie": "b"
-        }
-      ],
-      "fuente": "aspe"
-    },
-    {
-      "fecha": "06/03/2027",
-      "hora": "17:15",
-      "fronton": "Labrit",
-      "ciudad": "Iruñea-Pamplona",
-      "fase": null,
-      "competicion": "Serie A",
-      "cartel": [
-        "Serie A",
-        "Finalerdiak // Semifinales"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077923/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "FINALERDIAK"
-          ],
-          "eq2": [
-            "SEMIFINALES"
-          ],
-          "raw": "Finalerdiak // Semifinales",
-          "tipo": "manomanista-a",
-          "competicion": "Campeonato Manomanista Serie A 2027",
-          "modalidad": "mano",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "semifinal"
-        }
-      ],
-      "fuente": "aspe"
-    },
-    {
-      "fecha": "13/03/2027",
-      "hora": "17:15",
-      "fronton": "Labrit",
-      "ciudad": "Iruñea-Pamplona",
-      "fase": null,
-      "competicion": "Serie B",
-      "cartel": [
-        "Serie B",
-        "Finala // Final"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077924/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "?",
-            "?"
-          ],
-          "eq2": [
-            "?",
-            "?"
-          ],
-          "raw": "Finala // Final",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "final",
-          "pendiente": true
         }
       ],
       "fuente": "aspe"
     }
   ],
   "recientes": [
+    {
+      "fecha": "16/12/2026",
+      "hora": "17:30",
+      "fronton": "Auzoeta",
+      "ciudad": "Ataun",
+      "fase": "Despedida de Zubizarreta III",
+      "competicion": null,
+      "cartel": [
+        "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)"
+      ],
+      "precio": "0",
+      "agotado": false,
+      "url": null,
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "ZUBIZARRETA III",
+            "ZUBIZARRETA IV"
+          ],
+          "eq2": [
+            "SENAR",
+            "ALBISU"
+          ],
+          "raw": "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)",
+          "tipo": "festival",
+          "competicion": "Festival",
+          "modalidad": "parejas",
+          "categoria": "festival",
+          "serie": null
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "13/12/2026",
       "hora": "17:15",
