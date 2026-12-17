@@ -1,5 +1,5 @@
 {
-  "actualizado": "17/12/2026 17:09",
+  "actualizado": "17/12/2026 20:07",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -988,13 +988,10 @@
             "UGARTEMENDIA"
           ],
           "raw": "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 7
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -1805,13 +1802,10 @@
             "UGARTEMENDIA"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 11
+          "categoria": "festival"
         },
         {
           "eq1": [
