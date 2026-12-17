@@ -1,5 +1,5 @@
 {
-  "actualizado": "17/12/2026 04:56",
+  "actualizado": "17/12/2026 17:09",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -341,7 +341,7 @@
         "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
         "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": "35.00",
+      "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3078592/select?viewCode=",
       "tv": false,
@@ -1787,7 +1787,7 @@
       "fase": "11ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "BAKAIKOA – SALAVERRI II // LIZEAGA II – UGARTEMENDIA",
         "DARÍO – LOZA // PEÑA II – LIZEAGA (Serie B)"
       ],
       "precio": "10.00",
@@ -1797,22 +1797,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "BAKAIKOA",
+            "SALAVERRI II"
           ],
           "eq2": [
-            "?",
-            "?"
+            "LIZEAGA II",
+            "UGARTEMENDIA"
           ],
-          "raw": "XX – XX // XX – XX",
+          "raw": "BAKAIKOA – SALAVERRI II // LIZEAGA II – UGARTEMENDIA",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "b",
           "fase": "liga",
-          "jornada": 11,
-          "pendiente": true
+          "jornada": 11
         },
         {
           "eq1": [
@@ -2061,8 +2060,8 @@
     {
       "fecha": "22/01/2027",
       "hora": "20:45",
-      "fronton": "Fronton Daniel Ugarte Hendaia/Hendaye",
-      "ciudad": "Fronton Daniel Ugarte Hendaia/Hendaye",
+      "fronton": "Daniel Ugarte Hendaia/Hendaye",
+      "ciudad": "Daniel Ugarte Hendaia/Hendaye",
       "fase": "12ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
