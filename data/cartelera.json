@@ -1,5 +1,5 @@
 {
-  "actualizado": "18/12/2026 04:18",
+  "actualizado": "18/12/2026 16:40",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -122,7 +122,7 @@
       "competicion": "Campeonato Parejas",
       "cartel": [
         "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "ELORDI – ZABALETA // LASO – LANDA (Serie A)"
+        "LASO – LANDA // MURUA – ZABALETA (Serie A)"
       ],
       "precio": "25.00",
       "agotado": false,
@@ -149,14 +149,14 @@
         },
         {
           "eq1": [
-            "ELORDI",
-            "ZABALETA"
-          ],
-          "eq2": [
             "LASO",
             "LANDA"
           ],
-          "raw": "ELORDI – ZABALETA // LASO – LANDA (Serie A)",
+          "eq2": [
+            "MURUA",
+            "ZABALETA"
+          ],
+          "raw": "LASO – LANDA // MURUA – ZABALETA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -179,7 +179,7 @@
         "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
         "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "38.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
       "tv": false,
@@ -228,7 +228,7 @@
       "fase": "4ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "MURUA – ESKUZA // AMIANO – ARANGUREN (Serie B)",
+        "AMIANO – ARANGUREN // APEZETXEA II – ESKUZA(Serie B)",
         "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)"
       ],
       "precio": "25.00",
@@ -238,14 +238,14 @@
       "partidos": [
         {
           "eq1": [
-            "MURUA",
-            "ESKUZA"
-          ],
-          "eq2": [
             "AMIANO",
             "ARANGUREN"
           ],
-          "raw": "MURUA – ESKUZA // AMIANO – ARANGUREN (Serie B)",
+          "eq2": [
+            "APEZETXEA II",
+            "ESKUZA"
+          ],
+          "raw": "AMIANO – ARANGUREN // APEZETXEA II – ESKUZA(Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -451,9 +451,9 @@
         "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": "45.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079534/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
@@ -1947,7 +1947,7 @@
       "fase": "12ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "BAKAIKOA – SALAVERRI II // APEZETXEA II – GASKUE",
         "SENAR – ESKIROZ // MURUA – ESKUZA (Serie B)"
       ],
       "precio": "0",
@@ -1957,22 +1957,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "BAKAIKOA",
+            "SALAVERRI II"
           ],
           "eq2": [
-            "?",
-            "?"
+            "APEZETXEA II",
+            "GASKUE"
           ],
-          "raw": "XX – XX // XX – XX",
+          "raw": "BAKAIKOA – SALAVERRI II // APEZETXEA II – GASKUE",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "b",
           "fase": "liga",
-          "jornada": 12,
-          "pendiente": true
+          "jornada": 12
         },
         {
           "eq1": [
@@ -2003,7 +2002,7 @@
       "fase": "12ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "XX – XX // XX – XX",
+        "ALBERDI II – ALDABE // LIZEAGA II – MORGAETXEBARRIA",
         "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
       "precio": "20.00",
@@ -2013,22 +2012,21 @@
       "partidos": [
         {
           "eq1": [
-            "?",
-            "?"
+            "ALBERDI II",
+            "ALDABE"
           ],
           "eq2": [
-            "?",
-            "?"
+            "LIZEAGA II",
+            "MORGAETXEBARRIA"
           ],
-          "raw": "XX – XX // XX – XX",
+          "raw": "ALBERDI II – ALDABE // LIZEAGA II – MORGAETXEBARRIA",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
           "fase": "liga",
-          "jornada": 12,
-          "pendiente": true
+          "jornada": 12
         },
         {
           "eq1": [
