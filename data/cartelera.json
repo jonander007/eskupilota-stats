@@ -1,5 +1,5 @@
 {
-  "actualizado": "18/12/2026 16:40",
+  "actualizado": "18/12/2026 20:13",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -32,10 +32,13 @@
             "ALDABE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // EGIGUREN V – ALDABE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 4
         },
         {
           "eq1": [
@@ -341,9 +344,9 @@
         "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
         "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3078592/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
