@@ -1,5 +1,5 @@
 {
-  "actualizado": "19/12/2026 19:25",
+  "actualizado": "19/12/2026 20:01",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -10,36 +10,18 @@
       "fecha": "19/12/2026",
       "hora": "18:30",
       "fronton": "Labrit",
-      "ciudad": "Iruñea/Pamplona",
-      "fase": "4ª Jornada",
-      "competicion": "Campeonato Parejas",
+      "ciudad": "Iruñea-Pamplona",
+      "fase": null,
+      "competicion": "Serie A",
       "cartel": [
-        "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
-        "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)"
+        "Serie A",
+        "Artola - Albisu // P.Etxeberria - Martija"
       ],
-      "precio": "38.00",
+      "precio": null,
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
       "tv": false,
       "partidos": [
-        {
-          "eq1": [
-            "AGIRRE",
-            "UGARTEMENDIA"
-          ],
-          "eq2": [
-            "ALBERDI II",
-            "EROSTARBE"
-          ],
-          "raw": "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 4
-        },
         {
           "eq1": [
             "ARTOLA",
@@ -49,72 +31,15 @@
             "P.ETXEBERRIA",
             "MARTIJA"
           ],
-          "raw": "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "raw": "Artola - Albisu // P.Etxeberria - Martija",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 4
+          "serie": "a"
         }
       ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "19/12/2026",
-      "hora": "18:30",
-      "fronton": "Aitzuri",
-      "ciudad": "Zumaia",
-      "fase": "4ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "AMIANO – ARANGUREN // APEZETXEA II – ESKUZA(Serie B)",
-        "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082645/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "eq2": [
-            "APEZETXEA II",
-            "ESKUZA"
-          ],
-          "raw": "AMIANO – ARANGUREN // APEZETXEA II – ESKUZA(Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 4
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 4
-        }
-      ],
-      "fuente": "baiko"
+      "fuente": "aspe"
     },
     {
       "fecha": "21/12/2026",
@@ -2791,6 +2716,116 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "19/12/2026",
+      "hora": "18:30",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "4ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
+        "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": "38.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "AGIRRE",
+            "UGARTEMENDIA"
+          ],
+          "eq2": [
+            "ALBERDI II",
+            "EROSTARBE"
+          ],
+          "raw": "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 4
+        },
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "ARTOLA – ALBISU // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 4
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "19/12/2026",
+      "hora": "18:30",
+      "fronton": "Aitzuri",
+      "ciudad": "Zumaia",
+      "fase": "4ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "AMIANO – ARANGUREN // APEZETXEA II – ESKUZA(Serie B)",
+        "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082645/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "eq2": [
+            "APEZETXEA II",
+            "ESKUZA"
+          ],
+          "raw": "AMIANO – ARANGUREN // APEZETXEA II – ESKUZA(Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 4
+        },
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 4
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "19/12/2026",
       "hora": "17:15",

@@ -3,7 +3,7 @@
 {"id":"FRO002","nombre":"ADARRAGA","ciudad_id":"CIU097","lat":42.4667,"lon":-2.4494,"partidos_count":123,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20ADARRAGA"},
 {"id":"FRO003","nombre":"AGONCILLO","ciudad_id":"CIU002","lat":42.4361,"lon":-2.3633,"partidos_count":2,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AGONCILLO"},
 {"id":"FRO004","nombre":"AIEGI","ciudad_id":"CIU003","lat":42.6563,"lon":-2.0386,"partidos_count":1,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AIEGI"},
-{"id":"FRO005","nombre":"AITZURI","ciudad_id":"CIU147","lat":43.298,"lon":-2.254,"partidos_count":12,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AITZURI"},
+{"id":"FRO005","nombre":"AITZURI","ciudad_id":"CIU147","lat":43.298,"lon":-2.254,"partidos_count":13,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AITZURI"},
 {"id":"FRO006","nombre":"AIZARNAZABAL","ciudad_id":"CIU004","lat":43.2636,"lon":-2.2564,"partidos_count":2,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AIZARNAZABAL"},
 {"id":"FRO007","nombre":"AIZPURUTXO","ciudad_id":"CIU020","lat":43.1747,"lon":-2.314,"partidos_count":6,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AIZPURUTXO"},
 {"id":"FRO010","nombre":"AMEZKETA","ciudad_id":"CIU008","lat":43.1142,"lon":-2.0744,"partidos_count":2,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20AMEZKETA"},
