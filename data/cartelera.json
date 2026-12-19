@@ -1,121 +1,11 @@
 {
-  "actualizado": "19/12/2026 04:14",
+  "actualizado": "19/12/2026 15:46",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "18/12/2026",
-      "hora": "19:00",
-      "fronton": "Nájera",
-      "ciudad": "Nájera",
-      "fase": "4ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "BAKAIKOA – SALAVERRI II // EGIGUREN V – ALDABE",
-        "DARÍO – LOZA // SENAR – ESKIROZ (Serie B)"
-      ],
-      "precio": "15.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079514/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "BAKAIKOA",
-            "SALAVERRI II"
-          ],
-          "eq2": [
-            "EGIGUREN V",
-            "ALDABE"
-          ],
-          "raw": "BAKAIKOA – SALAVERRI II // EGIGUREN V – ALDABE",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 4
-        },
-        {
-          "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "raw": "DARÍO – LOZA // SENAR – ESKIROZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 4
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "18/12/2026",
-      "hora": "20:45",
-      "fronton": "Santanape",
-      "ciudad": "Gernika",
-      "fase": "4ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "PEÑA II – LIZEAGA // REKALDE – GABIRONDO (Serie B)",
-        "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)"
-      ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079527/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "PEÑA II",
-            "LIZEAGA"
-          ],
-          "eq2": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "raw": "PEÑA II – LIZEAGA // REKALDE – GABIRONDO (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 4
-        },
-        {
-          "eq1": [
-            "ALTUNA III",
-            "EZKURDIA"
-          ],
-          "eq2": [
-            "LARRAZABAL",
-            "IZTUETA"
-          ],
-          "raw": "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 4
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "19/12/2026",
       "hora": "17:15",
@@ -1968,13 +1858,10 @@
             "GASKUE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // APEZETXEA II – GASKUE",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 12
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -2023,13 +1910,10 @@
             "MORGAETXEBARRIA"
           ],
           "raw": "ALBERDI II – ALDABE // LIZEAGA II – MORGAETXEBARRIA",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 12
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -2904,6 +2788,116 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "18/12/2026",
+      "hora": "19:00",
+      "fronton": "Nájera",
+      "ciudad": "Nájera",
+      "fase": "4ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "BAKAIKOA – SALAVERRI II // EGIGUREN V – ALDABE",
+        "DARÍO – LOZA // SENAR – ESKIROZ (Serie B)"
+      ],
+      "precio": "15.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079514/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "BAKAIKOA",
+            "SALAVERRI II"
+          ],
+          "eq2": [
+            "EGIGUREN V",
+            "ALDABE"
+          ],
+          "raw": "BAKAIKOA – SALAVERRI II // EGIGUREN V – ALDABE",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 4
+        },
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "raw": "DARÍO – LOZA // SENAR – ESKIROZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 4
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "18/12/2026",
+      "hora": "20:45",
+      "fronton": "Santanape",
+      "ciudad": "Gernika",
+      "fase": "4ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "PEÑA II – LIZEAGA // REKALDE – GABIRONDO (Serie B)",
+        "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079527/select?viewCode=",
+      "tv": true,
+      "partidos": [
+        {
+          "eq1": [
+            "PEÑA II",
+            "LIZEAGA"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "PEÑA II – LIZEAGA // REKALDE – GABIRONDO (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 4
+        },
+        {
+          "eq1": [
+            "ALTUNA III",
+            "EZKURDIA"
+          ],
+          "eq2": [
+            "LARRAZABAL",
+            "IZTUETA"
+          ],
+          "raw": "ALTUNA III – EZKURDIA // LARRAZABAL – IZTUETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 4
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "16/12/2026",
       "hora": "17:30",
