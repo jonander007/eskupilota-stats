@@ -1,66 +1,11 @@
 {
-  "actualizado": "19/12/2026 15:46",
+  "actualizado": "19/12/2026 19:25",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "19/12/2026",
-      "hora": "17:15",
-      "fronton": "Frontó Egora Olimpics Vall d'Hebron",
-      "ciudad": "Bartzelona",
-      "fase": "4ª Jornada Campionat Má Parelles",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "LASO – LANDA // MURUA – ZABALETA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079532/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "BIKUÑA"
-          ],
-          "eq2": [
-            "ZUBIZARRETA IV",
-            "IMAZ"
-          ],
-          "raw": "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 4
-        },
-        {
-          "eq1": [
-            "LASO",
-            "LANDA"
-          ],
-          "eq2": [
-            "MURUA",
-            "ZABALETA"
-          ],
-          "raw": "LASO – LANDA // MURUA – ZABALETA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 4
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "19/12/2026",
       "hora": "18:30",
@@ -87,10 +32,13 @@
             "EROSTARBE"
           ],
           "raw": "AGIRRE – UGARTEMENDIA // ALBERDI II – EROSTARBE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 4
         },
         {
           "eq1": [
@@ -1454,6 +1402,61 @@
     },
     {
       "fecha": "09/01/2027",
+      "hora": "17:15",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea/Pamplona",
+      "fase": "10ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "DARÍO – LOZA // MURUA – ESKUZA (Serie B)",
+        "P. ETXEBERRIA – MARTIJA // ZABALA – REZUSTA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077918/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "MURUA",
+            "ESKUZA"
+          ],
+          "raw": "DARÍO – LOZA // MURUA – ESKUZA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 10
+        },
+        {
+          "eq1": [
+            "P. ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "eq2": [
+            "ZABALA",
+            "REZUSTA"
+          ],
+          "raw": "P. ETXEBERRIA – MARTIJA // ZABALA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 10
+        }
+      ],
+      "fuente": "baiko"
+    },
+    {
+      "fecha": "09/01/2027",
       "hora": "18:00",
       "fronton": "Etxebarri",
       "ciudad": "Etxebarri",
@@ -2788,6 +2791,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "19/12/2026",
+      "hora": "17:15",
+      "fronton": "Frontó Egora Olimpics Vall d'Hebron",
+      "ciudad": "Bartzelona",
+      "fase": "4ª Jornada Campionat Má Parelles",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "LASO – LANDA // MURUA – ZABALETA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079532/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 4
+        },
+        {
+          "eq1": [
+            "LASO",
+            "LANDA"
+          ],
+          "eq2": [
+            "MURUA",
+            "ZABALETA"
+          ],
+          "raw": "LASO – LANDA // MURUA – ZABALETA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 4
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "18/12/2026",
       "hora": "19:00",
