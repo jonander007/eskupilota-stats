@@ -1,46 +1,11 @@
 {
-  "actualizado": "19/12/2026 20:01",
+  "actualizado": "19/12/2026 21:01",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "19/12/2026",
-      "hora": "18:30",
-      "fronton": "Labrit",
-      "ciudad": "Iruñea-Pamplona",
-      "fase": null,
-      "competicion": "Serie A",
-      "cartel": [
-        "Serie A",
-        "Artola - Albisu // P.Etxeberria - Martija"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "ARTOLA",
-            "ALBISU"
-          ],
-          "eq2": [
-            "P.ETXEBERRIA",
-            "MARTIJA"
-          ],
-          "raw": "Artola - Albisu // P.Etxeberria - Martija",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a"
-        }
-      ],
-      "fuente": "aspe"
-    },
     {
       "fecha": "21/12/2026",
       "hora": "18:30",
@@ -2716,6 +2681,41 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "19/12/2026",
+      "hora": "18:30",
+      "fronton": "Labrit",
+      "ciudad": "Iruñea-Pamplona",
+      "fase": null,
+      "competicion": "Serie A",
+      "cartel": [
+        "Serie A",
+        "Artola - Albisu // P.Etxeberria - Martija"
+      ],
+      "precio": null,
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077917/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "ARTOLA",
+            "ALBISU"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "Artola - Albisu // P.Etxeberria - Martija",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a"
+        }
+      ],
+      "fuente": "aspe"
+    },
     {
       "fecha": "19/12/2026",
       "hora": "18:30",
