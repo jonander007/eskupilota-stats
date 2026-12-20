@@ -1,5 +1,5 @@
 {
-  "actualizado": "19/12/2026 23:49",
+  "actualizado": "20/12/2026 00:31",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -2987,40 +2987,6 @@
           "serie": "a",
           "fase": "liga",
           "jornada": 4
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "16/12/2026",
-      "hora": "17:30",
-      "fronton": "Auzoeta",
-      "ciudad": "Ataun",
-      "fase": "Despedida de Zubizarreta III",
-      "competicion": null,
-      "cartel": [
-        "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)"
-      ],
-      "precio": "0",
-      "agotado": false,
-      "url": null,
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "ZUBIZARRETA III",
-            "ZUBIZARRETA IV"
-          ],
-          "eq2": [
-            "SENAR",
-            "ALBISU"
-          ],
-          "raw": "ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)",
-          "tipo": "festival",
-          "competicion": "Festival",
-          "modalidad": "parejas",
-          "categoria": "festival",
-          "serie": null
         }
       ],
       "fuente": "baiko"
