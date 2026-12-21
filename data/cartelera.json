@@ -1,8 +1,9 @@
 {
-  "actualizado": "21/12/2026 20:13",
+  "actualizado": "21/12/2026 22:47",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
-    "https://www.baikopilota.eus/entradas/"
+    "https://www.baikopilota.eus/entradas/",
+    "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
     {
@@ -196,13 +197,10 @@
             "GASKUE"
           ],
           "raw": "ALBERDI II – EROSTARBE // APEZETXEA II – GASKUE",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 6
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -306,13 +304,10 @@
             "ALDABE"
           ],
           "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – ALDABE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 6
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -562,13 +557,10 @@
             "ALDABE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // ALBERDI II – ALDABE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 7
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -672,13 +664,10 @@
             "UGARTEMENDIA"
           ],
           "raw": "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 7
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -727,13 +716,10 @@
             "GASKUE"
           ],
           "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – GASKUE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 7
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -800,13 +786,11 @@
             "MARTIJA"
           ],
           "raw": "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 8
+          "serie": "b"
         }
       ],
       "fuente": "baiko"
@@ -1442,13 +1426,10 @@
             "EROSTARBE"
           ],
           "raw": "EGIGUREN V – ALDABE // ALBERDI II – EROSTARBE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 11
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -1552,13 +1533,10 @@
             "UGARTEMENDIA"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 11
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -1683,13 +1661,11 @@
             "IZTUETA ("
           ],
           "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 11
+          "serie": "a"
         }
       ],
       "fuente": "baiko"
@@ -1720,13 +1696,10 @@
             "GASKUE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // APEZETXEA II – GASKUE",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 12
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -1775,13 +1748,10 @@
             "MORGAETXEBARRIA"
           ],
           "raw": "ALBERDI II – ALDABE // LIZEAGA II – MORGAETXEBARRIA",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 12
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -2217,13 +2187,11 @@
             "ESKUZA"
           ],
           "raw": "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 13
+          "serie": "a"
         }
       ],
       "fuente": "baiko"
@@ -2587,6 +2555,74 @@
         }
       ],
       "fuente": "baiko"
+    },
+    {
+      "fecha": "08/02/2027",
+      "hora": "17:45",
+      "fronton": "Tolosa",
+      "ciudad": "Tolosa",
+      "fase": null,
+      "competicion": "Serie B",
+      "cartel": [
+        "Serie B",
+        "3.a vs 4.a // 3º vs 4º",
+        "Serie A",
+        "XXX - XXX // XXX - XXX",
+        "Serie B",
+        "5. vs 6.a // 5º vs 6º"
+      ],
+      "precio": null,
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103666/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "3.A VS 4.A"
+          ],
+          "eq2": [
+            "3º VS 4º"
+          ],
+          "raw": "3.a vs 4.a // 3º vs 4º",
+          "tipo": "manomanista-b",
+          "competicion": "Campeonato Manomanista Serie B 2027",
+          "modalidad": "mano",
+          "categoria": "campeonato",
+          "serie": "b"
+        },
+        {
+          "eq1": [
+            "?",
+            "?"
+          ],
+          "eq2": [
+            "?",
+            "?"
+          ],
+          "raw": "XXX - XXX // XXX - XXX",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "pendiente": true
+        },
+        {
+          "eq1": [
+            "5. VS 6.A"
+          ],
+          "eq2": [
+            "5º VS 6º"
+          ],
+          "raw": "5. vs 6.a // 5º vs 6º",
+          "tipo": "manomanista-b",
+          "competicion": "Campeonato Manomanista Serie B 2027",
+          "modalidad": "mano",
+          "categoria": "campeonato",
+          "serie": "b"
+        }
+      ],
+      "fuente": "aspe"
     }
   ],
   "recientes": [
