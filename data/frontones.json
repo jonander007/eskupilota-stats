@@ -140,7 +140,7 @@
 {"id":"FRO212","nombre":"SAN LORENZO","ciudad_id":"CIU062","lat":42.3628,"lon":-3.0119,"partidos_count":2},
 {"id":"FRO168","nombre":"SANTA MARÍA DE LAS HOYAS","ciudad_id":"CIU120","lat":41.7715,"lon":-3.1417,"partidos_count":3,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SANTA%20MAR%C3%8DA%20DE%20LAS%20HOYAS"},
 {"id":"FRO169","nombre":"SANTANAPE","ciudad_id":"CIU069","lat":43.314,"lon":-2.681,"partidos_count":14,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SANTANAPE"},
-{"id":"FRO170","nombre":"SANTI BROUARD","ciudad_id":"CIU091","lat":43.361,"lon":-2.501,"partidos_count":20,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SANTI%20BROUARD"},
+{"id":"FRO170","nombre":"SANTI BROUARD","ciudad_id":"CIU091","lat":43.361,"lon":-2.501,"partidos_count":21,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SANTI%20BROUARD"},
 {"id":"FRO171","nombre":"SANTO DOMINGO DE LA CALZADA","ciudad_id":"CIU121","lat":42.4408,"lon":-2.9539,"partidos_count":3,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SANTO%20DOMINGO%20DE%20LA%20CALZADA"},
 {"id":"FRO172","nombre":"SARDON","ciudad_id":"CIU122","lat":41.3083,"lon":-4.9069,"partidos_count":1,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SARDON"},
 {"id":"FRO175","nombre":"SOPELA","ciudad_id":"CIU125","lat":43.3869,"lon":-2.9797,"partidos_count":6,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20SOPELA"},

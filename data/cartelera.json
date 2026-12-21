@@ -1,66 +1,10 @@
 {
-  "actualizado": "21/12/2026 04:24",
+  "actualizado": "21/12/2026 20:13",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
-    "https://www.baikopilota.eus/entradas/",
-    "https://aspepelota.eus/cartelera/"
+    "https://www.baikopilota.eus/entradas/"
   ],
   "partidos": [
-    {
-      "fecha": "21/12/2026",
-      "hora": "18:30",
-      "fronton": "Santi Brouard",
-      "ciudad": "Lekeitio",
-      "fase": "5ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
-        "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)"
-      ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082660/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "raw": "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 5
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "ALTUNA III",
-            "EZKURDIA"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 5
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "22/12/2026",
       "hora": "18:00",
@@ -124,8 +68,8 @@
       "fase": "5ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "SENAR – ESKIROZ // MURUA – ESKUZA (Serie B)",
-        "ZABALA – REZUSTA // LARRAZABAL – IZTUETA (Serie A)"
+        "SENAR – ESKIROZ // APEZETXEA II – ESKUZA (Serie B)",
+        "LARRAZABAL – IZTUETA // MURUA – REZUSTA (Serie A)"
       ],
       "precio": "25.00",
       "agotado": false,
@@ -138,10 +82,10 @@
             "ESKIROZ"
           ],
           "eq2": [
-            "MURUA",
+            "APEZETXEA II",
             "ESKUZA"
           ],
-          "raw": "SENAR – ESKIROZ // MURUA – ESKUZA (Serie B)",
+          "raw": "SENAR – ESKIROZ // APEZETXEA II – ESKUZA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -152,14 +96,14 @@
         },
         {
           "eq1": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "eq2": [
             "LARRAZABAL",
             "IZTUETA"
           ],
-          "raw": "ZABALA – REZUSTA // LARRAZABAL – IZTUETA (Serie A)",
+          "eq2": [
+            "MURUA",
+            "REZUSTA"
+          ],
+          "raw": "LARRAZABAL – IZTUETA // MURUA – REZUSTA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
@@ -252,10 +196,13 @@
             "GASKUE"
           ],
           "raw": "ALBERDI II – EROSTARBE // APEZETXEA II – GASKUE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 6
         },
         {
           "eq1": [
@@ -292,7 +239,7 @@
       "precio": "30.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3084953/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
@@ -359,10 +306,13 @@
             "ALDABE"
           ],
           "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – ALDABE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 6
         },
         {
           "eq1": [
@@ -612,10 +562,13 @@
             "ALDABE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // ALBERDI II – ALDABE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -719,10 +672,13 @@
             "UGARTEMENDIA"
           ],
           "raw": "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -771,10 +727,13 @@
             "GASKUE"
           ],
           "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – GASKUE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -841,11 +800,13 @@
             "MARTIJA"
           ],
           "raw": "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "b"
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 8
         }
       ],
       "fuente": "baiko"
@@ -1481,10 +1442,13 @@
             "EROSTARBE"
           ],
           "raw": "EGIGUREN V – ALDABE // ALBERDI II – EROSTARBE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 11
         },
         {
           "eq1": [
@@ -1588,10 +1552,13 @@
             "UGARTEMENDIA"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
         },
         {
           "eq1": [
@@ -1716,11 +1683,13 @@
             "IZTUETA ("
           ],
           "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a"
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 11
         }
       ],
       "fuente": "baiko"
@@ -1751,10 +1720,13 @@
             "GASKUE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // APEZETXEA II – GASKUE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 12
         },
         {
           "eq1": [
@@ -1803,10 +1775,13 @@
             "MORGAETXEBARRIA"
           ],
           "raw": "ALBERDI II – ALDABE // LIZEAGA II – MORGAETXEBARRIA",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 12
         },
         {
           "eq1": [
@@ -2152,7 +2127,7 @@
         "XX – XX // XX – XX",
         "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)"
       ],
-      "precio": "38.00",
+      "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077921/select?viewCode=",
       "tv": false,
@@ -2242,11 +2217,13 @@
             "ESKUZA"
           ],
           "raw": "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a"
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 13
         }
       ],
       "fuente": "baiko"
@@ -2610,77 +2587,64 @@
         }
       ],
       "fuente": "baiko"
-    },
+    }
+  ],
+  "recientes": [
     {
-      "fecha": "08/02/2027",
-      "hora": "17:45",
-      "fronton": "Tolosa",
-      "ciudad": "Tolosa",
-      "fase": null,
-      "competicion": "Serie B",
+      "fecha": "21/12/2026",
+      "hora": "18:30",
+      "fronton": "Santi Brouard",
+      "ciudad": "Lekeitio",
+      "fase": "5ª Jornada",
+      "competicion": "Campeonato Parejas",
       "cartel": [
-        "Serie B",
-        "3.a vs 4.a // 3º vs 4º",
-        "Serie A",
-        "XXX - XXX // XXX - XXX",
-        "Serie B",
-        "5. vs 6.a // 5º vs 6º"
+        "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
+        "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)"
       ],
-      "precio": null,
+      "precio": "20.00",
       "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3103666/select?viewCode=",
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082660/select?viewCode=",
       "tv": false,
       "partidos": [
         {
           "eq1": [
-            "3.A VS 4.A"
+            "DARÍO",
+            "LOZA"
           ],
           "eq2": [
-            "3º VS 4º"
+            "AMIANO",
+            "ARANGUREN"
           ],
-          "raw": "3.a vs 4.a // 3º vs 4º",
-          "tipo": "manomanista-b",
-          "competicion": "Campeonato Manomanista Serie B 2027",
-          "modalidad": "mano",
+          "raw": "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "b"
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 5
         },
         {
           "eq1": [
-            "?",
-            "?"
+            "JAKA",
+            "MARIEZKURRENA II"
           ],
           "eq2": [
-            "?",
-            "?"
+            "ALTUNA III",
+            "EZKURDIA"
           ],
-          "raw": "XXX - XXX // XXX - XXX",
+          "raw": "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
           "serie": "a",
-          "pendiente": true
-        },
-        {
-          "eq1": [
-            "5. VS 6.A"
-          ],
-          "eq2": [
-            "5º VS 6º"
-          ],
-          "raw": "5. vs 6.a // 5º vs 6º",
-          "tipo": "manomanista-b",
-          "competicion": "Campeonato Manomanista Serie B 2027",
-          "modalidad": "mano",
-          "categoria": "campeonato",
-          "serie": "b"
+          "fase": "liga",
+          "jornada": 5
         }
       ],
-      "fuente": "aspe"
-    }
-  ],
-  "recientes": [
+      "fuente": "baiko"
+    },
     {
       "fecha": "19/12/2026",
       "hora": "18:30",
