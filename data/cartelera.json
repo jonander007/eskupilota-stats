@@ -1,5 +1,5 @@
 {
-  "actualizado": "22/12/2026 05:50",
+  "actualizado": "22/12/2026 17:55",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -124,24 +124,24 @@
       "fase": "5ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
+        "PEÑA II – MORGAETXEBARRIA // SALABERRIA – BIKUÑA (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
+      "precio": "30.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079534/select?viewCode=",
       "tv": false,
       "partidos": [
         {
           "eq1": [
             "PEÑA II",
-            "LIZEAGA"
+            "MORGAETXEBARRIA"
           ],
           "eq2": [
             "SALABERRIA",
             "BIKUÑA"
           ],
-          "raw": "PEÑA II – LIZEAGA // SALABERRIA – BIKUÑA (Serie B)",
+          "raw": "PEÑA II – MORGAETXEBARRIA // SALABERRIA – BIKUÑA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -286,7 +286,7 @@
       "fase": "6ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – ALDABE",
+        "AGIRRE – UGARTEMENDIA // EGIGUREN V – ALDABE",
         "JAKA – MARIEZKURRENA II // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
       "precio": "30.00",
@@ -297,13 +297,13 @@
         {
           "eq1": [
             "AGIRRE",
-            "MORGAETXEBARRIA"
+            "UGARTEMENDIA"
           ],
           "eq2": [
             "EGIGUREN V",
             "ALDABE"
           ],
-          "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – ALDABE",
+          "raw": "AGIRRE – UGARTEMENDIA // EGIGUREN V – ALDABE",
           "tipo": "festival",
           "competicion": "Festival",
           "modalidad": "parejas",
