@@ -1,66 +1,11 @@
 {
-  "actualizado": "22/12/2026 17:55",
+  "actualizado": "22/12/2026 21:10",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "22/12/2026",
-      "hora": "18:00",
-      "fronton": "Uarkape",
-      "ciudad": "Arrasate/Mondragón",
-      "fase": "5ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
-        "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
-      ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "eq2": [
-            "ZUBIZARRETA IV",
-            "IMAZ"
-          ],
-          "raw": "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 5
-        },
-        {
-          "eq1": [
-            "LASO",
-            "LANDA"
-          ],
-          "eq2": [
-            "P.ETXEBERRIA",
-            "MARTIJA"
-          ],
-          "raw": "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 5
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "23/12/2026",
       "hora": "19:30",
@@ -2626,6 +2571,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "22/12/2026",
+      "hora": "18:00",
+      "fronton": "Uarkape",
+      "ciudad": "Arrasate/Mondragón",
+      "fase": "5ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
+        "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": null,
+      "agotado": true,
+      "url": null,
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "eq2": [
+            "ZUBIZARRETA IV",
+            "IMAZ"
+          ],
+          "raw": "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 5
+        },
+        {
+          "eq1": [
+            "LASO",
+            "LANDA"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 5
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "21/12/2026",
       "hora": "18:30",
