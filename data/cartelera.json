@@ -1,5 +1,5 @@
 {
-  "actualizado": "23/12/2026 05:04",
+  "actualizado": "23/12/2026 17:48",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -176,7 +176,8 @@
       "fase": "6ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+        "SENAR – ESKIROZ //",
+        "REKALDE – GABIRONDO (Serie B)",
         "ALTUNA III – EZKURDIA // LASO – LANDA (Serie A)"
       ],
       "precio": "30.00",
@@ -186,14 +187,14 @@
       "partidos": [
         {
           "eq1": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "eq2": [
             "SENAR",
             "ESKIROZ"
           ],
-          "raw": "REKALDE – GABIRONDO // SENAR – ESKIROZ (Serie B)",
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "SENAR – ESKIROZ // REKALDE – GABIRONDO (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -1745,13 +1746,10 @@
             "EROSTARBE"
           ],
           "raw": "AGIRRE – UGARTEMENDIA // EGIGUREN V – EROSTARBE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 12
+          "categoria": "festival"
         },
         {
           "eq1": [
