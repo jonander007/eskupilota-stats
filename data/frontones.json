@@ -120,7 +120,7 @@
 {"id":"FRO145","nombre":"MENDEXA","ciudad_id":"CIU103","lat":43.3459,"lon":-2.4842,"partidos_count":1,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20MENDEXA"},
 {"id":"FRO208","nombre":"MENDIBARREN","ciudad_id":"CIU152","lat":43.3167,"lon":-2.4667,"partidos_count":2},
 {"id":"FRO224","nombre":"MIGUEL ÁNGEL LOTINA","ciudad_id":"CIU156","lat":43.363,"lon":-2.803,"partidos_count":1},
-{"id":"FRO146","nombre":"MIMETIZ","ciudad_id":"CIU141","lat":43.2203,"lon":-3.142,"partidos_count":16,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20MIMETIZ"},
+{"id":"FRO146","nombre":"MIMETIZ","ciudad_id":"CIU141","lat":43.2203,"lon":-3.142,"partidos_count":17,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20MIMETIZ"},
 {"id":"FRO148","nombre":"MUNITIBAR","ciudad_id":"CIU105","lat":43.2961,"lon":-2.6267,"partidos_count":7,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20MUNITIBAR"},
 {"id":"FRO149","nombre":"MURUETA","ciudad_id":"CIU106","lat":43.3736,"lon":-2.6722,"partidos_count":1,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20MURUETA"},
 {"id":"FRO152","nombre":"NAVARRA ARENA","ciudad_id":"CIU118","lat":42.7953,"lon":-1.6384,"partidos_count":41,"direccion":"","google_maps_link":"https://www.google.com/maps/search/?api=1&query=Fronton%20NAVARRA%20ARENA"},
