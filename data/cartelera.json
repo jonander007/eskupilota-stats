@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/12/2026 05:11",
+  "actualizado": "24/12/2026 17:37",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -17,9 +17,9 @@
         "PEÑA II – MORGAETXEBARRIA // SALABERRIA – BIKUÑA (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": "45.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079534/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
@@ -1984,7 +1984,7 @@
         "XX – XX // XX – XX",
         "JAKA – MARIEZKURRENA II // ZABALA – REZUSTA (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "38.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077921/select?viewCode=",
       "tv": false,
