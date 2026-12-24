@@ -1,66 +1,11 @@
 {
-  "actualizado": "24/12/2026 03:00",
+  "actualizado": "24/12/2026 05:11",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "23/12/2026",
-      "hora": "19:30",
-      "fronton": "Mimetiz",
-      "ciudad": "Zalla",
-      "fase": "5ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SENAR – ESKIROZ // APEZETXEA II – ESKUZA (Serie B)",
-        "LARRAZABAL – IZTUETA // MURUA – REZUSTA (Serie A)"
-      ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082663/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "eq2": [
-            "APEZETXEA II",
-            "ESKUZA"
-          ],
-          "raw": "SENAR – ESKIROZ // APEZETXEA II – ESKUZA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 5
-        },
-        {
-          "eq1": [
-            "LARRAZABAL",
-            "IZTUETA"
-          ],
-          "eq2": [
-            "MURUA",
-            "REZUSTA"
-          ],
-          "raw": "LARRAZABAL – IZTUETA // MURUA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 5
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "25/12/2026",
       "hora": "17:15",
@@ -72,7 +17,7 @@
         "PEÑA II – MORGAETXEBARRIA // SALABERRIA – BIKUÑA (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": "30.00",
+      "precio": "45.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079534/select?viewCode=",
       "tv": false,
@@ -1783,7 +1728,7 @@
         "REKALDE – GABIRONDO // ZUBIZARRETA IV – IMAZ (Serie B)",
         "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "30.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3077920/select?viewCode=",
       "tv": false,
@@ -2568,6 +2513,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "23/12/2026",
+      "hora": "19:30",
+      "fronton": "Mimetiz",
+      "ciudad": "Zalla",
+      "fase": "5ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SENAR – ESKIROZ // APEZETXEA II – ESKUZA (Serie B)",
+        "LARRAZABAL – IZTUETA // MURUA – REZUSTA (Serie A)"
+      ],
+      "precio": "25.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082663/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "eq2": [
+            "APEZETXEA II",
+            "ESKUZA"
+          ],
+          "raw": "SENAR – ESKIROZ // APEZETXEA II – ESKUZA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 5
+        },
+        {
+          "eq1": [
+            "LARRAZABAL",
+            "IZTUETA"
+          ],
+          "eq2": [
+            "MURUA",
+            "REZUSTA"
+          ],
+          "raw": "LARRAZABAL – IZTUETA // MURUA – REZUSTA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 5
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "22/12/2026",
       "hora": "18:00",
