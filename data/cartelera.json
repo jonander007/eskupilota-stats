@@ -1,5 +1,5 @@
 {
-  "actualizado": "24/12/2026 23:19",
+  "actualizado": "25/12/2026 00:02",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -2612,61 +2612,6 @@
             "MARTIJA"
           ],
           "raw": "LASO – LANDA // P.ETXEBERRIA – MARTIJA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 5
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "21/12/2026",
-      "hora": "18:30",
-      "fronton": "Santi Brouard",
-      "ciudad": "Lekeitio",
-      "fase": "5ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
-        "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)"
-      ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082660/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "raw": "DARÍO – LOZA // AMIANO – ARANGUREN (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 5
-        },
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "ALTUNA III",
-            "EZKURDIA"
-          ],
-          "raw": "JAKA – MARIEZKURRENA II // ALTUNA III – EZKURDIA (Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
