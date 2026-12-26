@@ -1,46 +1,11 @@
 {
-  "actualizado": "26/12/2026 19:48",
+  "actualizado": "26/12/2026 20:37",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "26/12/2026",
-      "hora": "18:00",
-      "fronton": "Barañain",
-      "ciudad": "Barañain",
-      "fase": null,
-      "competicion": "Serie A",
-      "cartel": [
-        "Serie A",
-        "Jaka - Mariezkurrena II // P.Etxeberria - Martija"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082467/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "JAKA",
-            "MARIEZKURRENA II"
-          ],
-          "eq2": [
-            "P.ETXEBERRIA",
-            "MARTIJA"
-          ],
-          "raw": "Jaka - Mariezkurrena II // P.Etxeberria - Martija",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a"
-        }
-      ],
-      "fuente": "aspe"
-    },
     {
       "fecha": "27/12/2026",
       "hora": "17:15",
@@ -2333,6 +2298,41 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "26/12/2026",
+      "hora": "18:00",
+      "fronton": "Barañain",
+      "ciudad": "Barañain",
+      "fase": null,
+      "competicion": "Serie A",
+      "cartel": [
+        "Serie A",
+        "Jaka - Mariezkurrena II // P.Etxeberria - Martija"
+      ],
+      "precio": null,
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3082467/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "JAKA",
+            "MARIEZKURRENA II"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "Jaka - Mariezkurrena II // P.Etxeberria - Martija",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a"
+        }
+      ],
+      "fuente": "aspe"
+    },
     {
       "fecha": "26/12/2026",
       "hora": "17:00",
