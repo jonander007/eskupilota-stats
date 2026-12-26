@@ -1250,17 +1250,19 @@ function htmlCuadro(parts){
 function setCampModo(modo){ _campModo = modo; renderCampeonato(_campActual); }
 
 // ── Campeonato en pestañas: resumen, clasificación, partidos, estadísticas e historial ──
-const CP_TABS = ['resumen','clasificacion','partidos','estadisticas','historial'];
+const CP_TABS = ['resumen','clasificacion','jornadas','partidos','estadisticas','historial'];
 let _campTab = 'resumen';
 let _cpFase = '';            // filtro de fase en «Partidos»
+let _cpJornada = '';         // jornada elegida en «Jornadas» ('' = la última)
 const CP_ICONOS = {
   resumen:'<path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/>',
   clasificacion:'<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>',
+  jornadas:'<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
   partidos:PF_ICONOS.partidos,
   estadisticas:'<path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/>',
   historial:'<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
 };
-const cpNombreTab = k => ({resumen:tx('Resumen','Laburpena'), clasificacion:tx('Clasificación','Sailkapena'),
+const cpNombreTab = k => ({resumen:tx('Resumen','Laburpena'), clasificacion:tx('Clasificación','Sailkapena'), jornadas:tx('Jornadas','Jardunaldiak'),
   partidos:tx('Partidos','Partidak'), estadisticas:tx('Estadísticas','Estatistikak'), historial:tx('Historial','Historia')}[k]);
 
 function setCampTab(k){
@@ -1292,7 +1294,7 @@ function renderCampeonato(id, tab){
   if(!document.getElementById('campSel').options.length) buildCampeonatos();
   const comp = CAT_COMPETICIONES[id] || CAT_COMPETICIONES[_campActual];
   if(!comp){ cont.innerHTML = `<div class="nodata">${tx('Sin competiciones','Txapelketarik ez')}</div>`; return; }
-  if(comp.id !== _campActual) _cpFase = '';
+  if(comp.id !== _campActual){ _cpFase = ''; _cpJornada = ''; }
   if(CP_TABS.includes(tab)) _campTab = tab;
   _campActual = comp.id;
   sincronizarFiltrosCamp(comp.id);
@@ -1303,7 +1305,7 @@ function renderCampeonato(id, tab){
   const parts = PARTIDOS.filter(p=>p.competicion===comp.nombre).sort((a,b)=>parseDate(b.fecha)-parseDate(a.fecha));
   if(!parts.length){ cont.innerHTML = `<div class="nodata">${tx('Sin partidos','Partidarik ez')}</div>`; return; }
 
-  const pintar = {resumen:cpResumen, clasificacion:cpClasificacion, partidos:cpPartidos,
+  const pintar = {resumen:cpResumen, clasificacion:cpClasificacion, jornadas:cpJornadas, partidos:cpPartidos,
     estadisticas:cpEstadisticas, historial:cpHistorial}[_campTab] || cpResumen;
   cont.innerHTML = `
     ${cpCabecera(comp, parts)}
@@ -1565,6 +1567,56 @@ function cpPartidos(comp, parts){
         <div class="cp-lista">${ps.map(cpPartido).join('')}</div>
         ${ps.length>CP_VISIBLES ? `<button type="button" class="btn-ghost pf-ver-mas cp-mas" onclick="this.closest('.cp-bloque').classList.add('todo');cpFiltrarPartidos()">${tx('Ver todos','Denak ikusi')} (${ps.length})</button>` : ''}</section>`; }).join('')}
     <p class="an-muted cp-sin" hidden>${tx('Ningún partido coincide.','Ez dago bat datorren partidarik.')}</p>
+  </div>`;
+}
+
+// ── Jornadas: la que publica Baiko/Aspe y, si falta, la que toca por los
+// partidos que lleva jugados cada pareja (oficial, aunque juegue un
+// sustituto). La fase previa («eliminatoria» en los datos antiguos, que era
+// una liguilla) también va por jornadas; octavos, cuartos, semifinales y
+// final van después, una ronda por bloque.
+const CP_RONDAS = ['octavos','cuartos','semifinal','tercero','final'];
+function cpGruposJornadas(comp, parts){
+  const asc = [...parts].sort((a,b)=>parseDate(a.fecha)-parseDate(b.fecha));
+  const parejas = parts.some(p=>p.equipo1.zaguero);
+  const ofi = parejas ? parejasOficiales(comp, parts) : [];
+  const clave = eq => (parejas && parejaOficialDe(eq, ofi) || pels(eq)).join(' / ');
+  const jugados = {}, grupos = new Map();
+  const meter = (k, orden, nombre, p, deducida) => {
+    if(!grupos.has(k)) grupos.set(k, {k, orden, nombre, ps:[], deducida:false});
+    const g = grupos.get(k); g.ps.push(p); if(deducida) g.deducida = true;
+  };
+  asc.forEach(p=>{
+    if(CP_RONDAS.includes(p.fase)){ meter(p.fase, 1000+CP_RONDAS.indexOf(p.fase), t('fase_'+p.fase), p); return; }
+    const pre = (p.grupo||'') + '|';
+    const k1 = pre+clave(p.equipo1), k2 = pre+clave(p.equipo2);
+    let j = +p.jornada || 0, deducida = false;
+    if(!j){ j = Math.max(jugados[k1]||0, jugados[k2]||0) + 1; deducida = true; }
+    jugados[k1] = Math.max(jugados[k1]||0, j); jugados[k2] = Math.max(jugados[k2]||0, j);
+    meter('j'+j, j, t('lbl_jornada').replace('{n}', j), p, deducida);
+  });
+  return [...grupos.values()].sort((a,b)=>a.orden-b.orden);
+}
+function cpJornadas(comp, parts){
+  const grupos = cpGruposJornadas(comp, parts);
+  if(!grupos.length) return `<div class="nodata">${tx('Sin partidos','Partidarik ez')}</div>`;
+  const sel = grupos.find(g=>g.k===_cpJornada) || grupos[grupos.length-1];
+  const idx = grupos.indexOf(sel);
+  const corto = g => g.orden < 1000 ? tx('J','J')+g.orden : t('fase_'+g.k);
+  const fechas = [...new Set(sel.ps.map(p=>p.fecha))];
+  const rango = fechas.length>1 ? `${fechas[0]} – ${fechas[fechas.length-1]}` : fechas[0];
+  const ir = g => g ? `onclick="_cpJornada='${g.k}';renderCampeonato(_campActual)"` : 'disabled';
+  const ps = [...sel.ps].sort((a,b)=>parseDate(a.fecha)-parseDate(b.fecha) || (a.grupo||'').localeCompare(b.grupo||''));
+  return `<div class="ch-card cp-jornadas">
+    <div class="cp-jor-nav">
+      <button type="button" class="btn-ghost cp-jor-flecha" aria-label="${tx('Jornada anterior','Aurreko jardunaldia')}" ${ir(grupos[idx-1])}>‹</button>
+      <div class="cp-jor-tit"><h3>${h(sel.nombre)}</h3>
+        <div class="an-muted">${h(rango)} · ${nPartidos(sel.ps.length)}${sel.deducida?` · <span title="${h(tx('Algún partido no traía la jornada: se ha contado por los partidos que llevaba jugados cada pareja','Partidaren batek ez zuen jardunaldirik: bikote bakoitzak jokatutako partidetatik kalkulatu da'))}">${tx('calculada','kalkulatua')} ⓘ</span>`:''}</div></div>
+      <button type="button" class="btn-ghost cp-jor-flecha" aria-label="${tx('Jornada siguiente','Hurrengo jardunaldia')}" ${ir(grupos[idx+1])}>›</button>
+    </div>
+    <div class="pf-sugerencias cp-jor-f" role="group" aria-label="${tx('Jornadas','Jardunaldiak')}">
+      ${grupos.map(g=>`<button type="button" class="pf-sug ${g===sel?'on':''}" aria-pressed="${g===sel}" title="${h(g.nombre)}" ${ir(g)}>${h(corto(g))}</button>`).join('')}</div>
+    <div class="cp-lista">${ps.map(cpPartido).join('')}</div>
   </div>`;
 }
 
