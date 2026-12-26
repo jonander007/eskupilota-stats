@@ -368,6 +368,20 @@ class OrdinalDistintoEnCartelera(unittest.TestCase):
         c = clasificar_partido(texto, '16/10/2026', False, serie, None, fases)
         self.assertEqual((c['competicion'], c['modalidad'], c['fase']), ('Campeonato 4 y Medio Serie B 2026', 'cuatro', 'cuartos'))
 
+    def test_despedida_en_temporada_es_festival(self):
+        # Auzoeta 16/12/2026: el evento no trae competición, solo «Despedida de
+        # Zubizarreta III». En temporada de parejas no debe ir a la Serie B.
+        from competiciones import Cartelera, clasificar_partido
+        from scraper import textos_clasificacion
+        ev = {'fecha': '16/12/2026', 'fronton': 'Auzoeta', 'fase': 'Despedida de Zubizarreta III', 'competicion': None,
+              'cartel': ['ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)'],
+              'partidos': [{'eq1': ['ZUBIZARRETA III', 'ZUBIZARRETA IV'], 'eq2': ['SENAR', 'ALBISU'],
+                            'raw': 'ZUBIZARRETA III – ZUBIZARRETA IV // SENAR – ALBISU (5 1/2)'}]}
+        d = Cartelera([ev]).buscar_detalle('2026-12-16', 'AUZOETA', ['ZUBIZARRETA III', 'ZUBIZARRETA IV', 'SENAR', 'ALBISU'])
+        texto, serie, fases = textos_clasificacion(None, d)
+        c = clasificar_partido(texto, '2026-12-16', True, serie, None, fases)
+        self.assertEqual((c['categoria'], c['competicion']), ('festival', 'Festival'))
+
     def test_ordinales_distintos_no_coinciden(self):
         from competiciones import _mismo_pelotari
         self.assertTrue(_mismo_pelotari('APEZETXEA', 'APEZETXEAII'))

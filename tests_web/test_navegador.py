@@ -250,6 +250,24 @@ class Web(unittest.TestCase):
         self.assertNotIn('COMP026', pg.evaluate('location.hash'))
         self.assertTrue(pg.evaluate('location.hash').endswith('/historial'))
 
+    def test_jornadas_del_campeonato(self):
+        # Parejas Serie A 2027: la última jornada sale elegida y se puede navegar
+        pg = self.pagina('#/campeonato/COMP256/jornadas')
+        self.assertEqual(pg.locator('.cp-jor-f .pf-sug.on').count(), 1)
+        ultima = pg.inner_text('.cp-jor-tit h3')
+        self.assertGreater(pg.locator('#cpPanel .cp-m').count(), 0)
+        pg.click('.cp-jor-f .pf-sug >> nth=0')
+        self.assertIn('1', pg.inner_text('.cp-jor-tit h3'))
+        self.assertNotEqual(pg.inner_text('.cp-jor-tit h3'), ultima)
+        # Ninguna pareja juega dos veces en la misma jornada (oficiales incluidas)
+        n = pg.evaluate("""() => {
+          const c = CAT_COMPETICIONES['COMP256'], ps = PARTIDOS.filter(p=>p.competicion===c.nombre);
+          return cpGruposJornadas(c, ps).map(g=>g.ps.length);
+        }""")
+        self.assertTrue(all(x <= 4 for x in n), n)
+        pg.click('.cp-jor-flecha >> nth=1')
+        self.assertTrue(pg.evaluate('location.hash').endswith('/jornadas'))
+
     # ── Perfil y ranking ──
     def test_perfil_por_fronton_y_mejor_pareja(self):
         pg = self.pagina('#/pelotari/laso/parejas')

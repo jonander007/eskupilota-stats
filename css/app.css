@@ -1711,3 +1711,11 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 .cp-sim-bar span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--green),var(--green-dark));}
 .cp-sim-pc{font-family:var(--mono);font-weight:700;font-size:.85rem;text-align:right;}
 @media (max-width:560px){ .cp-sim-f{grid-template-columns:1fr 3rem;} .cp-sim-bar{grid-column:1/-1;grid-row:2;} }
+
+/* Jornadas del campeonato */
+.cp-jor-nav{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem;}
+.cp-jor-tit{flex:1;text-align:center;}
+.cp-jor-tit h3{font-size:1.05rem;margin:0 0 .15rem;border:0;padding:0;color:var(--text);text-transform:none;letter-spacing:0;}
+.cp-jor-flecha{min-width:42px;min-height:42px;font-size:1.5rem;line-height:1;padding:0;}
+.cp-jor-flecha:disabled{opacity:.3;cursor:default;}
+.cp-jor-f{margin-bottom:.8rem;}

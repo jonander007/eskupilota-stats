@@ -390,6 +390,12 @@ class Cartelera:
                         return {'texto': 'Festival 4 1/2' if '4 1/2' in _txt(p.get('raw')) else 'Festival',
                                 'serie': None, 'textos_fase': ()}
                     texto = self.texto_evento(ev)
+                    # Despedidas y homenajes: festival aunque sea temporada de
+                    # parejas (Zubizarreta III en Auzoeta, 16/12/2026, entró en
+                    # la Serie B porque el evento no traía competición)
+                    if not texto and re.search(r'despedida|homenaje|agurra|omenaldi',
+                                               _txt(' '.join(filter(None, (ev.get('fase'), p.get('raw')))))):
+                        texto = 'Festival'
                     # La modalidad a veces solo aparece en la línea del partido: "A // B (4 1/2)"
                     if texto and '4 1/2' in _txt(p.get('raw')) and modalidad(texto, True) != 'cuatro':
                         texto += ' 4 1/2'
