@@ -77,7 +77,16 @@ function htmlFotoPerfil(nombre){
   if(!f) return `<figure class="pf-foto sin-foto">${inicial}</figure>`;
   const a = (url, txt) => url ? `<a href="${h(url)}" target="_blank" rel="noopener">${h(txt)}</a>` : h(txt);
   return `<figure class="pf-foto">${inicial}<img src="${h(f.url)}" alt="${h(nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.pf-foto').classList.add('sin-foto')">
-    <figcaption>${t('lbl_foto')}: ${a(f.autor_url, f.autor||t('lbl_autor_desc'))} · ${a(f.licencia_url, f.licencia)} · ${a(f.commons, 'Wikimedia Commons')}</figcaption></figure>`;
+    <figcaption>${t('lbl_foto')}: ${a(f.autor_url, autorFotoCorto(f.autor)||t('lbl_autor_desc'))} · ${a(f.licencia_url, f.licencia)} · ${a(f.commons, 'Wikimedia Commons')}</figcaption></figure>`;
+}
+// El autor de Commons a veces trae el archivo original y las obras derivadas
+// ('X.jpg: Jakintza Ikastola; derivative work: Xabier Armendaritz'):
+// se queda solo con los nombres
+function autorFotoCorto(autor){
+  const nombres = (autor||'').split(';').map(x=>x
+    .replace(/^.*\.(jpe?g|png|gif|webp|tiff?)\s*:\s*/i, '')
+    .replace(/^\s*(original|derivative)( \([^)]*\))? work\s*:\s*/i, '').trim()).filter(Boolean);
+  return [...new Set(nombres)].join(', ');
 }
 function getRol(nombre){
   const rol = ROL_POR_NOMBRE[(nombre||'').toUpperCase()];
