@@ -282,6 +282,9 @@ class Web(unittest.TestCase):
         pg.click('.pf-ult-f .pf-sug >> text=25')
         self.assertEqual(suma(), 25)
         self.assertEqual(pg.locator('.pf-ult-forma .an-chip').count(), 25)
+        # De un vistazo: racha y las tres filas destacadas con su barra
+        self.assertEqual(pg.locator('.pf-hls .pf-hl').count(), 3)
+        self.assertTrue(pg.locator('.pf-racha .an-chip').count() > 0)
 
     # ── Perfil y ranking ──
     def test_perfil_por_fronton_y_mejor_pareja(self):
