@@ -1885,28 +1885,28 @@ function abrirFronton(nombre, scroll=true, navegar=true){
         <div><div class="an-kpi-v">${mediaPerd}</div><div class="an-kpi-l">${tx('Tantos del perdedor (media)','Galtzailearen tantoak (batez bestekoa)')}</div></div>
         <div><div class="an-kpi-v">${igualados}%</div><div class="an-kpi-l">${tx('Decididos por 3 o menos','3 edo gutxiagoz erabakiak')}</div></div>
       </div>
-      <div class="an-muted" style="margin-bottom:1rem">${tx('Desde','Noiztik')} ${orden[0].fecha} · ${tx('último','azkena')} ${orden[orden.length-1].fecha}</div>
-      <div class="an-grid2">
+      <div class="an-muted" style="margin:.7rem 0 1rem">${tx('Desde','Noiztik')} ${orden[0].fecha} · ${tx('último','azkena')} ${orden[orden.length-1].fecha}</div>
+      <div class="fr-top">
         <div>
           <div class="an-sub">${tx('Más victorias aquí (mín. 3 partidos)','Hemen garaipen gehien (gutx. 3 partida)')}</div>
           <table class="comp-table"><thead><tr><th>${tx('Pelotari','Pilotaria')}</th><th class="an-num">${t('abbr_v')}</th><th class="an-num">${t('abbr_pj')}</th><th class="an-num">%</th></tr></thead>
           <tbody>${top.map(([n,s])=>`<tr><td><span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span></td><td class="an-num">${s.pg}</td><td class="an-num">${s.pj}</td><td class="an-num">${Math.round(s.pg/s.pj*100)}%</td></tr>`).join('')
             ||`<tr><td colspan="4" class="an-muted">${tx('Pocos partidos','Partida gutxi')}</td></tr>`}</tbody></table>
         </div>
-        <div>
-          <div class="an-sub">${tx('Últimos partidos','Azken partidak')}</div>
-          <table class="comp-table an-partidos"><tbody>${orden.slice(-6).reverse().map(p=>`<tr>
-            <td class="an-fecha">${p.fecha}</td>
-            <td class="${p.ganador==='equipo1'?'an-win':''}">${h(neq(p.equipo1))}</td>
-            <td class="an-num an-marcador">${p.puntos1}–${p.puntos2}</td>
-            <td class="${p.ganador==='equipo2'?'an-win':''}">${h(neq(p.equipo2))}</td></tr>`).join('')}</tbody></table>
-          <button class="btn" style="margin-top:.8rem" onclick="filtrarPorFronton('${esc(nombre)}')">${tx('Ver todos los partidos','Partida guztiak ikusi')} →</button>
-        </div>
       </div>
+      <div class="an-sub">${tx('Últimos partidos','Azken partidak')}</div>
+      ${tarjetasFronton(orden.slice(-6).reverse())}
+      <button class="btn" style="margin-top:.8rem" onclick="filtrarPorFronton('${esc(nombre)}')">${tx('Ver todos los partidos','Partida guztiak ikusi')} →</button>
     </div>
     ${htmlEstadisticasFronton(parts)}`}`;
   det.classList.add('active');
   if(scroll) det.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+// Partidos del frontón con la tarjeta de siempre (rojo / azul)
+function tarjetasFronton(ps){
+  return ps.length ? `<div class="pc-lista">${ps.map(p=>tarjetaPartido(p, ()=>true, {nombre:cpNombreClk})).join('')}</div>`
+    : `<p class="an-muted">${tx('Pocos partidos','Partida gutxi')}</p>`;
 }
 
 // Más estadísticas del frontón: mejor porcentaje, parejas, por modalidad y
@@ -1934,10 +1934,6 @@ function htmlEstadisticasFronton(parts){
   const ajustados = recientes.filter(p=>dif(p)===1);
   const palizas = [...parts].sort((a,b)=>dif(b)-dif(a) || parseDate(b.fecha)-parseDate(a.fecha)).slice(0,4);
   const nombres = js => js.map(x=>`<span class="clk" onclick="goToPel('${esc(x)}')">${h(x)}</span>`).join(' / ');
-  const filaP = p => `<tr><td class="an-fecha">${p.fecha}</td>
-    <td class="${p.ganador==='equipo1'?'an-win':''}">${h(neq(p.equipo1))}</td>
-    <td class="an-num an-marcador">${p.puntos1}–${p.puntos2}</td>
-    <td class="${p.ganador==='equipo2'?'an-win':''}">${h(neq(p.equipo2))}</td></tr>`;
   const vacio = cols => `<tr><td colspan="${cols}" class="an-muted">${tx('Pocos partidos','Partida gutxi')}</td></tr>`;
   return `<div class="ch-card an-fron-stats">
     <h3>${tx('Estadísticas del frontón','Frontoiaren estatistikak')}</h3>
@@ -1959,15 +1955,11 @@ function htmlEstadisticasFronton(parts){
         <table class="comp-table"><thead><tr><th>${tx('Pareja','Bikotea')}</th><th class="an-num">${t('abbr_v')}</th><th class="an-num">${t('abbr_pj')}</th><th class="an-num">%</th></tr></thead>
         <tbody>${topParejas.map(s=>`<tr><td>${nombres(s.js)}</td><td class="an-num"><b>${s.pg}</b></td><td class="an-num">${s.pj}</td><td class="an-num">${Math.round(s.pg/s.pj*100)}%</td></tr>`).join('') || vacio(4)}</tbody></table>
       </div>
-      <div>
-        <div class="an-sub">${tx('Los más ajustados (por un tanto)','Estuenak (tanto batez)')}</div>
-        <div class="an-table-wrap"><table class="comp-table an-partidos"><tbody>${ajustados.slice(0,5).map(filaP).join('') || vacio(4)}</tbody></table></div>
-      </div>
-      <div>
-        <div class="an-sub">${tx('Mayores diferencias','Alde handienak')}</div>
-        <div class="an-table-wrap"><table class="comp-table an-partidos"><tbody>${palizas.map(filaP).join('')}</tbody></table></div>
-      </div>
     </div>
+    <div class="an-sub">${tx('Los más ajustados (por un tanto)','Estuenak (tanto batez)')}</div>
+    ${tarjetasFronton(ajustados.slice(0,5))}
+    <div class="an-sub">${tx('Mayores diferencias','Alde handienak')}</div>
+    ${tarjetasFronton(palizas)}
   </div>`;
 }
 

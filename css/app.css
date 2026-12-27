@@ -1762,3 +1762,7 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
   .pf-hl-v{font-size:1.1rem;}
   .pf-hl-n b{font-size:1.25rem;}
 }
+
+/* Ficha del frontón: tabla arriba y partidos con la tarjeta de siempre */
+.fr-top{margin-bottom:1rem;max-width:560px;}
+#frontonDetail .pc-lista + .an-sub{margin-top:1.1rem;}
