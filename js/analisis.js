@@ -1903,9 +1903,9 @@ function abrirFronton(nombre, scroll=true, navegar=true){
   if(scroll) det.scrollIntoView({behavior:'smooth', block:'start'});
 }
 
-// Partidos del frontón con la tarjeta de siempre (rojo / azul)
+// Partidos del frontón con la tarjeta de siempre (rojo / azul), sin repetir el frontón
 function tarjetasFronton(ps){
-  return ps.length ? `<div class="pc-lista">${ps.map(p=>tarjetaPartido(p, ()=>true, {nombre:cpNombreClk})).join('')}</div>`
+  return ps.length ? `<div class="pc-lista">${ps.map(p=>tarjetaPartido(p, ()=>true, {nombre:cpNombreClk, sinFronton:true})).join('')}</div>`
     : `<p class="an-muted">${tx('Pocos partidos','Partida gutxi')}</p>`;
 }
 

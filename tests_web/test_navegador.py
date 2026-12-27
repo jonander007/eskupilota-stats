@@ -517,6 +517,7 @@ class Web(unittest.TestCase):
         pg.wait_for_selector('#frontonDetail .pc-card')
         self.assertGreaterEqual(pg.locator('#frontonDetail .pc-card .pc-eq.r').count(), 6)
         self.assertEqual(pg.locator('#frontonDetail .an-partidos').count(), 0)
+        self.assertEqual(pg.locator('#frontonDetail .pc-fron').count(), 0)
 
     def test_mapa_de_frontones(self):
         pg = self.pagina('#/frontones')

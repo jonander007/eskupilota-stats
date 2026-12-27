@@ -1881,7 +1881,7 @@ function tarjetaPartido(p, rojoEsE1, opts){
     <div class="pc-fecha"><b>${p.fecha}</b>${p.fase?`<span class="fase-lbl">${textoFase(p)}</span>`:''}</div>
     <div class="pc-info">
       <div class="pc-comp"><span class="tag ${ti.cls}">${ti.lbl}</span>${comp?`<span>${comp}</span>`:''}</div>
-      <div class="pc-fron">📍 ${p.fronton}${p.ciudad?` <span>· ${p.ciudad}</span>`:''}${extra?` <em class="pc-extra">${extra}</em>`:''}</div>
+      ${opts.sinFronton ? (extra?`<div class="pc-fron"><em class="pc-extra">${extra}</em></div>`:'') : `<div class="pc-fron">📍 ${p.fronton}${p.ciudad?` <span>· ${p.ciudad}</span>`:''}${extra?` <em class="pc-extra">${extra}</em>`:''}</div>`}
     </div>
     <div class="pc-res">
       <div class="pc-eq r${gR?' gana':''}">${pels(eR).map(nom).join('')}</div>
