@@ -511,6 +511,13 @@ class Web(unittest.TestCase):
         self.assertGreaterEqual(primero, 2)
 
     # ── Frontones y mapa ──
+    def test_ficha_del_fronton_con_tarjetas(self):
+        pg = self.pagina('#/frontones')
+        pg.evaluate("abrirFronton('LABRIT')")
+        pg.wait_for_selector('#frontonDetail .pc-card')
+        self.assertGreaterEqual(pg.locator('#frontonDetail .pc-card .pc-eq.r').count(), 6)
+        self.assertEqual(pg.locator('#frontonDetail .an-partidos').count(), 0)
+
     def test_mapa_de_frontones(self):
         pg = self.pagina('#/frontones')
         pg.wait_for_selector('.fmap-cluster')
