@@ -1719,3 +1719,12 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 .cp-jor-flecha{min-width:42px;min-height:42px;font-size:1.5rem;line-height:1;padding:0;}
 .cp-jor-flecha:disabled{opacity:.3;cursor:default;}
 .cp-jor-f{margin-bottom:.8rem;}
+
+/* Últimos N partidos del pelotari */
+.pf-ultimos .an-head{flex-wrap:wrap;gap:.5rem;}
+.pf-ult-f{margin:0;}
+.pf-ult-kpis{grid-template-columns:repeat(4,1fr);}
+@media(max-width:640px){.pf-ult-kpis{grid-template-columns:repeat(2,1fr);}}
+.pf-ult-forma{margin:.7rem 0 .2rem;}
+.pf-ult-forma .an-forma{flex-wrap:wrap;}
+.cp-jor-lista{margin-top:.2rem;}

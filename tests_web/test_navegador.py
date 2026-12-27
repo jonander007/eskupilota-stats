@@ -255,7 +255,7 @@ class Web(unittest.TestCase):
         pg = self.pagina('#/campeonato/COMP256/jornadas')
         self.assertEqual(pg.locator('.cp-jor-f .pf-sug.on').count(), 1)
         ultima = pg.inner_text('.cp-jor-tit h3')
-        self.assertGreater(pg.locator('#cpPanel .cp-m').count(), 0)
+        self.assertGreater(pg.locator('#cpPanel .pc-card .pc-eq.r').count(), 0)
         pg.click('.cp-jor-f .pf-sug >> nth=0')
         self.assertIn('1', pg.inner_text('.cp-jor-tit h3'))
         self.assertNotEqual(pg.inner_text('.cp-jor-tit h3'), ultima)
@@ -267,6 +267,15 @@ class Web(unittest.TestCase):
         self.assertTrue(all(x <= 4 for x in n), n)
         pg.click('.cp-jor-flecha >> nth=1')
         self.assertTrue(pg.evaluate('location.hash').endswith('/jornadas'))
+
+    def test_ultimos_partidos_del_perfil(self):
+        pg = self.pagina('#/pelotari/laso')
+        self.assertEqual(pg.inner_text('.pf-ult-f .pf-sug.on'), '10')
+        suma = lambda: sum(int(pg.inner_text(f'.pf-ult-kpis > div:nth-child({i}) .an-kpi-v')) for i in (1, 2))
+        self.assertEqual(suma(), 10)
+        pg.click('.pf-ult-f .pf-sug >> text=25')
+        self.assertEqual(suma(), 25)
+        self.assertEqual(pg.locator('.pf-ult-forma .an-chip').count(), 25)
 
     # ── Perfil y ranking ──
     def test_perfil_por_fronton_y_mejor_pareja(self):
