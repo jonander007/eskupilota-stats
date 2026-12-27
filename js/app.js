@@ -77,7 +77,7 @@ function htmlFotoPerfil(nombre){
   if(!f) return `<figure class="pf-foto sin-foto">${inicial}</figure>`;
   const a = (url, txt) => url ? `<a href="${h(url)}" target="_blank" rel="noopener">${h(txt)}</a>` : h(txt);
   return `<figure class="pf-foto">${inicial}<img src="${h(f.url)}" alt="${h(nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.pf-foto').classList.add('sin-foto')">
-    <figcaption>${t('lbl_foto')}: ${a(f.autor_url, autorFotoCorto(f.autor)||t('lbl_autor_desc'))} · ${a(f.licencia_url, f.licencia)} · ${a(f.commons, 'Wikimedia Commons')}</figcaption></figure>`;
+    <figcaption title="${LANG==='eu'?'Ukitu kreditu osoa ikusteko':'Toca para ver el crédito completo'}" onclick="if(event.target.tagName!=='A')this.classList.toggle('todo')">${t('lbl_foto')}: ${a(f.autor_url, autorFotoCorto(f.autor)||t('lbl_autor_desc'))} · ${a(f.licencia_url, f.licencia)} · ${a(f.commons, 'Wikimedia Commons')}</figcaption></figure>`;
 }
 // El autor de Commons a veces trae el archivo original y las obras derivadas
 // ('X.jpg: Jakintza Ikastola; derivative work: Xabier Armendaritz'):
