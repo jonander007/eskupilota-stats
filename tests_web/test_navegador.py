@@ -268,6 +268,12 @@ class Web(unittest.TestCase):
         pg.click('.cp-jor-flecha >> nth=1')
         self.assertTrue(pg.evaluate('location.hash').endswith('/jornadas'))
 
+    def test_partidos_de_la_liguilla(self):
+        # Serie B 2027: los partidos de fase «liga» salen en «Partidos», con la tarjeta roja/azul
+        pg = self.pagina('#/campeonato/COMP257/partidos')
+        self.assertGreater(pg.locator('#cpPanel .cp-m .pc-card').count(), 10)
+        self.assertGreater(pg.locator('#cpPanel .pc-eq.r').count(), 10)
+
     def test_ultimos_partidos_del_perfil(self):
         pg = self.pagina('#/pelotari/laso')
         self.assertEqual(pg.inner_text('.pf-ult-f .pf-sug.on'), '10')

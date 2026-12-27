@@ -380,6 +380,20 @@ def barra(lang, alt_url):
 """
 
 
+def autor_foto_corto(autor):
+    """Solo los nombres del autor de Commons: quita el archivo original y las
+    marcas de obra derivada ('X.jpg: Jakintza Ikastola; derivative work: Xabier
+    Armendaritz' → 'Jakintza Ikastola, Xabier Armendaritz'). Igual que
+    autorFotoCorto() en js/app.js."""
+    nombres = []
+    for x in (autor or '').split(';'):
+        x = re.sub(r'^.*\.(jpe?g|png|gif|webp|tiff?)\s*:\s*', '', x, flags=re.I)
+        x = re.sub(r'^\s*(original|derivative)( \([^)]*\))? work\s*:\s*', '', x, flags=re.I).strip()
+        if x and x not in nombres:
+            nombres.append(x)
+    return ', '.join(nombres)
+
+
 def html_foto(n, foto, lang):
     """Foto de Wikimedia Commons con el crédito debajo (autor · licencia ·
     Commons, con enlaces); sin foto, o si no carga, la inicial."""
@@ -390,7 +404,7 @@ def html_foto(n, foto, lang):
     a = lambda url, txt: f'<a href="{e(url)}" rel="noopener">{e(txt)}</a>' if url else e(txt)
     return (f'<figure class="foto">{ini}<img src="{e(foto["url"])}" alt="{e(n)}" width="112" height="112" '
             f'referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'sin\')">'
-            f'<figcaption>{T["foto"]}: {a(foto.get("autor_url"), foto.get("autor") or T["autor_desc"])} · '
+            f'<figcaption>{T["foto"]}: {a(foto.get("autor_url"), autor_foto_corto(foto.get("autor")) or T["autor_desc"])} · '
             f'{a(foto.get("licencia_url"), foto["licencia"])} · {a(foto["commons"], "Wikimedia Commons")}</figcaption></figure>')
 
 

@@ -1443,13 +1443,12 @@ function cpTabla(parts, modo, comp){
 const cpNombres = eq => pels(eq).map(n=>`<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span>`).join(' / ');
 
 // Tarjeta de partido: fecha, fase y frontón arriba; los dos equipos con su tanteo
+// Partido del campeonato: la tarjeta de siempre (rojo / azul) con los datos
+// para el buscador y el filtro de fase
+const cpNombreClk = n => `<span class="clk" onclick="goToPel('${esc(n)}')">${h(n)}</span>`;
 function cpPartido(p){
-  const g1 = p.ganador==='equipo1';
   return `<div class="cp-m" data-busca="${h(pfNorm([p.fecha, p.fronton, ...pels(p.equipo1), ...pels(p.equipo2), p.fase?textoFase(p):''].join(' ')))}" data-fase="${h(p.fase||'')}">
-    <div class="cp-m-info">${p.fecha} · ${h(p.fronton)}${p.fase?` · <span class="fase-lbl">${h(textoFase(p))}</span>`:''}</div>
-    <div class="cp-m-eq ${g1?'gana':''}"><span>${cpNombres(p.equipo1)}</span><b>${p.puntos1}</b></div>
-    <div class="cp-m-eq ${g1?'':'gana'}"><span>${cpNombres(p.equipo2)}</span><b>${p.puntos2}</b></div>
-  </div>`;
+    ${tarjetaPartido(p, ()=>true, {nombre:cpNombreClk})}</div>`;
 }
 
 // ── Resumen ──
@@ -1588,7 +1587,7 @@ function htmlSimulacion(comp, parts){
 
 // ── Partidos: por fases, con filtro de fase y buscador ──
 function cpPartidos(comp, parts){
-  const orden = ['final','tercero','semifinal','cuartos','octavos','eliminatoria',''];
+  const orden = ['final','tercero','semifinal','cuartos','octavos','eliminatoria','liga',''];
   const fases = orden.filter(f=>parts.some(p=>(p.fase||'')===f));
   const nombreFase = f => f ? t('fase_'+f) : tx('Sin fase','Fasea gabe');
   return `<div class="ch-card cp-partidos">
@@ -1652,7 +1651,7 @@ function cpJornadas(comp, parts){
     </div>
     <div class="pf-sugerencias cp-jor-f" role="group" aria-label="${tx('Jornadas','Jardunaldiak')}">
       ${grupos.map(g=>`<button type="button" class="pf-sug ${g===sel?'on':''}" aria-pressed="${g===sel}" title="${h(g.nombre)}" ${ir(g)}>${h(corto(g))}</button>`).join('')}</div>
-    <div class="pc-lista cp-jor-lista">${ps.map(p=>tarjetaPartido(p, ()=>true, {nombre:n=>`<span class="clk" onclick="openPerfil('${h(esc(n))}')">${h(n)}</span>`})).join('')}</div>
+    <div class="cp-lista cp-jor-lista">${ps.map(cpPartido).join('')}</div>
   </div>`;
 }
 

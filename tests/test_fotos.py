@@ -21,6 +21,17 @@ def imageinfo(licencia, artista='<a href="//commons.wikimedia.org/wiki/User:Ane"
             'descriptionurl': 'https://commons.wikimedia.org/wiki/File:Jaka.jpg', 'extmetadata': meta}
 
 
+class AutorCorto(unittest.TestCase):
+    def test_quita_archivo_y_obra_derivada(self):
+        from generar_paginas import autor_foto_corto
+        self.assertEqual(autor_foto_corto('Ikerr Irribarria eta Iñaki Artola, Jakintza ikastolan (2015-03-27).jpg: '
+                                          'Jakintza Ikastola; derivative work: Xabier Armendaritz'),
+                         'Jakintza Ikastola, Xabier Armendaritz')
+        self.assertEqual(autor_foto_corto('original work: Guaixe; derivative (cropped) work: Xabier Armendaritz'),
+                         'Guaixe, Xabier Armendaritz')
+        self.assertEqual(autor_foto_corto('Iñigo Uriz / FOKU'), 'Iñigo Uriz / FOKU')
+
+
 class Licencias(unittest.TestCase):
     def test_libres(self):
         for lic in ('CC BY-SA 4.0', 'CC BY 2.0', 'CC BY-SA 3.0 es', 'CC0', 'Public domain', 'PD-self', 'GFDL'):
