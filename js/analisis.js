@@ -587,6 +587,19 @@ function htmlDonut(pg, pp){
     <text x="60" y="78" class="pf-donut-l" text-anchor="middle">${tx('victorias','garaipen')}</text></svg>`;
 }
 
+// Fila destacada de la ficha: icono, nombre y su balance con una barra V/D
+function htmlHl(icono, titulo, par, fn, cls, vacio){
+  if(!par) return `<div class="pf-hl ${cls} vacio"><span class="pf-hl-ic" aria-hidden="true">${icono}</span>
+    <div class="pf-hl-tx"><div class="pf-hl-t">${titulo}</div><div class="pf-hl-v">—</div><div class="pf-hl-d">${vacio}</div></div></div>`;
+  const [k, st] = par, pc = Math.round(pfPct(st)*100);
+  return `<div class="pf-hl ${cls}"><span class="pf-hl-ic" aria-hidden="true">${icono}</span>
+    <div class="pf-hl-tx"><div class="pf-hl-t">${titulo}</div>
+      <div class="pf-hl-v"><span class="clk" onclick="${fn}('${h(esc(k))}')">${h(k)}</span></div></div>
+    <div class="pf-hl-n"><b class="${pc>=50?'g':'r'}">${pc}%</b><small>${st.pg}–${st.pj-st.pg}</small></div>
+    <div class="pf-hl-bar" role="img" aria-label="${tx(`${st.pg} victorias y ${st.pj-st.pg} derrotas`,`${st.pg} garaipen eta ${st.pj-st.pg} porrot`)}"><span style="width:${pc}%"></span></div>
+  </div>`;
+}
+
 function htmlDestacado(icono, titulo, valor, detalle, cls=''){
   return `<div class="pf-dest ${cls}"><div class="pf-dest-ic" aria-hidden="true">${icono}</div>
     <div><div class="pf-dest-t">${titulo}</div><div class="pf-dest-v">${valor}</div><div class="pf-dest-d">${detalle}</div></div></div>`;
@@ -609,14 +622,20 @@ function panelResumen(n, parts){
     <div class="ch-card pf-resumen">
       <div class="an-head"><h3>${tx('De un vistazo','Begirada batean')}</h3>${botonCompartir(n)}</div>
       <div class="pf-vistazo">
-        ${htmlDonut(pg, pp)}
-        <div class="pf-dests">
-          ${htmlDestacado('🤝', tx('Mejor pareja','Bikote onena'), comp ? enlace(comp[0],'openPerfil') : '—', comp ? reg(comp[1]) : tx(`mín. ${PF_MIN.parejas} partidos juntos`,`gutx. ${PF_MIN.parejas} partida elkarrekin`))}
-          ${htmlDestacado('⚔️', tx('Rival más duro','Aurkari gogorrena'), bestia ? enlace(bestia[0],'openPerfil') : '—', bestia ? reg(bestia[1]) : tx(`mín. ${PF_MIN.rivales} partidos`,`gutx. ${PF_MIN.rivales} partida`))}
-          ${htmlDestacado('📍', tx('Frontón talismán','Frontoi kuttuna'), fron ? enlace(fron[0],'abrirFronton') : '—', fron ? reg(fron[1]) : tx(`mín. ${PF_MIN.frontones} partidos`,`gutx. ${PF_MIN.frontones} partida`))}
-          ${htmlDestacado(ra.gana ? '🔥' : '❄️', tx('Racha actual','Uneko bolada'),
-            ra.actual ? `${ra.actual} ${ra.gana ? tx(ra.actual===1?'victoria':'victorias','garaipen') : tx(ra.actual===1?'derrota':'derrotas','porrot')}` : '—',
-            tx(`Mejor racha: ${ra.mejor} victorias seguidas`,`Bolada onena: ${ra.mejor} garaipen jarraian`), ra.gana ? 'up' : 'down')}
+        <div class="pf-vz-top">
+          ${htmlDonut(pg, pp)}
+          <div class="pf-racha ${ra.gana ? 'up' : 'down'}">
+            <div class="pf-hl-t">${tx('Racha actual','Uneko bolada')}</div>
+            <div class="pf-racha-v"><span aria-hidden="true">${ra.gana ? '🔥' : '❄️'}</span> ${ra.actual
+              ? `${ra.actual} ${ra.gana ? tx(ra.actual===1?'victoria':'victorias','garaipen') : tx(ra.actual===1?'derrota':'derrotas','porrot')}` : '—'}</div>
+            ${chipsForma([...parts.slice(0, 5)].reverse().map(p=>pfGana(p,n)?'V':'D'))}
+            <div class="pf-racha-d">${tx(`Mejor racha: <b>${ra.mejor}</b> victorias seguidas`,`Bolada onena: <b>${ra.mejor}</b> garaipen jarraian`)}</div>
+          </div>
+        </div>
+        <div class="pf-hls">
+          ${htmlHl('🤝', tx('Mejor pareja','Bikote onena'), comp, 'openPerfil', 'g', tx(`mín. ${PF_MIN.parejas} partidos juntos`,`gutx. ${PF_MIN.parejas} partida elkarrekin`))}
+          ${htmlHl('⚔️', tx('Rival más duro','Aurkari gogorrena'), bestia, 'openPerfil', 'r', tx(`mín. ${PF_MIN.rivales} partidos`,`gutx. ${PF_MIN.rivales} partida`))}
+          ${htmlHl('📍', tx('Frontón talismán','Frontoi kuttuna'), fron, 'abrirFronton', 'b', tx(`mín. ${PF_MIN.frontones} partidos`,`gutx. ${PF_MIN.frontones} partida`))}
         </div>
       </div>
     </div>
@@ -640,10 +659,9 @@ function htmlUltimosN(n, parts){
   const k = disp.includes(_pfUltimos) ? _pfUltimos : disp[disp.length-1];
   const ps = k ? parts.slice(0, k) : parts;   // parts va del más reciente al más antiguo
   if(!ps.length) return '';
-  let pg=0, tf=0, tc=0, ajust=0, palizas=0;
-  ps.forEach(p=>{ const [a,b] = pfTantos(p,n), d = a-b; if(pfGana(p,n)) pg++; tf+=a; tc+=b;
-    if(Math.abs(d)<=3) ajust++; if(Math.abs(d)>=10) palizas++; });
-  const pp = ps.length-pg, dif = tf-tc, med = dif/ps.length;
+  let pg=0, tf=0, tc=0;
+  ps.forEach(p=>{ const [a,b] = pfTantos(p,n); if(pfGana(p,n)) pg++; tf+=a; tc+=b; });
+  const pp = ps.length-pg, dif = tf-tc;
   const sg = x => (x>0?'+':'')+x;
   const kpi = (v, l, cls='') => `<div><div class="an-kpi-v ${cls}">${v}</div><div class="an-kpi-l">${l}</div></div>`;
   const forma = [...ps].reverse().map(p=>pfGana(p,n)?'V':'D');
@@ -656,14 +674,8 @@ function htmlUltimosN(n, parts){
       ${kpi(pp, tx('Derrotas','Porrotak'), 'an-down')}
       ${kpi(Math.round(pg/ps.length*100)+'%', tx('% victorias','% garaipenak'))}
       ${kpi(sg(dif), tx('Diferencia de tantos','Tanto-aldea'), dif>=0?'an-up':'an-down')}
-      ${kpi(`${tf}–${tc}`, tx('Tantos a favor–en contra','Aldeko–kontrako tantoak'))}
-      ${kpi(sg(+med.toFixed(1)), tx('Diferencia por partido','Aldea partidako'), med>=0?'an-up':'an-down')}
-      ${kpi(ajust, tx('Ajustados (≤3 tantos)','Estuak (≤3 tanto)'))}
-      ${kpi(palizas, tx('Por 10 o más','10 edo gehiagoz'))}
     </div>
-    ${forma.length<=30 ? `<div class="pf-ult-forma">${chipsForma(forma)}</div>` : ''}
-    <p class="an-nota">${tx(`${nPartidos(ps.length)}: del ${ps[ps.length-1].fecha} al ${ps[0].fecha}. Respeta el filtro de la ficha.`,
-      `${nPartidos(ps.length)}: ${ps[ps.length-1].fecha}-tik ${ps[0].fecha}-ra. Fitxako iragazkia errespetatzen du.`)}</p>
+    ${forma.length<=30 ? `<div class="pf-ult-forma" title="${h(`${ps[ps.length-1].fecha} – ${ps[0].fecha}`)}">${chipsForma(forma)}</div>` : ''}
   </div>`;
 }
 function pfOrdenarFijo(grupos, min, modo){

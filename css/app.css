@@ -1469,7 +1469,6 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 .pf-orden .seg-btn{font-size:.7rem;padding:.35rem .75rem;}
 
 /* De un vistazo: donut + destacados */
-.pf-vistazo{display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;}
 .pf-donut{width:150px;height:150px;}
 .pf-donut circle{fill:none;stroke-width:13;}
 .pf-donut-d{stroke:color-mix(in srgb,var(--red) 22%,var(--surface2));}
@@ -1551,9 +1550,6 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
   .pf-s .v{font-size:1.3rem;}
   .pf-s .l{font-size:.5rem;}
   .pfwrap{gap:.9rem;}
-  .pf-vistazo{grid-template-columns:1fr;justify-items:center;}
-  .pf-dests{width:100%;}
-  .pf-donut{width:132px;height:132px;}
 }
 @media (max-width:380px){ .pf-dests{grid-template-columns:1fr;} }
 
@@ -1718,8 +1714,51 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 /* Últimos N partidos del pelotari */
 .pf-ultimos .an-head{flex-wrap:wrap;gap:.5rem;}
 .pf-ult-f{margin:0;}
-.pf-ult-kpis{grid-template-columns:repeat(4,1fr);}
-@media(max-width:640px){.pf-ult-kpis{grid-template-columns:repeat(2,1fr);}}
+.pf-ult-kpis{grid-template-columns:repeat(4,minmax(0,1fr));}
+@media(max-width:640px){.pf-ult-kpis{grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem;}.pf-ult-kpis .an-kpi-v{font-size:1.45rem;}.pf-ult-kpis .an-kpi-l{font-size:.55rem;letter-spacing:.03em;}}
 .pf-ult-forma{margin:.7rem 0 .2rem;}
 .pf-ult-forma .an-forma{flex-wrap:wrap;}
 .cp-jor-lista{margin-top:.2rem;}
+
+/* «De un vistazo»: donut con la racha al lado y tres filas destacadas */
+.pf-vistazo{display:flex;flex-direction:column;gap:1rem;}
+.pf-vz-top{display:grid;grid-template-columns:140px 1fr;gap:1.1rem;align-items:center;}
+.pf-vz-top .pf-donut{width:140px;height:140px;}
+.pf-racha{border-radius:var(--r);padding:.8rem .9rem;background:color-mix(in srgb,var(--green) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--green) 25%,var(--border));min-width:0;}
+.pf-racha.down{background:color-mix(in srgb,var(--red) 8%,var(--surface));border-color:color-mix(in srgb,var(--red) 25%,var(--border));}
+.pf-racha-v{font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1.1;margin:.15rem 0 .45rem;color:var(--green);}
+.pf-racha.down .pf-racha-v{color:var(--red);}
+.pf-racha-d{font-size:.8rem;color:var(--text-soft);margin-top:.45rem;}
+.pf-hls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;}
+.pf-hl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:.65rem;row-gap:.5rem;align-items:center;
+  padding:.7rem .8rem;border:1px solid var(--border);border-left:4px solid var(--green);border-radius:var(--r);background:var(--surface2);min-width:0;}
+.pf-hl.r{border-left-color:var(--red);}
+.pf-hl.b{border-left-color:var(--blue);}
+.pf-hl-ic{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;background:color-mix(in srgb,var(--green) 14%,var(--surface));}
+.pf-hl.r .pf-hl-ic{background:color-mix(in srgb,var(--red) 14%,var(--surface));}
+.pf-hl.b .pf-hl-ic{background:color-mix(in srgb,var(--blue) 14%,var(--surface));}
+.pf-hl-tx{min-width:0;}
+.pf-hl-t{font-family:var(--mono);font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text-soft);}
+.pf-hl-v{font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.15;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.pf-hl-v .clk{color:var(--text);}
+.pf-hl-d{font-size:.75rem;color:var(--muted);}
+.pf-hl-n{text-align:right;line-height:1.1;}
+.pf-hl-n b{display:block;font-family:var(--display);font-size:1.45rem;}
+.pf-hl-n b.g{color:var(--green);}.pf-hl-n b.r{color:var(--red);}
+.pf-hl-n small{font-family:var(--mono);font-size:.68rem;color:var(--text-soft);}
+.pf-hl-bar{grid-column:1 / -1;height:6px;border-radius:3px;overflow:hidden;background:color-mix(in srgb,var(--red) 30%,var(--surface));}
+.pf-hl-bar span{display:block;height:100%;background:var(--green);border-radius:3px;}
+.pf-hl.vacio{grid-template-columns:auto minmax(0,1fr);}
+@media (max-width:820px){ .pf-hls{grid-template-columns:1fr;} }
+@media (max-width:560px){
+  .pf-vz-top{grid-template-columns:104px 1fr;gap:.8rem;}
+  .pf-vz-top .pf-donut{width:104px;height:104px;}
+  .pf-racha{padding:.6rem .7rem;}
+  .pf-racha-v{font-size:1.35rem;}
+  .pf-racha .an-chip{width:20px;height:20px;font-size:.6rem;}
+  .pf-hls{gap:.45rem;}
+  .pf-hl{padding:.55rem .65rem;row-gap:.4rem;}
+  .pf-hl-ic{width:32px;height:32px;font-size:1rem;}
+  .pf-hl-v{font-size:1.1rem;}
+  .pf-hl-n b{font-size:1.25rem;}
+}
