@@ -531,6 +531,8 @@ function pfRachas(parts, n){
 // Orden y «ver todos» de cada lista
 let _pfOrden = {parejas:'pj', rivales:'pj', frontones:'pj'};
 let _pfTodo = {};
+let _pfUltimos = 10;          // «Últimos N partidos» del resumen (0 = todos)
+function setPfUltimos(k){ _pfUltimos = k; pintarPanelPerfil(); }
 const PF_MIN = {parejas:5, rivales:3, frontones:3};
 const PF_VISIBLES = 10;
 function ordenarPf(tab, k){ _pfOrden[tab] = k; pintarPanelPerfil(); }
@@ -618,6 +620,7 @@ function panelResumen(n, parts){
         </div>
       </div>
     </div>
+    ${htmlUltimosN(n, parts)}
     <div class="ch-card an-perfil">
       <h3>${tx('Evolución del Elo','Eloaren bilakaera')} <span class="an-help" title="${tx('Puntuación de fuerza: sube al ganar y baja al perder, más cuanto más fuerte es el rival. Todos empiezan en 1500. Es la de toda su carrera, sin filtros.','Indar puntuazioa: irabaztean igo eta galtzean jaisten da, arerioa zenbat eta indartsuago orduan eta gehiago. Denek 1500ean hasten dute. Ibilbide osokoa da, iragazkirik gabe.')}">?</span></h3>
       <div class="an-kpis">
@@ -629,6 +632,39 @@ function panelResumen(n, parts){
       ${graficoLinea(hist, tx('Evolución del Elo de ','Elo-aren bilakaera: ')+n)}
     </div>
     ${htmlPalmares(n, parts)}`;
+}
+// Balance de los últimos N partidos (5, 10, 15... o todos)
+const PF_ULTIMOS = [5,10,15,20,25,30,0];
+function htmlUltimosN(n, parts){
+  const disp = PF_ULTIMOS.filter(k=>k===0 || k<parts.length+5);
+  const k = disp.includes(_pfUltimos) ? _pfUltimos : disp[disp.length-1];
+  const ps = k ? parts.slice(0, k) : parts;   // parts va del más reciente al más antiguo
+  if(!ps.length) return '';
+  let pg=0, tf=0, tc=0, ajust=0, palizas=0;
+  ps.forEach(p=>{ const [a,b] = pfTantos(p,n), d = a-b; if(pfGana(p,n)) pg++; tf+=a; tc+=b;
+    if(Math.abs(d)<=3) ajust++; if(Math.abs(d)>=10) palizas++; });
+  const pp = ps.length-pg, dif = tf-tc, med = dif/ps.length;
+  const sg = x => (x>0?'+':'')+x;
+  const kpi = (v, l, cls='') => `<div><div class="an-kpi-v ${cls}">${v}</div><div class="an-kpi-l">${l}</div></div>`;
+  const forma = [...ps].reverse().map(p=>pfGana(p,n)?'V':'D');
+  return `<div class="ch-card pf-ultimos">
+    <div class="an-head"><h3>${tx('Últimos partidos','Azken partidak')}</h3>
+      <div class="pf-sugerencias pf-ult-f" role="group" aria-label="${tx('Número de partidos','Partida kopurua')}">${disp.map(x=>
+        `<button type="button" class="pf-sug ${x===k?'on':''}" aria-pressed="${x===k}" onclick="setPfUltimos(${x})">${x || tx('Todos','Denak')}</button>`).join('')}</div></div>
+    <div class="an-kpis pf-ult-kpis">
+      ${kpi(pg, tx('Victorias','Garaipenak'), 'an-up')}
+      ${kpi(pp, tx('Derrotas','Porrotak'), 'an-down')}
+      ${kpi(Math.round(pg/ps.length*100)+'%', tx('% victorias','% garaipenak'))}
+      ${kpi(sg(dif), tx('Diferencia de tantos','Tanto-aldea'), dif>=0?'an-up':'an-down')}
+      ${kpi(`${tf}–${tc}`, tx('Tantos a favor–en contra','Aldeko–kontrako tantoak'))}
+      ${kpi(sg(+med.toFixed(1)), tx('Diferencia por partido','Aldea partidako'), med>=0?'an-up':'an-down')}
+      ${kpi(ajust, tx('Ajustados (≤3 tantos)','Estuak (≤3 tanto)'))}
+      ${kpi(palizas, tx('Por 10 o más','10 edo gehiagoz'))}
+    </div>
+    ${forma.length<=30 ? `<div class="pf-ult-forma">${chipsForma(forma)}</div>` : ''}
+    <p class="an-nota">${tx(`${nPartidos(ps.length)}: del ${ps[ps.length-1].fecha} al ${ps[0].fecha}. Respeta el filtro de la ficha.`,
+      `${nPartidos(ps.length)}: ${ps[ps.length-1].fecha}-tik ${ps[0].fecha}-ra. Fitxako iragazkia errespetatzen du.`)}</p>
+  </div>`;
 }
 function pfOrdenarFijo(grupos, min, modo){
   const l = Object.entries(grupos).filter(([,s])=>s.pj>=min);
@@ -1616,7 +1652,7 @@ function cpJornadas(comp, parts){
     </div>
     <div class="pf-sugerencias cp-jor-f" role="group" aria-label="${tx('Jornadas','Jardunaldiak')}">
       ${grupos.map(g=>`<button type="button" class="pf-sug ${g===sel?'on':''}" aria-pressed="${g===sel}" title="${h(g.nombre)}" ${ir(g)}>${h(corto(g))}</button>`).join('')}</div>
-    <div class="cp-lista">${ps.map(cpPartido).join('')}</div>
+    <div class="pc-lista cp-jor-lista">${ps.map(p=>tarjetaPartido(p, ()=>true, {nombre:n=>`<span class="clk" onclick="openPerfil('${h(esc(n))}')">${h(n)}</span>`})).join('')}</div>
   </div>`;
 }
 
