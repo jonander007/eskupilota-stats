@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/12/2026 05:07",
+  "actualizado": "28/12/2026 21:26",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -15,7 +15,7 @@
       "competicion": "Campeonato Parejas",
       "cartel": [
         "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
-        "DARÍO – LOZA // ZUBIZARRETA IV – IMAZ (Serie B)"
+        "DARÍO – LOZA // AGIRRE – IMAZ (Serie B)"
       ],
       "precio": "20.00",
       "agotado": false,
@@ -46,10 +46,10 @@
             "LOZA"
           ],
           "eq2": [
-            "ZUBIZARRETA IV",
+            "AGIRRE",
             "IMAZ"
           ],
-          "raw": "DARÍO – LOZA // ZUBIZARRETA IV – IMAZ (Serie B)",
+          "raw": "DARÍO – LOZA // AGIRRE – IMAZ (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -157,7 +157,7 @@
       "fase": "7ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
+        "PEÑA II – MORGAETXEBARRIA // MURUA – ESKUZA (Serie B)",
         "P.ETXEBERRIA – MARTIJA // LARRAZABAL – IZTUETA (Serie A)"
       ],
       "precio": "25.00",
@@ -168,13 +168,13 @@
         {
           "eq1": [
             "PEÑA II",
-            "LIZEAGA"
+            "MORGAETXEBARRIA"
           ],
           "eq2": [
             "MURUA",
             "ESKUZA"
           ],
-          "raw": "PEÑA II – LIZEAGA // MURUA – ESKUZA (Serie B)",
+          "raw": "PEÑA II – MORGAETXEBARRIA // MURUA – ESKUZA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -264,7 +264,7 @@
       "fase": "7ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – GASKUE",
+        "AGIRRE – ESKIROZ // EGIGUREN V – GASKUE",
         "JAKA – MARIEZKURRENA II // ELORDI – ZABALETA (Serie A)"
       ],
       "precio": "25.00",
@@ -275,17 +275,20 @@
         {
           "eq1": [
             "AGIRRE",
-            "MORGAETXEBARRIA"
+            "ESKIROZ"
           ],
           "eq2": [
             "EGIGUREN V",
             "GASKUE"
           ],
-          "raw": "AGIRRE – MORGAETXEBARRIA // EGIGUREN V – GASKUE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "raw": "AGIRRE – ESKIROZ // EGIGUREN V – GASKUE",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -375,7 +378,7 @@
       "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092594/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
@@ -757,9 +760,9 @@
         "AMIANO – ARANGUREN // ZUBIZARRETA IV – IMAZ (Serie B)",
         "ARTOLA – ALBISU // LASO – LANDA (Serie A)"
       ],
-      "precio": "30.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092511/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
