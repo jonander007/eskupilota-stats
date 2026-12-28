@@ -1866,12 +1866,12 @@ function abrirFronton(nombre, scroll=true, navegar=true){
 
   det.innerHTML = `
     <div class="ch-card">
-      <div class="an-head">
+      <div class="an-head fr-head">
         <div><div class="an-camp-nombre">${h(nombre)}</div><div class="an-muted">${h(ciudad)}</div></div>
         <div class="an-acciones">
           ${botonCompartir(nombre)}
           <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="btn-ghost">${t('fronton_como_llegar')}</a>
-          <button class="btn-ghost" onclick="cerrarFronton()" aria-label="${tx('Cerrar','Itxi')}">✕</button>
+          <button class="btn-ghost fr-cerrar" onclick="cerrarFronton()" aria-label="${tx('Cerrar','Itxi')}">✕</button>
         </div>
       </div>
       ${htmlFiltroFronton(todos)}

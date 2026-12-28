@@ -1047,7 +1047,7 @@ header :focus-visible{outline-color:#fff;}
 .pc-fron span{color:var(--muted);}
 .pc-extra{font-style:normal;font-family:var(--mono);font-size:.62rem;color:var(--muted);margin-left:.3rem;}
 .pc-res{display:grid;grid-template-columns:minmax(5.5rem,auto) auto minmax(5.5rem,auto);align-items:center;gap:.7rem;}
-.pc-eq{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;font-size:.74rem;font-weight:500;line-height:1.3;}
+.pc-eq{display:flex;flex-direction:column;min-width:0;overflow-wrap:break-word;font-size:.74rem;font-weight:500;line-height:1.3;}
 .pc-eq.r{text-align:right;color:var(--red);}
 .pc-eq.a{text-align:left;color:var(--blue);}
 .pc-eq.gana{font-weight:800;}
@@ -1766,3 +1766,36 @@ main:has(#sec-partidos:not(.active)) .intro-web{display:none;}
 /* Ficha del frontón: tabla arriba y partidos con la tarjeta de siempre */
 .fr-top{margin-bottom:1rem;max-width:560px;}
 #frontonDetail .pc-lista + .an-sub{margin-top:1.1rem;}
+
+/* Ficha del frontón en móvil: la ✕ arriba a la derecha y botones en una fila */
+#frontonDetail > .ch-card{position:relative;}
+@media (max-width:560px){
+  .fr-head{padding-right:2.8rem;margin-bottom:.5rem;}
+  .fr-head .fr-cerrar{position:absolute;top:.9rem;right:.9rem;width:38px;height:38px;padding:0;}
+  .fr-head .an-acciones{flex-wrap:nowrap;}
+  .fr-head .an-acciones .btn-ghost{padding:.45rem .7rem;font-size:.66rem;}
+  .fr-filtro{margin:.1rem 0 .8rem;}
+}
+/* Tarjeta de partido en móvil: nombres largos enteros */
+@media (max-width:700px){
+  .pc-marcador b{font-size:1.6rem;}
+  .pc-res{gap:.5rem;}
+  .pc-eq.largo{font-size:.62rem;letter-spacing:-.01em;}
+}
+/* Móvil estrecho: cada pareja en su fila (rojo arriba, azul abajo) con su
+   tanteo a la derecha, para que los apellidos largos quepan enteros */
+@media (max-width:480px){
+  .pc-res{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"er sr" "ea sa";row-gap:.35rem;column-gap:.8rem;}
+  .pc-marcador{display:contents;}
+  .pc-marcador span{display:none;}
+  .pc-marcador b{font-size:1.5rem;text-align:right;}
+  .pc-marcador b:first-of-type{grid-area:sr;}
+  .pc-marcador b:last-of-type{grid-area:sa;}
+  .pc-eq{flex-direction:row;flex-wrap:wrap;column-gap:.3rem;text-align:left;font-size:.78rem;padding-left:.55rem;}
+  .pc-eq.r{grid-area:er;text-align:left;border-left:3px solid var(--red);}
+  .pc-eq.a{grid-area:ea;border-left:3px solid var(--blue);}
+  .pc-eq.largo{font-size:.78rem;letter-spacing:0;}
+  .pc-eq > *:not(:last-child)::after{content:' /';color:var(--muted);text-decoration:none;display:inline-block;margin-left:.3rem;}
+}
+/* Los nombres enlazados de la tarjeta, en el color de su lado */
+.pc-eq .clk{color:inherit;border-bottom-color:color-mix(in srgb,currentColor 45%,transparent);}
