@@ -1877,6 +1877,8 @@ function tarjetaPartido(p, rojoEsE1, opts){
   const ti = etiquetaPartido(p);
   const comp = p.competicion && !/^festival/i.test(p.competicion) ? tComp(p.competicion) : '';
   const extra = opts.extra ? opts.extra(p) : '';
+  // Apellidos largos (MORGAETXEBARRIA): letra más pequeña para no partirlos
+  const largo = eq => pels(eq).some(n=>n.length>12) ? ' largo' : '';
   return `<div class="pc-card">
     <div class="pc-fecha"><b>${p.fecha}</b>${p.fase?`<span class="fase-lbl">${textoFase(p)}</span>`:''}</div>
     <div class="pc-info">
@@ -1884,9 +1886,9 @@ function tarjetaPartido(p, rojoEsE1, opts){
       ${opts.sinFronton ? (extra?`<div class="pc-fron"><em class="pc-extra">${extra}</em></div>`:'') : `<div class="pc-fron">📍 ${p.fronton}${p.ciudad?` <span>· ${p.ciudad}</span>`:''}${extra?` <em class="pc-extra">${extra}</em>`:''}</div>`}
     </div>
     <div class="pc-res">
-      <div class="pc-eq r${gR?' gana':''}">${pels(eR).map(nom).join('')}</div>
+      <div class="pc-eq r${gR?' gana':''}${largo(eR)}">${pels(eR).map(nom).join('')}</div>
       <div class="pc-marcador"><b class="${gR?'w1':'l'}">${ptR}</b><span>–</span><b class="${gR?'l':'w2'}">${ptA}</b></div>
-      <div class="pc-eq a${gR?'':' gana'}">${pels(eA).map(nom).join('')}</div>
+      <div class="pc-eq a${gR?'':' gana'}${largo(eA)}">${pels(eA).map(nom).join('')}</div>
     </div>
   </div>`;
 }
