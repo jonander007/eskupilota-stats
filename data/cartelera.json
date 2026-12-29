@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/12/2026 21:26",
+  "actualizado": "29/12/2026 00:21",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -2549,61 +2549,6 @@
           "serie": "a",
           "fase": "liga",
           "jornada": 6
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "25/12/2026",
-      "hora": "17:15",
-      "fronton": "Astelena",
-      "ciudad": "Eibar",
-      "fase": "5ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "PEÑA II – MORGAETXEBARRIA // SALABERRIA – BIKUÑA (Serie B)",
-        "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)"
-      ],
-      "precio": null,
-      "agotado": true,
-      "url": null,
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "PEÑA II",
-            "MORGAETXEBARRIA"
-          ],
-          "eq2": [
-            "SALABERRIA",
-            "BIKUÑA"
-          ],
-          "raw": "PEÑA II – MORGAETXEBARRIA // SALABERRIA – BIKUÑA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 5
-        },
-        {
-          "eq1": [
-            "ARTOLA",
-            "ALBISU"
-          ],
-          "eq2": [
-            "ELORDI",
-            "ZABALETA"
-          ],
-          "raw": "ARTOLA – ALBISU // ELORDI – ZABALETA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 5
         }
       ],
       "fuente": "baiko"
