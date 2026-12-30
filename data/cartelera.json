@@ -1,66 +1,11 @@
 {
-  "actualizado": "30/12/2026 03:14",
+  "actualizado": "30/12/2026 05:20",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "29/12/2026",
-      "hora": "19:30",
-      "fronton": "Barberito I",
-      "ciudad": "Baños Río Tobía",
-      "fase": "7ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
-        "DARÍO – LOZA // AGIRRE – IMAZ (Serie B)"
-      ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3083651/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "BIKUÑA"
-          ],
-          "eq2": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "raw": "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 7
-        },
-        {
-          "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
-            "AGIRRE",
-            "IMAZ"
-          ],
-          "raw": "DARÍO – LOZA // AGIRRE – IMAZ (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 7
-        }
-      ],
-      "fuente": "baiko"
-    },
     {
       "fecha": "30/12/2026",
       "hora": "18:00",
@@ -2248,6 +2193,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "29/12/2026",
+      "hora": "19:30",
+      "fronton": "Barberito I",
+      "ciudad": "Baños Río Tobía",
+      "fase": "7ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
+        "DARÍO – LOZA // AGIRRE – IMAZ (Serie B)"
+      ],
+      "precio": "20.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3083651/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "SALABERRIA",
+            "BIKUÑA"
+          ],
+          "eq2": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "raw": "SALABERRIA – BIKUÑA // SENAR – ESKIROZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 7
+        },
+        {
+          "eq1": [
+            "DARÍO",
+            "LOZA"
+          ],
+          "eq2": [
+            "AGIRRE",
+            "IMAZ"
+          ],
+          "raw": "DARÍO – LOZA // AGIRRE – IMAZ (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 7
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "27/12/2026",
       "hora": "17:15",
