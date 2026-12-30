@@ -130,6 +130,7 @@
 {"id":"CIU127","nombre":"SUNBILLA","nombre_es":"Sunbilla","nombre_eu":"Sunbilla","provincia":"navarra","comarca":"Noroeste"},
 {"id":"CIU128","nombre":"TAFALLA","nombre_es":"Tafalla","nombre_eu":"Tafalla","provincia":"navarra","comarca":"Zona Media"},
 {"id":"CIU129","nombre":"TOLOSA","nombre_es":"Tolosa","nombre_eu":"Tolosa","provincia":"gipuzkoa","comarca":"Tolosaldea"},
+{"id":"CIU163","nombre":"TRUCIOS","nombre_es":"Trucios","nombre_eu":"Trucios"},
 {"id":"CIU130","nombre":"URDULIZ","nombre_es":"Urduliz","nombre_eu":"Urduliz","provincia":"bizkaia","comarca":"Uribe"},
 {"id":"CIU131","nombre":"URRESTILLA","nombre_es":"Urrestilla","nombre_eu":"Urrestilla","provincia":"gipuzkoa","comarca":"Urola Kosta"},
 {"id":"CIU132","nombre":"URRETXU","nombre_es":"Urretxu","nombre_eu":"Urretxu","provincia":"gipuzkoa","comarca":"Goierri"},

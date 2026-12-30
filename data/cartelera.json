@@ -1,46 +1,11 @@
 {
-  "actualizado": "30/12/2026 18:21",
+  "actualizado": "30/12/2026 21:43",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "30/12/2026",
-      "hora": "18:00",
-      "fronton": "Turtzioz-Trucios",
-      "ciudad": "Turtzioz-Trucios",
-      "fase": null,
-      "competicion": "Serie B",
-      "cartel": [
-        "Serie B",
-        "Amiano - Aranguren // Rekalde - Gabirondo"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/53379/session/3087400/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "eq2": [
-            "REKALDE",
-            "GABIRONDO"
-          ],
-          "raw": "Amiano - Aranguren // Rekalde - Gabirondo",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b"
-        }
-      ],
-      "fuente": "aspe"
-    },
     {
       "fecha": "30/12/2026",
       "hora": "19:30",
@@ -67,10 +32,13 @@
             "ALDABE"
           ],
           "raw": "BAKAIKOA – SALAVERRI II // ALBERDI II – ALDABE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -159,9 +127,9 @@
         "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
         "ALTUNA III – EZKURDIA // ARTOLA – ALBISU (Serie A)"
       ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092596/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
@@ -174,10 +142,13 @@
             "UGARTEMENDIA"
           ],
           "raw": "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -226,10 +197,13 @@
             "GASKUE"
           ],
           "raw": "AGIRRE – ESKIROZ // EGIGUREN V – GASKUE",
-          "tipo": "festival",
-          "competicion": "Festival",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
-          "categoria": "festival"
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 7
         },
         {
           "eq1": [
@@ -591,7 +565,7 @@
         "PEÑA II – LIZEAGA // ZUBIZARRETA IV – IMAZ (Serie B)",
         "JAKA – MARIEZKURRENA II // ARTOLA – ALBISU (Serie A)"
       ],
-      "precio": "25.00",
+      "precio": "35.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3088810/select?viewCode=",
       "tv": false,
@@ -2189,6 +2163,41 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "30/12/2026",
+      "hora": "18:00",
+      "fronton": "Turtzioz-Trucios",
+      "ciudad": "Turtzioz-Trucios",
+      "fase": null,
+      "competicion": "Serie B",
+      "cartel": [
+        "Serie B",
+        "Amiano - Aranguren // Rekalde - Gabirondo"
+      ],
+      "precio": null,
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/53379/session/3087400/select?viewCode=",
+      "tv": false,
+      "partidos": [
+        {
+          "eq1": [
+            "AMIANO",
+            "ARANGUREN"
+          ],
+          "eq2": [
+            "REKALDE",
+            "GABIRONDO"
+          ],
+          "raw": "Amiano - Aranguren // Rekalde - Gabirondo",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b"
+        }
+      ],
+      "fuente": "aspe"
+    },
     {
       "fecha": "29/12/2026",
       "hora": "19:30",
