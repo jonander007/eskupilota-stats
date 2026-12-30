@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/12/2026 05:20",
+  "actualizado": "30/12/2026 18:21",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -9,16 +9,17 @@
     {
       "fecha": "30/12/2026",
       "hora": "18:00",
-      "fronton": "Turtzioz/Trucios",
-      "ciudad": "Turtzioz/Trucios",
-      "fase": "7ª Jornada",
-      "competicion": "Campeonato Parejas",
+      "fronton": "Turtzioz-Trucios",
+      "ciudad": "Turtzioz-Trucios",
+      "fase": null,
+      "competicion": "Serie B",
       "cartel": [
-        "AMIANO – ARANGUREN // REKALDE – GABIRONDO (Serie B)"
+        "Serie B",
+        "Amiano - Aranguren // Rekalde - Gabirondo"
       ],
-      "precio": "0",
+      "precio": null,
       "agotado": false,
-      "url": null,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/53379/session/3087400/select?viewCode=",
       "tv": false,
       "partidos": [
         {
@@ -30,17 +31,15 @@
             "REKALDE",
             "GABIRONDO"
           ],
-          "raw": "AMIANO – ARANGUREN // REKALDE – GABIRONDO (Serie B)",
+          "raw": "Amiano - Aranguren // Rekalde - Gabirondo",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 7
+          "serie": "b"
         }
       ],
-      "fuente": "baiko"
+      "fuente": "aspe"
     },
     {
       "fecha": "30/12/2026",
@@ -160,7 +159,7 @@
         "APEZETXEA II – EROSTARBE // LIZEAGA II – UGARTEMENDIA",
         "ALTUNA III – EZKURDIA // ARTOLA – ALBISU (Serie A)"
       ],
-      "precio": "30.00",
+      "precio": "20.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092596/select?viewCode=",
       "tv": false,
@@ -212,9 +211,9 @@
         "AGIRRE – ESKIROZ // EGIGUREN V – GASKUE",
         "JAKA – MARIEZKURRENA II // ELORDI – ZABALETA (Serie A)"
       ],
-      "precio": "25.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092595/select?viewCode=",
+      "precio": null,
+      "agotado": true,
+      "url": null,
       "tv": false,
       "partidos": [
         {
@@ -227,13 +226,10 @@
             "GASKUE"
           ],
           "raw": "AGIRRE – ESKIROZ // EGIGUREN V – GASKUE",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
+          "tipo": "festival",
+          "competicion": "Festival",
           "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 7
+          "categoria": "festival"
         },
         {
           "eq1": [
@@ -267,10 +263,10 @@
         "SENAR – ESKIROZ // ZUBIZARRETA IV – IMAZ (Serie B)",
         "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
-      "precio": "45.00",
+      "precio": "25.00",
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079537/select?viewCode=",
-      "tv": false,
+      "tv": true,
       "partidos": [
         {
           "eq1": [
