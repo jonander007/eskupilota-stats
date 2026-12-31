@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/12/2026 23:25",
+  "actualizado": "31/12/2026 00:14",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -2249,116 +2249,6 @@
           "serie": "b",
           "fase": "liga",
           "jornada": 7
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "27/12/2026",
-      "hora": "17:15",
-      "fronton": "Adarraga",
-      "ciudad": "Logroño",
-      "fase": "6ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "DARÍO – LOZA // PEÑA II – SALAVERRI II (Serie B)",
-        "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)"
-      ],
-      "precio": "23.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092592/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "DARÍO",
-            "LOZA"
-          ],
-          "eq2": [
-            "PEÑA II",
-            "SALAVERRI II"
-          ],
-          "raw": "DARÍO – LOZA // PEÑA II – SALAVERRI II (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 6
-        },
-        {
-          "eq1": [
-            "ARTOLA",
-            "ALBISU"
-          ],
-          "eq2": [
-            "ZABALA",
-            "REZUSTA"
-          ],
-          "raw": "ARTOLA – ALBISU // ZABALA – REZUSTA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 6
-        }
-      ],
-      "fuente": "baiko"
-    },
-    {
-      "fecha": "27/12/2026",
-      "hora": "17:15",
-      "fronton": "Bizkaia Frontoia",
-      "ciudad": "Bilbao",
-      "fase": "6ª Jornada",
-      "competicion": "Campeonato Parejas",
-      "cartel": [
-        "SALABERRIA – BIKUÑA // AMIANO – ARANGUREN (Serie B)",
-        "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (Serie A)"
-      ],
-      "precio": "20.00",
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3092593/select?viewCode=",
-      "tv": false,
-      "partidos": [
-        {
-          "eq1": [
-            "SALABERRIA",
-            "BIKUÑA"
-          ],
-          "eq2": [
-            "AMIANO",
-            "ARANGUREN"
-          ],
-          "raw": "SALABERRIA – BIKUÑA // AMIANO – ARANGUREN (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 6
-        },
-        {
-          "eq1": [
-            "ELORDI",
-            "ZABALETA"
-          ],
-          "eq2": [
-            "LARRAZABAL",
-            "IZTUETA"
-          ],
-          "raw": "ELORDI – ZABALETA // LARRAZABAL – IZTUETA (Serie A)",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 6
         }
       ],
       "fuente": "baiko"
