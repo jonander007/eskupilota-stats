@@ -1,5 +1,5 @@
 {
-  "actualizado": "31/12/2026 18:34",
+  "actualizado": "31/12/2026 21:38",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -14,7 +14,7 @@
       "fase": "8ª Jornada",
       "competicion": "Campeonato Parejas",
       "cartel": [
-        "SENAR – ESKIROZ // LIZEAGA II – IMAZ (Serie B)",
+        "SENAR – ESKIROZ // LIZEAGA II – MORGAETXEBARRIA (Serie B)",
         "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)"
       ],
       "precio": "45.00",
@@ -29,9 +29,9 @@
           ],
           "eq2": [
             "LIZEAGA II",
-            "IMAZ"
+            "MORGAETXEBARRIA"
           ],
-          "raw": "SENAR – ESKIROZ // LIZEAGA II – IMAZ (Serie B)",
+          "raw": "SENAR – ESKIROZ // LIZEAGA II – MORGAETXEBARRIA (Serie B)",
           "tipo": "campeonato-b",
           "competicion": "Campeonato Parejas Serie B 2027",
           "modalidad": "parejas",
@@ -180,7 +180,7 @@
       "competicion": "Campeonato Parejas",
       "cartel": [
         "PEÑA II – LIZEAGA // AMIANO – ARANGUREN ( Serie B)",
-        "JAKA – MARIEZKURRENA II // LASO – LANDA ( Serie A)"
+        "JAKA – MARIEZKURRENA II // LASO – IMAZ ( Serie A)"
       ],
       "precio": "30.00",
       "agotado": false,
@@ -212,9 +212,9 @@
           ],
           "eq2": [
             "LASO",
-            "LANDA"
+            "IMAZ"
           ],
-          "raw": "JAKA – MARIEZKURRENA II // LASO – LANDA ( Serie A)",
+          "raw": "JAKA – MARIEZKURRENA II // LASO – IMAZ ( Serie A)",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
