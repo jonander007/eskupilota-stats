@@ -1,46 +1,11 @@
 {
-  "actualizado": "01/01/2027 18:48",
+  "actualizado": "01/01/2027 21:53",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
     "https://aspepelota.eus/cartelera/"
   ],
   "partidos": [
-    {
-      "fecha": "01/01/2027",
-      "hora": "17:15",
-      "fronton": "Eibar",
-      "ciudad": "Eibar",
-      "fase": null,
-      "competicion": "Serie A",
-      "cartel": [
-        "Serie A",
-        "Elordi - Zabaleta // P.Etxeberria - Martija"
-      ],
-      "precio": null,
-      "agotado": false,
-      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079537/select?viewCode=",
-      "tv": true,
-      "partidos": [
-        {
-          "eq1": [
-            "ELORDI",
-            "ZABALETA"
-          ],
-          "eq2": [
-            "P.ETXEBERRIA",
-            "MARTIJA"
-          ],
-          "raw": "Elordi - Zabaleta // P.Etxeberria - Martija",
-          "tipo": "campeonato-a",
-          "competicion": "Campeonato Parejas Serie A 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "a"
-        }
-      ],
-      "fuente": "aspe"
-    },
     {
       "fecha": "02/01/2027",
       "hora": "17:15",
@@ -1925,6 +1890,41 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "01/01/2027",
+      "hora": "17:15",
+      "fronton": "Eibar",
+      "ciudad": "Eibar",
+      "fase": null,
+      "competicion": "Serie A",
+      "cartel": [
+        "Serie A",
+        "Elordi - Zabaleta // P.Etxeberria - Martija"
+      ],
+      "precio": null,
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079537/select?viewCode=",
+      "tv": true,
+      "partidos": [
+        {
+          "eq1": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "Elordi - Zabaleta // P.Etxeberria - Martija",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a"
+        }
+      ],
+      "fuente": "aspe"
+    },
     {
       "fecha": "01/01/2027",
       "hora": "17:15",
