@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/01/2027 05:44",
+  "actualizado": "01/01/2027 18:48",
   "fuente": "https://www.baikopilota.eus/entradas/",
   "fuentes": [
     "https://www.baikopilota.eus/entradas/",
@@ -9,37 +9,19 @@
     {
       "fecha": "01/01/2027",
       "hora": "17:15",
-      "fronton": "Astelena",
+      "fronton": "Eibar",
       "ciudad": "Eibar",
-      "fase": "8ª Jornada",
-      "competicion": "Campeonato Parejas",
+      "fase": null,
+      "competicion": "Serie A",
       "cartel": [
-        "SENAR – ESKIROZ // LIZEAGA II – MORGAETXEBARRIA (Serie B)",
-        "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)"
+        "Serie A",
+        "Elordi - Zabaleta // P.Etxeberria - Martija"
       ],
-      "precio": "45.00",
+      "precio": null,
       "agotado": false,
       "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079537/select?viewCode=",
       "tv": true,
       "partidos": [
-        {
-          "eq1": [
-            "SENAR",
-            "ESKIROZ"
-          ],
-          "eq2": [
-            "LIZEAGA II",
-            "MORGAETXEBARRIA"
-          ],
-          "raw": "SENAR – ESKIROZ // LIZEAGA II – MORGAETXEBARRIA (Serie B)",
-          "tipo": "campeonato-b",
-          "competicion": "Campeonato Parejas Serie B 2027",
-          "modalidad": "parejas",
-          "categoria": "campeonato",
-          "serie": "b",
-          "fase": "liga",
-          "jornada": 8
-        },
         {
           "eq1": [
             "ELORDI",
@@ -49,17 +31,15 @@
             "P.ETXEBERRIA",
             "MARTIJA"
           ],
-          "raw": "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "raw": "Elordi - Zabaleta // P.Etxeberria - Martija",
           "tipo": "campeonato-a",
           "competicion": "Campeonato Parejas Serie A 2027",
           "modalidad": "parejas",
           "categoria": "campeonato",
-          "serie": "a",
-          "fase": "liga",
-          "jornada": 8
+          "serie": "a"
         }
       ],
-      "fuente": "baiko"
+      "fuente": "aspe"
     },
     {
       "fecha": "02/01/2027",
@@ -1945,6 +1925,61 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "01/01/2027",
+      "hora": "17:15",
+      "fronton": "Astelena",
+      "ciudad": "Eibar",
+      "fase": "8ª Jornada",
+      "competicion": "Campeonato Parejas",
+      "cartel": [
+        "SENAR – ESKIROZ // LIZEAGA II – MORGAETXEBARRIA (Serie B)",
+        "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)"
+      ],
+      "precio": "45.00",
+      "agotado": false,
+      "url": "https://proticketing.com/pelotaproliga/es_ES/entradas/evento/61679/session/3079537/select?viewCode=",
+      "tv": true,
+      "partidos": [
+        {
+          "eq1": [
+            "SENAR",
+            "ESKIROZ"
+          ],
+          "eq2": [
+            "LIZEAGA II",
+            "MORGAETXEBARRIA"
+          ],
+          "raw": "SENAR – ESKIROZ // LIZEAGA II – MORGAETXEBARRIA (Serie B)",
+          "tipo": "campeonato-b",
+          "competicion": "Campeonato Parejas Serie B 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "b",
+          "fase": "liga",
+          "jornada": 8
+        },
+        {
+          "eq1": [
+            "ELORDI",
+            "ZABALETA"
+          ],
+          "eq2": [
+            "P.ETXEBERRIA",
+            "MARTIJA"
+          ],
+          "raw": "ELORDI – ZABALETA // P.ETXEBERRIA – MARTIJA (Serie A)",
+          "tipo": "campeonato-a",
+          "competicion": "Campeonato Parejas Serie A 2027",
+          "modalidad": "parejas",
+          "categoria": "campeonato",
+          "serie": "a",
+          "fase": "liga",
+          "jornada": 8
+        }
+      ],
+      "fuente": "baiko"
+    },
     {
       "fecha": "30/12/2026",
       "hora": "19:30",
